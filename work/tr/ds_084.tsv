@@ -1,0 +1,263 @@
+id	파일	종류	위치	바이트	최대	원문	번역
+D12027	DA_3D.BIN	FIX	44A1C	34		火炎・氷結・電撃に強　　　　　　	화염・빙결・전격모두 강
+D12028	DA_3D.BIN	FIX	44A3E	34		魔法反射　　　　物理に弱　　　　	마법반사　　　　물리에 약
+D12029	DA_3D.BIN	FIX	44A60	34		魔法に強　　　　物理に弱　　　　	마법에 강　　　물리에 약
+D12030	DA_3D.BIN	FIX	44A82	34		剣に強　氷結・衝撃・ガンに弱　　	검에 강　　　　빙결・충격・총약
+D12031	DA_3D.BIN	FIX	44AA4	34		呪殺反射　　　　電撃に弱　　　　	주살반사　　　　전격에 약
+D12032	DA_3D.BIN	FIX	44AC6	34		火炎無効　　　　氷結に弱　　　　	화염무효　　　　빙결에 약
+D12033	DA_3D.BIN	FIX	44AE8	34		衝撃に強　　　　物理に強　　　　	충격에 강　　　물리에 강
+D12034	DA_3D.BIN	FIX	44B0A	34		氷結吸収　　　　火炎に弱　　　　	빙결흡수　　　　화염에 약
+D12035	DA_3D.BIN	FIX	44B2C	34		電撃吸収　　　　呪殺無効　　　　	전격흡수　　　　주살무효
+D12036	DA_3D.BIN	FIX	44B92	34		物理に強　　　　電撃に弱　　　　	물리에 강　　　전격에 약
+D12037	DA_3D.BIN	FIX	44BB4	34		呪殺吸収　　　　氷結・電撃無効　	주살흡수　　　　빙결・전격무효
+D12038	DA_3D.BIN	FIX	44BD6	34		破魔・呪殺吸収　剣技に弱　　　　	파마・주살흡수　검기에 약
+D12039	DA_3D.BIN	FIX	44C24	24		無効　火炎・破魔に弱　	무효　화염・파마에　약
+D12040	DA_3D.BIN	FIX	44C3C	34		呪殺・ガン無効　破魔に弱　　　　	주살・총무효　　파마에 약
+D12041	DA_3D.BIN	FIX	44C5E	34		火炎反射　念動無効　氷結に弱　　	화염반사　　　　염동무효 빙결약
+D12042	DA_3D.BIN	FIX	44CA2	34		物理反射　呪殺に弱　魔法に弱　　	물리반사 주살약마법약
+D12043	DA_3D.BIN	FIX	44CC4	34		火・氷・電吸収　破魔呪殺無効　　	화・빙・전흡수　파마주살무효
+D12044	DA_3D.BIN	FIX	44CE6	34		破魔呪殺反射　　物理に強　　　　	파마주살반사　　물리에 강
+D12045	DUMP.BIN	FIX	73C6	10		サゾ　　	サゾ　　
+D12046	EVENT.BIN	FIX	232A4	10		地ラトッ	地ラトッ
+D12047	EVENT.BIN	FIX	2FE80	6		族～	족～
+D12048	EVENT.BIN	FIX	32BDA	6		・　	・　
+D12049	EVENT.BIN	FIX	42640	6		魔神	마신
+D12050	EVENT.BIN	FIX	42648	6		女神	여신
+D12051	EVENT.BIN	FIX	42650	8		大天使	대천사
+D12052	EVENT.BIN	FIX	426A0	8		破壊神	파괴신
+D12053	EVENT.BIN	FIX	426A8	8		地母神	지모신
+D12054	EVENT.BIN	FIX	426C0	6		天使	천사
+D12055	EVENT.BIN	FIX	426D0	6		妖魔	요마
+D12056	EVENT.BIN	FIX	426F8	6		地霊	지령
+D12057	EVENT.BIN	FIX	42700	6		夜魔	야마
+D12058	EVENT.BIN	FIX	42708	8		堕天使	타천사
+D12059	EVENT.BIN	FIX	42720	6		邪神	사신
+D12060	EVENT.BIN	FIX	42738	6		死神	사자
+D12061	EVENT.BIN	FIX	42778	6		悪霊	악령
+D12062	EVENT.BIN	FIX	42780	6		外道	외도
+D12063	EVENT.BIN	FIX	42788	6		造魔	조마
+D12064	EVENT.BIN	FIX	47CB4	54		おかきくけこさしすせそたちそつてそとなにぬねそのはそ	おかきくけこさしすせそたちそつてそとなにぬねそのはそ
+D12065	EVENT.BIN	FIX	54570	50		働仕仕深血仕他血働他深仕他深肉合体させてよいか？	{201}{303}{303}{202}{203}{303}{302}{203}{201}{302}{202}{303}{302}{202}{200}합체해도　되나？
+D12066	EVENT.BIN	FIX	545B6	64		残念だが、おまえのレベルでは合体できない同じ仲魔がいるようだな	네　레벨론　합체　못　하는　동료가　있군
+D12067	EVENT.BIN	FIX	54606	18		では合体させるぞ	그럼　합체시키마
+D12068	EVENT.BIN	FIX	54828	6		魔神	마신
+D12069	EVENT.BIN	FIX	5482E	6		女神	여신
+D12070	EVENT.BIN	FIX	54834	12		大天使霊鳥	대천사영조
+D12071	EVENT.BIN	FIX	54870	18		破壊神地母神鬼神	파괴신지모신귀신
+D12072	EVENT.BIN	FIX	54888	6		天使	천사
+D12073	EVENT.BIN	FIX	54894	6		妖魔	요마
+D12074	EVENT.BIN	FIX	548B2	6		地霊	지령
+D12075	EVENT.BIN	FIX	548B8	6		夜魔	야마
+D12076	EVENT.BIN	FIX	548BE	12		堕天使妖鬼	타천사요귀
+D12077	EVENT.BIN	FIX	548D0	6		邪神	사신
+D12078	EVENT.BIN	FIX	548E2	6		死神	사자
+D12079	EVENT.BIN	FIX	54912	6		悪霊	악령
+D12080	EVENT.BIN	FIX	54918	6		外道	외도
+D12081	EVENT.BIN	FIX	5491E	6		造魔	조마
+D12082	EVENT.BIN	FIX	5492A	34		物理攻撃に弱　　魔法を反射　　　	물리공격에 약　마법을 반사
+D12083	EVENT.BIN	FIX	5496E	34		物理に強　　　　破魔無効　　　　	물리에 강　　　파마무효
+D12084	EVENT.BIN	FIX	54990	34		魔法に強　　　　破魔無効　　　　	마법에 강　　　파마무효
+D12085	EVENT.BIN	FIX	549B2	34		全攻撃に強　　　破魔無効　　　　	모든공격에 강　파마무효
+D12086	EVENT.BIN	FIX	549F6	34		火炎無効　氷結に弱　破魔無効　　	화염무효 빙결약파마무효
+D12087	EVENT.BIN	FIX	54A3A	34		衝・念に強　火炎に弱　破魔無効　	충・염에 강　　화염약 파마무효
+D12088	EVENT.BIN	FIX	54A5C	34		氷結無効　　　　破魔無効　　　　	빙결무효　　　　파마무효
+D12089	EVENT.BIN	FIX	54A7E	34		電撃反射　剣技に強　破魔無効　　	전격반사 검기강파마무효
+D12090	EVENT.BIN	FIX	54AA0	34		電撃無効　　　　破魔無効　　　　	전격무효　　　　파마무효
+D12091	EVENT.BIN	FIX	54AE4	34		呪殺反射　　　　破魔無効　　　　	주살반사　　　　파마무효
+D12092	EVENT.BIN	FIX	54B06	34		念動吸収　　　　破魔・呪殺無効　	염동흡수　　　　파마・주살무효
+D12093	EVENT.BIN	FIX	54B4A	34		呪殺に強　　　　破魔無効　　　　	주살에 강　　　파마무효
+D12094	EVENT.BIN	FIX	54B6C	34		破魔反射　　　　物理に強　　　　	파마반사　　　　물리에 강
+D12095	EVENT.BIN	FIX	54B8E	34		突撃に弱　精神・魔力・破魔無効　	돌격에 약　　　정・마・파무효
+D12096	EVENT.BIN	FIX	54BB0	34		衝撃に強　特技に強　破魔無効　　	충격・특기에 강파마무효
+D12097	EVENT.BIN	FIX	54BD2	34		電撃に強　　　　破魔無効　　　　	전격에 강　　　파마무효
+D12098	EVENT.BIN	FIX	54BF4	34		念動・精神・魔力反射　破魔無効　	염동・정신・마력반사 파마무효
+D12099	EVENT.BIN	FIX	54C38	34		魔法に強　悪魔の攻撃・突撃に弱　	마법에 강　　　악마공격・돌격약
+D12100	EVENT.BIN	FIX	54C5A	34		火炎吸収　　　　氷結・ガンに弱　	화염흡수　　　　빙결・총에 약
+D12101	EVENT.BIN	FIX	54C7C	34		電撃吸収　　　　呪殺・ガンに弱　	전격흡수　　　　주살・총에 약
+D12102	EVENT.BIN	FIX	54C9E	34		衝撃に強　　　　ガンに弱　　　　	충격에 강　　　총에 약
+D12103	EVENT.BIN	FIX	54CC0	34		破魔・呪殺反射　火炎に弱　　　　	파마・주살반사　화염에 약
+D12104	EVENT.BIN	FIX	54CE2	34		火炎に弱　　　　呪殺無効　　　　	화염에 약　　　주살무효
+D12105	EVENT.BIN	FIX	54D26	34		火炎・氷結に強　破魔無効　　　　	화염・빙결에 강파마무효
+D12106	EVENT.BIN	FIX	54D48	34		衝撃に強　呪殺に弱　破魔無効　　	충격에 강　　　주살약 파마무효
+D12107	EVENT.BIN	FIX	54D6A	34		火炎・氷結に弱　破魔・呪殺無効　	화염・빙결에 약파마・주살무효
+D12108	EVENT.BIN	FIX	54D8C	34		魔法は吸収か無効物理に弱　　　　	마법 흡수・무효　물리에 약
+D12109	EVENT.BIN	FIX	54DAE	34		電撃・衝撃・念動に強　　　　　　	전격・충격・염동모두 강
+D12110	EVENT.BIN	FIX	54DD0	34		呪殺に弱　　　　他の魔法には強　	주살에 약　　　다른 마법엔 강
+D12111	EVENT.BIN	FIX	54DF2	34		火炎・氷結に強　電撃に弱　　　　	화염・빙결에 강전격에 약
+D12112	EVENT.BIN	FIX	54E14	34		火炎吸収　　　　氷結に弱　　　　	화염흡수　　　　빙결에 약
+D12113	EVENT.BIN	FIX	54E36	34		氷結反射　　　　火炎・突撃に弱　	빙결반사　　　　화염・돌격에 약
+D12114	EVENT.BIN	FIX	54E58	34		衝撃反射　　　　呪殺に弱　　　　	충격반사　　　　주살에 약
+D12115	EVENT.BIN	FIX	54E7A	34		電撃吸収　念動に弱　破魔無効　　	전격흡수 염동약파마무효
+D12116	EVENT.BIN	FIX	54E9C	34		破魔・呪殺反射　物理に弱　　　　	파마・주살반사　물리에 약
+D12117	EVENT.BIN	FIX	54EBE	34		火炎・氷結・電撃に強　　　　　　	화염・빙결・전격모두 강
+D12118	EVENT.BIN	FIX	54EE0	34		魔法反射　　　　物理に弱　　　　	마법반사　　　　물리에 약
+D12119	EVENT.BIN	FIX	54F02	34		魔法に強　　　　物理に弱　　　　	마법에 강　　　물리에 약
+D12120	EVENT.BIN	FIX	54F24	34		剣に強　氷結・衝撃・ガンに弱　　	검에 강　　　　빙결・충격・총약
+D12121	EVENT.BIN	FIX	54F46	34		呪殺反射　　　　電撃に弱　　　　	주살반사　　　　전격에 약
+D12122	EVENT.BIN	FIX	54F68	34		火炎無効　　　　氷結に弱　　　　	화염무효　　　　빙결에 약
+D12123	EVENT.BIN	FIX	54F8A	34		衝撃に強　　　　物理に強　　　　	충격에 강　　　물리에 강
+D12124	EVENT.BIN	FIX	54FAC	34		氷結吸収　　　　火炎に弱　　　　	빙결흡수　　　　화염에 약
+D12125	EVENT.BIN	FIX	54FCE	34		電撃吸収　　　　呪殺無効　　　　	전격흡수　　　　주살무효
+D12126	EVENT.BIN	FIX	55034	34		物理に強　　　　電撃に弱　　　　	물리에 강　　　전격에 약
+D12127	EVENT.BIN	FIX	55056	34		呪殺吸収　　　　氷結・電撃無効　	주살흡수　　　　빙결・전격무효
+D12128	EVENT.BIN	FIX	55078	34		破魔・呪殺吸収　剣技に弱　　　　	파마・주살흡수　검기에 약
+D12129	EVENT.BIN	FIX	550C6	24		無効　火炎・破魔に弱　	무효　화염・파마에　약
+D12130	EVENT.BIN	FIX	550DE	34		呪殺・ガン無効　破魔に弱　　　　	주살・총무효　　파마에 약
+D12131	EVENT.BIN	FIX	55100	34		火炎反射　念動無効　氷結に弱　　	화염반사　　　　염동무효 빙결약
+D12132	EVENT.BIN	FIX	55144	34		物理反射　呪殺に弱　魔法に弱　　	물리반사 주살약마법약
+D12133	EVENT.BIN	FIX	55166	34		火・氷・電吸収　破魔呪殺無効　　	화・빙・전흡수　파마주살무효
+D12134	EVENT.BIN	FIX	55188	34		破魔呪殺反射　　物理に強　　　　	파마주살반사　　물리에 강
+D12135	FARSTDAT	FIX	41B14	6		込　	込　
+D12136	HOSI.BIN	FIX	10F62	36		第1の地点は、笠置山近くの更地……	제1지점은　립치산　근처　공터…
+D12137	HOSI.BIN	FIX	10F8C	28		第2の地点は、氷川神社……	제2지점은　히카와 신사…
+D12138	HOSI.BIN	FIX	10FB6	40		第3の地点は、臨海公園の市立博物館……	제3지점은　임해공원　시립박물관…
+D12139	HOSI.BIN	FIX	10FE0	38		第4の地点は、矢来区の東亜テレビ……	제4지점은　야라이구　동아TV…
+D12140	HOSI.BIN	FIX	1100A	24		4つの場所を結ぶと……	4곳을　이으면……
+D12141	HOSI.BIN	FIX	1103E	14		ができるわ。	가　생겨요.
+D12142	HOSI.BIN	FIX	1105E	40		第5の地点に当たる場所は、雲雀ヶ丘……	제5지점에　해당하는　곳은　운작언덕…
+D12143	HOSI.BIN	FIX	11088	40		天堂組組長の屋敷が建っているあたりよ。	텐도구미　조장　저택이　있는　근처야.
+D12144	LEVEL_UP.BIN	FIX	8F2C	12		魔法を習得	마법　습득
+D12145	MAP2D.BIN	FIX	1E654	56		もね　　もね　　もね　　もね　　もね　　もね　　朝日区	{061}{056}{000}{000}{061}{056}{000}{000}{061}{056}{000}{000}{061}{056}{000}{000}{061}{056}{000}{000}{061}{056}{000}{000}아사히
+D12146	MAP2D.BIN	FIX	1E698	8		笠置山	립치산
+D12147	MAP2D.BIN	FIX	1E6A2	8		矢来区	야라이
+D12148	MAP2D.BIN	FIX	1E6AC	8		中央区	중앙구
+D12149	MAP2D.BIN	FIX	1E6CA	6		全図	전도
+D12150	MAP2D.BIN	FIX	1E756	30		＞誰かいる。話しかけますか？	＞누군가　있다。말을　걸까？
+D12151	NAME.BIN	FIX	207E2	38		あいうえお　はひふへほ　がぎぐげご　	あいうえお　はひふへほ　がぎぐげご　
+D12152	NAME.BIN	FIX	2080A	38		かきくけこ　まみむめも　ざじずぜぞ　	かきくけこ　まみむめも　ざじずぜぞ　
+D12153	NAME.BIN	FIX	20832	38		さしすせそ　や　ゆ　よ　だぢづでど　	さしすせそ　や　ゆ　よ　だぢづでど　
+D12154	NAME.BIN	FIX	2085A	38		たちつてと　らりるれろ　ばびぶべぼ　	たちつてと　らりるれろ　ばびぶべぼ　
+D12155	NAME.BIN	FIX	20882	38		なにぬねの　わ　を　ん　ぱぴぷぺぽ　	なにぬねの　わ　を　ん　ぱぴぷぺぽ　
+D12156	NAME.BIN	FIX	208AA	38		ぁぃぅぇぉ　ゃゅょっ　　ー・十幸？　	ぁぃぅぇぉ　ゃゅょっ　　ー・十幸？　
+D12157	NAME.BIN	FIX	20922	38		アイウエオ　ハヒフヘホ　ガギグゲゴ　	アイウエオ　ハヒフヘホ　ガギグゲゴ　
+D12158	NAME.BIN	FIX	2094A	38		カキクケコ　マミムメモ　ザジズゼゾ　	カキクケコ　マミムメモ　ザジズゼゾ　
+D12159	NAME.BIN	FIX	20972	38		サシスセソ　ヤ　ユ　ヨ　ダヂヅデド　	サシスセソ　ヤ　ユ　ヨ　ダヂヅデド　
+D12160	NAME.BIN	FIX	2099A	38		タチツテト　ラリルレロ　バビブベボ　	タチツテト　ラリルレロ　バビブベボ　
+D12161	NAME.BIN	FIX	209C2	38		ナニヌネノ　ワ　ヲ　ン　パピプペポ　	ナニヌネノ　ワ　ヲ　ン　パピプペポ　
+D12162	NAME.BIN	FIX	209EA	38		ァィゥェォ　ャュョッヴ　ー・十幸？　	ァィゥェォ　ャュョッヴ　ー・十幸？　
+D12163	NAME.BIN	FIX	20BEA	6		区　	구　
+D12164	NAME.BIN	FIX	20BF2	38		漢　　字　　ひらがな　　カタカナ　　	      한글 1  한글 2  
+D12165	NAME.BIN	FIX	20C18	40		これで　いいですか？　　YES　NO　	이걸로　괜찮아？　　　　YES　NO　
+D12166	NAME.BIN	FIX	20C68	10		ひらがな	한글 1
+D12167	NAME.BIN	FIX	20C90	10		カタカナ	한글 2
+D12168	NAME.BIN	FIX	20CE0	8		会社員	회사원
+D12169	NAME.BIN	FIX	20D08	8		学　生	학　생
+D12170	NAME.BIN	FIX	20D58	8		バイト	알바
+D12171	NAME.BIN	FIX	20D80	8		自営業	자영업
+D12172	NAME.BIN	FIX	20DA8	8		無　職	무　직
+D12173	NORMCOM.BIN	FIX	13D9A	6		・　	・　
+D12174	NORMCOM.BIN	FIX	1F974	6		魔神	마신
+D12175	NORMCOM.BIN	FIX	1F97A	6		女神	여신
+D12176	NORMCOM.BIN	FIX	1F980	12		大天使霊鳥	대천사영조
+D12177	NORMCOM.BIN	FIX	1F9BC	18		破壊神地母神鬼神	파괴신지모신귀신
+D12178	NORMCOM.BIN	FIX	1F9D4	6		天使	천사
+D12179	NORMCOM.BIN	FIX	1F9E0	6		妖魔	요마
+D12180	NORMCOM.BIN	FIX	1F9FE	6		地霊	지령
+D12181	NORMCOM.BIN	FIX	1FA04	6		夜魔	야마
+D12182	NORMCOM.BIN	FIX	1FA0A	12		堕天使妖鬼	타천사요귀
+D12183	NORMCOM.BIN	FIX	1FA1C	6		邪神	사신
+D12184	NORMCOM.BIN	FIX	1FA2E	6		死神	사자
+D12185	NORMCOM.BIN	FIX	1FA5E	6		悪霊	악령
+D12186	NORMCOM.BIN	FIX	1FA64	6		外道	외도
+D12187	NORMCOM.BIN	FIX	1FA6A	6		造魔	조마
+D12188	NORMCOM.BIN	FIX	1FA76	34		物理攻撃に弱　　魔法を反射　　　	물리공격에 약　마법을 반사
+D12189	NORMCOM.BIN	FIX	1FABA	34		物理に強　　　　破魔無効　　　　	물리에 강　　　파마무효
+D12190	NORMCOM.BIN	FIX	1FADC	34		魔法に強　　　　破魔無効　　　　	마법에 강　　　파마무효
+D12191	NORMCOM.BIN	FIX	1FAFE	34		全攻撃に強　　　破魔無効　　　　	모든공격에 강　파마무효
+D12192	NORMCOM.BIN	FIX	1FB42	34		火炎無効　氷結に弱　破魔無効　　	화염무효 빙결약파마무효
+D12193	NORMCOM.BIN	FIX	1FB86	34		衝・念に強　火炎に弱　破魔無効　	충・염에 강　　화염약 파마무효
+D12194	NORMCOM.BIN	FIX	1FBA8	34		氷結無効　　　　破魔無効　　　　	빙결무효　　　　파마무효
+D12195	NORMCOM.BIN	FIX	1FBCA	34		電撃反射　剣技に強　破魔無効　　	전격반사 검기강파마무효
+D12196	NORMCOM.BIN	FIX	1FBEC	34		電撃無効　　　　破魔無効　　　　	전격무효　　　　파마무효
+D12197	NORMCOM.BIN	FIX	1FC30	34		呪殺反射　　　　破魔無効　　　　	주살반사　　　　파마무효
+D12198	NORMCOM.BIN	FIX	1FC52	34		念動吸収　　　　破魔・呪殺無効　	염동흡수　　　　파마・주살무효
+D12199	NORMCOM.BIN	FIX	1FC96	34		呪殺に強　　　　破魔無効　　　　	주살에 강　　　파마무효
+D12200	NORMCOM.BIN	FIX	1FCB8	34		破魔反射　　　　物理に強　　　　	파마반사　　　　물리에 강
+D12201	NORMCOM.BIN	FIX	1FCDA	34		突撃に弱　精神・魔力・破魔無効　	돌격에 약　　　정・마・파무효
+D12202	NORMCOM.BIN	FIX	1FCFC	34		衝撃に強　特技に強　破魔無効　　	충격・특기에 강파마무효
+D12203	NORMCOM.BIN	FIX	1FD1E	34		電撃に強　　　　破魔無効　　　　	전격에 강　　　파마무효
+D12204	NORMCOM.BIN	FIX	1FD40	34		念動・精神・魔力反射　破魔無効　	염동・정신・마력반사 파마무효
+D12205	NORMCOM.BIN	FIX	1FD84	34		魔法に強　悪魔の攻撃・突撃に弱　	마법에 강　　　악마공격・돌격약
+D12206	NORMCOM.BIN	FIX	1FDA6	34		火炎吸収　　　　氷結・ガンに弱　	화염흡수　　　　빙결・총에 약
+D12207	NORMCOM.BIN	FIX	1FDC8	34		電撃吸収　　　　呪殺・ガンに弱　	전격흡수　　　　주살・총에 약
+D12208	NORMCOM.BIN	FIX	1FDEA	34		衝撃に強　　　　ガンに弱　　　　	충격에 강　　　총에 약
+D12209	NORMCOM.BIN	FIX	1FE0C	34		破魔・呪殺反射　火炎に弱　　　　	파마・주살반사　화염에 약
+D12210	NORMCOM.BIN	FIX	1FE2E	34		火炎に弱　　　　呪殺無効　　　　	화염에 약　　　주살무효
+D12211	NORMCOM.BIN	FIX	1FE72	34		火炎・氷結に強　破魔無効　　　　	화염・빙결에 강파마무효
+D12212	NORMCOM.BIN	FIX	1FE94	34		衝撃に強　呪殺に弱　破魔無効　　	충격에 강　　　주살약 파마무효
+D12213	NORMCOM.BIN	FIX	1FEB6	34		火炎・氷結に弱　破魔・呪殺無効　	화염・빙결에 약파마・주살무효
+D12214	NORMCOM.BIN	FIX	1FED8	34		魔法は吸収か無効物理に弱　　　　	마법 흡수・무효　물리에 약
+D12215	NORMCOM.BIN	FIX	1FEFA	34		電撃・衝撃・念動に強　　　　　　	전격・충격・염동모두 강
+D12216	NORMCOM.BIN	FIX	1FF1C	34		呪殺に弱　　　　他の魔法には強　	주살에 약　　　다른 마법엔 강
+D12217	NORMCOM.BIN	FIX	1FF3E	34		火炎・氷結に強　電撃に弱　　　　	화염・빙결에 강전격에 약
+D12218	NORMCOM.BIN	FIX	1FF60	34		火炎吸収　　　　氷結に弱　　　　	화염흡수　　　　빙결에 약
+D12219	NORMCOM.BIN	FIX	1FF82	34		氷結反射　　　　火炎・突撃に弱　	빙결반사　　　　화염・돌격에 약
+D12220	NORMCOM.BIN	FIX	1FFA4	34		衝撃反射　　　　呪殺に弱　　　　	충격반사　　　　주살에 약
+D12221	NORMCOM.BIN	FIX	1FFC6	34		電撃吸収　念動に弱　破魔無効　　	전격흡수 염동약파마무효
+D12222	NORMCOM.BIN	FIX	1FFE8	34		破魔・呪殺反射　物理に弱　　　　	파마・주살반사　물리에 약
+D12223	NORMCOM.BIN	FIX	2000A	34		火炎・氷結・電撃に強　　　　　　	화염・빙결・전격모두 강
+D12224	NORMCOM.BIN	FIX	2002C	34		魔法反射　　　　物理に弱　　　　	마법반사　　　　물리에 약
+D12225	NORMCOM.BIN	FIX	2004E	34		魔法に強　　　　物理に弱　　　　	마법에 강　　　물리에 약
+D12226	NORMCOM.BIN	FIX	20070	34		剣に強　氷結・衝撃・ガンに弱　　	검에 강　　　　빙결・충격・총약
+D12227	NORMCOM.BIN	FIX	20092	34		呪殺反射　　　　電撃に弱　　　　	주살반사　　　　전격에 약
+D12228	NORMCOM.BIN	FIX	200B4	34		火炎無効　　　　氷結に弱　　　　	화염무효　　　　빙결에 약
+D12229	NORMCOM.BIN	FIX	200D6	34		衝撃に強　　　　物理に強　　　　	충격에 강　　　물리에 강
+D12230	NORMCOM.BIN	FIX	200F8	34		氷結吸収　　　　火炎に弱　　　　	빙결흡수　　　　화염에 약
+D12231	NORMCOM.BIN	FIX	2011A	34		電撃吸収　　　　呪殺無効　　　　	전격흡수　　　　주살무효
+D12232	NORMCOM.BIN	FIX	20180	34		物理に強　　　　電撃に弱　　　　	물리에 강　　　전격에 약
+D12233	NORMCOM.BIN	FIX	201A2	34		呪殺吸収　　　　氷結・電撃無効　	주살흡수　　　　빙결・전격무효
+D12234	NORMCOM.BIN	FIX	201C4	34		破魔・呪殺吸収　剣技に弱　　　　	파마・주살흡수　검기에 약
+D12235	NORMCOM.BIN	FIX	20212	24		無効　火炎・破魔に弱　	무효　화염・파마에　약
+D12236	NORMCOM.BIN	FIX	2022A	34		呪殺・ガン無効　破魔に弱　　　　	주살・총무효　　파마에 약
+D12237	NORMCOM.BIN	FIX	2024C	34		火炎反射　念動無効　氷結に弱　　	화염반사　　　　염동무효 빙결약
+D12238	NORMCOM.BIN	FIX	20290	34		物理反射　呪殺に弱　魔法に弱　　	물리반사 주살약마법약
+D12239	NORMCOM.BIN	FIX	202B2	34		火・氷・電吸収　破魔呪殺無効　　	화・빙・전흡수　파마주살무효
+D12240	NORMCOM.BIN	FIX	202D4	34		破魔呪殺反射　　物理に強　　　　	파마주살반사　　물리에 강
+D12241	NORMHELP.DAT	FIX	16	48		成＞{8001}　　　仲魔を呼ぶ/戻す/はずす/位置変更	{8001}　　　동료소환/복귀/해제/위치변경
+D12242	NORMHELP.DAT	FIX	5A	40		＜魔法＞{8001}　　　人間・仲魔の魔法を使用	＜마법＞{8001}　　　인간・동료　마법　사용
+D12243	NORMHELP.DAT	FIX	AE	54		＜アイテム＞{8001}　　　アイテムを使用/アイテムを捨てる	＜아이템＞{8001}　　　아이템　사용/아이템　버리기
+D12244	NORMHELP.DAT	FIX	102	50		＜装備＞{8001}　　　装備/おすすめ装備/装備をはずす	＜장비＞{8001}　　　장비/추천장비/장비해제
+D12245	NORMHELP.DAT	FIX	156	60		＜詳細ステータスの表示＞{8001}　　　人間・仲魔の状態のチェック	＜상세능력　표시＞{8001}　　　인간・동료　상태　확인
+D12246	NORMHELP.DAT	FIX	1A4	40		＜位置変更＞{8001}移動元のポジションを選択	＜위치변경＞{8001}이동　전　위치를　선택
+D12247	NORMHELP.DAT	FIX	1F8	40		＜位置変更＞{8001}移動先のポジションを選択	＜위치변경＞{8001}이동　후　위치를　선택
+D12248	NORMHELP.DAT	FIX	24C	36		＜仲魔を呼ぶ＞{8001}召喚する仲魔を選択	＜동료소환＞{8001}소환할　동료　선택
+D12249	NORMHELP.DAT	FIX	2A0	42		＜仲魔を呼ぶ＞{8001}召喚先のポジションを選択	＜동료소환＞{8001}소환할　위치를　선택
+D12250	NORMHELP.DAT	FIX	2F4	46		＜仲魔を戻す＞{8001}「COMP」側パネルにて决定	＜동료복귀＞{8001}「COMP」쪽　패널에서　결정
+D12251	NORMHELP.DAT	FIX	348	34		＜注意！＞{8001}仲魔をはずすを選択中	＜주의！＞{8001}동료　해제　선택　중
+D12252	NORMHELP.DAT	FIX	39C	70		＜フォーメーション・エラー＞{8001}前衛が「行動不能」または「EMPTY」	＜포메이션・에러＞{8001}전위가「행동불능」이거나「EMPTY」
+D12253	NORMHELP.DAT	FIX	3F0	40		＜魔法＞{8001}魔法を使用するメンバーを選択	＜마법＞{8001}마법을　사용할　멤버를　선택
+D12254	NORMHELP.DAT	FIX	444	30		＜魔法＞{8001}使用する対象を選択	＜마법＞{8001}사용　대상을　선택
+D12255	NORMHELP.DAT	FIX	498	34		＜アイテム＞{8001}使用する対象を選択	＜아이템＞{8001}사용　대상을　선택
+D12256	NORMHELP.DAT	FIX	540	46		＜注意！＞{8001}現在装備しているアイテムを選択中	＜주의！＞{8001}장비　중인　아이템　선택　중
+D12257	NORMHELP.DAT	FIX	594	34		＜装備＞{8001}装備するメンバーを選択	＜장비＞{8001}장비할　멤버를　선택
+D12258	NORMHELP.DAT	FIX	5E8	30		＜装備＞{8001}装備する部位を選択	＜장비＞{8001}장비　부위를　선택
+D12259	NORMHELP.DAT	FIX	63C	56		＜おすすめ装備＞{8001}最高の攻撃力・防御力のアイテムを装備	＜추천장비＞{8001}최고　공격력・방어력　아이템을　장비
+D12260	NORMHELP.DAT	FIX	690	38		＜装備をはずす＞{8001}决定後　部位を選択	＜장비해제＞{8001}결정　후　부위를　선택
+D12261	NORMHELP.DAT	FIX	6E4	50		＜詳細ステータスの表示＞{8001}表示するメンバーを選択	＜상세능력　표시＞{8001}표시할　멤버를　선택
+D12262	NORMHELP.DAT	FIX	742	22		＜貴重品　LIST＞	＜귀중품　LIST＞
+D12263	NORMHELP.DAT	FIX	7C0	18		性の仲魔を選択中	성　동료　선택중
+D12264	SE01T.BIN	FIX	AE2	6		込　	込　
+D12265	DA_3D.BIN	RACE	4517C	6	6	マジン	마신
+D12266	DA_3D.BIN	RACE	45182	6	6	メガミ	여신
+D12267	DA_3D.BIN	RACE	45188	6	6	ダイテンシ	대천사
+D12268	DA_3D.BIN	RACE	4518E	6	6	レイチョウ	영조
+D12269	DA_3D.BIN	RACE	45194	6	6	シンジュ	신목
+D12270	DA_3D.BIN	RACE	4519A	6	6	ヒシン	비신
+D12271	DA_3D.BIN	RACE	451A0	6	6	ゲンマ	환마
+D12272	DA_3D.BIN	RACE	451A6	6	6	シンジュウ	신수
+D12273	DA_3D.BIN	RACE	451AC	6	6	セイジュウ	성수
+D12274	DA_3D.BIN	RACE	451B2	6	6	セイレイ	정령
+D12275	DA_3D.BIN	RACE	451B8	6	6	ミタマ	어령
+D12276	DA_3D.BIN	RACE	451BE	6	6	エイユウ	영웅
+D12277	DA_3D.BIN	RACE	451C4	6	6	ハカイシン	파괴신
+D12278	DA_3D.BIN	RACE	451CA	6	6	ジボシン	지모신
+D12279	DA_3D.BIN	RACE	451D0	6	6	キシン	귀신
+D12280	DA_3D.BIN	RACE	451D6	6	6	リュウジン	용신
+D12281	DA_3D.BIN	RACE	451DC	6	6	テンシ	천사
+D12282	DA_3D.BIN	RACE	451E2	6	6	ヨウチョウ	요조
+D12283	DA_3D.BIN	RACE	451E8	6	6	ヨウマ	요마
+D12284	DA_3D.BIN	RACE	451EE	6	6	ヨウセイ	요정
+D12285	DA_3D.BIN	RACE	451F4	6	6	リュウオウ	용왕
+D12286	DA_3D.BIN	RACE	451FA	6	6	マジュウ	마수
+D12287	DA_3D.BIN	RACE	45200	6	6	チンジュウ	진수
+D12288	DA_3D.BIN	RACE	45206	6	6	チレイ	지령

@@ -1,0 +1,272 @@
+id	파일	종류	위치	바이트	최대	원문	번역
+D09373	SHOPSMP.EVE	EVE	510C	10		命中　：	명중　：
+D09374	SHOPSMP.EVE	EVE	5116	10		防御力：	방어력：
+D09375	SHOPSMP.EVE	EVE	5120	10		回避　：	회피　：
+D09376	SHOPSMP.EVE	EVE	512A	12		追加効果：	추가효과：
+D09377	SHOPSMP.EVE	EVE	5136	18		装備時ステータス	장비 시 스테이터스
+D09378	SHOPSMP.EVE	EVE	5148	8		性別：	성별：
+D09379	SHOPSMP.EVE	EVE	5150	16		アビリティUP	어빌리티 UP
+D09380	SHOPSMP.EVE	EVE	5160	6		力：	힘：
+D09381	SHOPSMP.EVE	EVE	5166	6		知：	지：
+D09382	SHOPSMP.EVE	EVE	516C	6		魔：	마：
+D09383	SHOPSMP.EVE	EVE	5172	6		耐：	내：
+D09384	SHOPSMP.EVE	EVE	5178	6		速：	속：
+D09385	SHOPSMP.EVE	EVE	517E	6		運：	운：
+D09386	SHOPSMP.EVE	EVE	5184	10		DEAD	DEAD
+D09387	SHOPSMP.EVE	EVE	518E	14		UNDEAD	UNDEAD
+D09388	SHOPSMP.EVE	EVE	519C	12		STONE	STONE
+D09389	SHOPSMP.EVE	EVE	51A8	14		PALYZE	PALYZE
+D09390	SHOPSMP.EVE	EVE	51B6	10		VAMP	VAMP
+D09391	SHOPSMP.EVE	EVE	51C0	14		MIRROR	MIRROR
+D09392	SHOPSMP.EVE	EVE	51CE	10		CARD	CARD
+D09393	SHOPSMP.EVE	EVE	51D8	12		CHARM	CHARM
+D09394	SHOPSMP.EVE	EVE	51E4	14		FREEZE	FREEZE
+D09395	SHOPSMP.EVE	EVE	51F2	12		SHOCK	SHOCK
+D09396	SHOPSMP.EVE	EVE	51FE	12		SLEEP	SLEEP
+D09397	SHOPSMP.EVE	EVE	520A	10		BIND	BIND
+D09398	SHOPSMP.EVE	EVE	5214	12		PANIC	PANIC
+D09399	SHOPSMP.EVE	EVE	5220	12		HAPPY	HAPPY
+D09400	SHOPSMP.EVE	EVE	522C	14		POISON	POISON
+D09401	SHOPSMP.EVE	EVE	523A	12		CLOSE	CLOSE
+D09402	SHOPSMP.EVE	EVE	5246	12		CURSE	CURSE
+D09403	SHOPSMP.EVE	EVE	5252	10		GOOD	GOOD
+D09404	SHOPSMP.EVE	EVE	525C	14		------	------
+D09405	SHOPSMP.EVE	EVE	526A	6		男用	남용
+D09406	SHOPSMP.EVE	EVE	5270	6		女用	여용
+D09407	SHOPSMP.EVE	EVE	5276	10		男女両用	남녀 공용
+D09408	SHOPSMP.EVE	EVE	5280	8		武器：	무기：
+D09409	SHOPSMP.EVE	EVE	5288	8		防具：	방어구：
+D09410	SHOPSMP.EVE	EVE	5290	28		{8002}{8001}イベントよていちです{8003}	{8002}{8001}이벤트 예정지입니다{8003}
+D09411	SHOPSMP.EVE	EVE	52AC	42		{8002}このイベント（{8022}）は{8001}できていません{8003}	{8002}이 이벤트({8022})는{8001}아직 만들어지지 않았습니다{8003}
+D09412	SHOPSMP.EVE	EVE	52D6	16		L-R後電石員	L－R 합체불가
+D09413	SHOPSMP.EVE	EVE	52E6	14		氷妖喚月後電	조마 탄생 합체
+D09414	SHOPSMP.EVE	EVE	52F4	10		氷妖後電	조마 합체
+D09415	SHOPSMP.EVE	EVE	52FE	14		氷妖商品後電	조마 특수 합체
+D09416	SHOPSMP.EVE	EVE	530C	10		商品後電	특수 합체
+D09417	SHOPSMP.EVE	EVE	5316	10		力敵後電	어령 합체
+D09418	SHOPSMP.EVE	EVE	5320	14		屍悪後電石員	정령 합체 불가
+D09419	SHOPSMP.EVE	EVE	532E	14		屍悪後電十1	정령 합체＋1
+D09420	SHOPSMP.EVE	EVE	533C	14		屍悪後電十2	정령 합체＋2
+D09421	SHOPSMP.EVE	EVE	534A	14		屍悪後電-1	정령 합체－1
+D09422	SHOPSMP.EVE	EVE	5358	10		状態後電	일반 합체
+D09423	SHOPSMP.EVE	EVE	5362	12		痺能眠後電	동족 합체
+D09424	SHOPSMP.EVE	EVE	536E	2			
+D09425	SHOPSMP.EVE	EVE	5370	2			
+D09426	SHOPSMP.EVE	EVE	5372	2			
+D09427	SHOPSMP.EVE	EVE	5374	2			
+D09428	SHOPSMP.EVE	EVE	5376	18		ゾウマくん1ごう	조마군 1호
+D09429	SHOPSMP.EVE	EVE	5388	10		2復後電	2신 합체
+D09430	SHOPSMP.EVE	EVE	5392	10		3復後電	3신 합체
+D09431	SHOPSMP.EVE	EVE	539C	12		相・相後電	검・검 합체
+D09432	SHOPSMP.EVE	EVE	53A8	14		相・火妖後電	검・악마 합체
+D09433	SHOPSMP.EVE	EVE	53B6	18		相・火妖×2後電	검・악마×2
+D09434	SHOPSMP.EVE	EVE	53C8	14		氷妖をつくる	조마를 만든다
+D09435	SHOPSMP.EVE	EVE	53D6	10		妖召福話	마정 변화
+D09436	SHOPSMP.EVE	EVE	53E0	16		後電効果の命中	합체 기호 설명
+D09437	SHOPSMP.EVE	EVE	53F0	10		後電味方	합체 검색
+D09438	SHOPSMP.EVE	EVE	53FA	18		ステータスをみる	스테이터스 보기
+D09439	SHOPSMP.EVE	EVE	540C	12		少へもどる	이전으로
+D09440	SHOPSMP.EVE	EVE	5418	10		火妖×1	악마×1
+D09441	SHOPSMP.EVE	EVE	5422	10		火妖×2	악마×2
+D09442	SHOPSMP.EVE	EVE	542C	10		後電程度	합체 법칙
+D09443	SHOPSMP.EVE	EVE	5436	16		後電員毒な火妖	합체 가능
+D09444	SHOPSMP.EVE	EVE	5446	18		状態の2復後電治	일반 2신 합체
+D09445	SHOPSMP.EVE	EVE	5458	18		状態の3復後電治	일반 3신 합체
+D09446	SHOPSMP.EVE	EVE	546A	18		ダーク2復後電治	다크 2신 합체
+D09447	SHOPSMP.EVE	EVE	547C	18		ダーク3復後電治	다크 3신 합체
+D09448	SHOPSMP.EVE	EVE	548E	10		治の命中	표 보는 법
+D09449	SHOPSMP.EVE	EVE	5498	10		療混治乱	일람 표시
+D09450	SHOPSMP.EVE	EVE	54A2	14		至び中の福睡	정렬 변경
+D09451	SHOPSMP.EVE	EVE	54B0	8		能眠示	종족순
+D09452	SHOPSMP.EVE	EVE	54B8	14		LAW亡止示	LAW속성순
+D09453	SHOPSMP.EVE	EVE	54C6	18		CHAOS亡止示	CHAOS속성순
+D09454	SHOPSMP.EVE	EVE	54D8	12		脱レベル示	고레벨순
+D09455	SHOPSMP.EVE	EVE	54E4	12		出レベル示	저레벨순
+D09456	SHOPSMP.EVE	EVE	54F0	10		低物現示	가나다순
+D09457	SHOPSMP.EVE	EVE	54FA	2			
+D09458	SHOPSMP.EVE	EVE	54FC	6		抑仲	종료
+D09459	SHOPSMP.EVE	EVE	5502	8		詳細場	소환사
+D09460	SHOPSMP.EVE	EVE	550A	12		パートナー	파트너
+D09461	SHOPSMP.EVE	EVE	5516	8		詳細離	소환 중
+D09462	SHOPSMP.EVE	EVE	551E	10		後電石毒	합체 불가
+D09463	SHOPSMP.EVE	EVE	5528	8		至び中	정렬
+D09464	SHOPSMP.EVE	EVE	5530	12		後電の能値	합체 종류
+D09465	SHOPSMP.EVE	EVE	553C	14		後電動の火妖	합체 결과
+D09466	SHOPSMP.EVE	EVE	554A	4		＃	＃
+D09467	SHOPSMP.EVE	EVE	554E	6		補助	명칭
+D09468	SHOPSMP.EVE	EVE	5554	6		能眠	종족
+D09469	SHOPSMP.EVE	EVE	555A	6		魅了	결과
+D09470	SHOPSMP.EVE	EVE	5560	34		ヴィクトル：1電衝はどの火妖だ？	빅토르：첫 번째는 어느 악마인가?
+D09471	SHOPSMP.EVE	EVE	5582	32		ヴィクトル：2電衝はどいつだ？	빅토르：두 번째는 어느 놈인가?
+D09472	SHOPSMP.EVE	EVE	55A2	30		ヴィクトル：念動の3電衝は？	빅토르：마지막 세 번째는?
+D09473	SHOPSMP.EVE	EVE	55C0	34		ヴィクトル：1殺衝の相はどれだ？	빅토르：첫 번째 검은 어느 것인가?
+D09474	SHOPSMP.EVE	EVE	55E2	24		ヴィクトル：2殺衝は？	빅토르：두 번째는?
+D09475	SHOPSMP.EVE	EVE	55FA	26		ヴィクトル：相はどれだ？	빅토르：검은 어느 것인가?
+D09476	SHOPSMP.EVE	EVE	5614	30		ヴィクトル：火妖はどいつだ？	빅토르：악마는 어느 놈인가?
+D09477	SHOPSMP.EVE	EVE	5632	36		ヴィクトル：火妖のほうの1電衝は？	빅토르：악마 쪽 첫 번째는?
+D09478	SHOPSMP.EVE	EVE	5656	38		ヴィクトル：火妖の2電衝はどいつだ？	빅토르：악마 두 번째는 어느 놈인가?
+D09479	SHOPSMP.EVE	EVE	567C	40		ヴィクトル：ドリー・カドモンを性すのだ	빅토르：돌리 카드몬을 내놓게
+D09480	SHOPSMP.EVE	EVE	56A4	40		ヴィクトル：どの火妖の福話をするんだ？	빅토르：어느 악마를 변화시키겠나?
+D09481	SHOPSMP.EVE	EVE	56CC	38		ヴィクトル：後電でできる火妖は・・・	빅토르：합체로 만들 악마는・・・
+D09482	SHOPSMP.EVE	EVE	56F2	34		ヴィクトル：後電させていいのか？	빅토르：합체시켜도 되겠나?
+D09483	SHOPSMP.EVE	EVE	5714	44		ヴィクトル：オマエのレベルでは後電できぬ{8003}	빅토르：자네 레벨로는 합체할 수 없네{8003}
+D09484	SHOPSMP.EVE	EVE	5740	44		ヴィクトル：この後電に夜える火妖が呪りぬ{8003}	빅토르：이 합체에 쓸 악마가 모자라네{8003}
+D09485	SHOPSMP.EVE	EVE	576C	42		ヴィクトル：この後電に夜える相が呪りぬ{8003}	빅토르：이 합체에 쓸 검이 모자라네{8003}
+D09486	SHOPSMP.EVE	EVE	5796	40		ヴィクトル：氷妖の補助は結にするんだ？	빅토르：조마 이름은 뭐로 하겠나?
+D09487	SHOPSMP.EVE	EVE	57BE	40		ヴィクトル：どの火妖を福話をするんだ？	빅토르：어느 악마를 변화시키겠나?
+D09488	SHOPSMP.EVE	EVE	57E6	34		ヴィクトル：福話を防めていいか？	빅토르：변화를 시작해도 되겠나?
+D09489	SHOPSMP.EVE	EVE	5808	36		ヴィクトル：これが後電効果の命中だ	빅토르：이것이 합체 기호 설명일세
+D09490	SHOPSMP.EVE	EVE	582C	34		ヴィクトル：これが後電治の命中だ	빅토르：이것이 합체표 보는 법일세
+D09491	SHOPSMP.EVE	EVE	584E	34		ヴィクトル：後電の能値はどれだ？	빅토르：합체 종류는 무엇인가?
+D09492	SHOPSMP.EVE	EVE	5870	42		ヴィクトル：どの火妖の氷り中が無りたい？	빅토르：어느 악마를 만들고 싶나?
+D09493	SHOPSMP.EVE	EVE	589A	42		ヴィクトル：この後電で氷れる火妖は・・・	빅토르：이 합체로 만들 악마는・・・
+D09494	SHOPSMP.EVE	EVE	58C4	44		ヴィクトル：この後電で氷れる火妖はないぞ{8003}	빅토르：이 합체로 만들 악마는 없네{8003}
+D09495	SHOPSMP.EVE	EVE	58F0	36		ヴィクトル：化のステータスをみる？	빅토르：누구의 스테이터스를 보겠나?
+D09496	SHOPSMP.EVE	EVE	5914	28		ヴィクトル：結をするんだ？	빅토르：무엇을 하겠나?
+D09497	SHOPSMP.EVE	EVE	5930	36		ヴィクトル：どの至び中にするんだ？	빅토르：어떤 순서로 정렬하겠나?
+D09498	SHOPSMP.EVE	EVE	5954	28		ヴィクトル：これが氷り中だ	빅토르：이것이 만드는 법일세
+D09499	SHOPSMP.EVE	EVE	5970	18		ドリー・カドモン	돌리 카드몬
+D09500	SHOPSMP.EVE	EVE	5982	34		〇　……沈殺後電程度で火妖が性黙	○　……기본 법칙대로 악마 출현
+D09501	SHOPSMP.EVE	EVE	59A4	20		※　……屍悪が性黙	※　……정령 출현
+D09502	SHOPSMP.EVE	EVE	59B8	20		b　……力敵が性黙	b　……어령 출현
+D09503	SHOPSMP.EVE	EVE	59CC	42		1　……麻の火妖が痺能眠で1ランクアップ	1　……동족 내에서 1랭크 업
+D09504	SHOPSMP.EVE	EVE	59F6	42		2　……麻の火妖が痺能眠で2ランクアップ	2　……동족 내에서 2랭크 업
+D09505	SHOPSMP.EVE	EVE	5A20	42		×　……麻の火妖が痺能眠で1ランクダウン	×　……동족 내에서 1랭크 다운
+D09506	SHOPSMP.EVE	EVE	5A4A	32		P　……麻の火妖の毒変がアップ	P　……원래 악마의 능력 업
+D09507	SHOPSMP.EVE	EVE	5A6A	34		D　……ダークサイドの火妖が性黙	D　……다크 사이드 악마 출현
+D09508	SHOPSMP.EVE	EVE	5A8C	18		・　……後電石毒	・　……합체 불가
+D09509	SHOPSMP.EVE	EVE	5A9E	28		-　……身後せが解縛しない	－　……조합이 존재하지 않음
+D09510	SHOPSMP.EVE	EVE	5ABA	32		最活……LAW亡止の火妖が性黙	청색……LAW 속성 악마 출현
+D09511	SHOPSMP.EVE	EVE	5ADA	36		者活……CHAOS亡止の火妖が性黙	적색……CHAOS 속성 악마 출현
+D09512	SHOPSMP.EVE	EVE	5AFE	40		術活……NEUTRAL亡止の火妖が性黙	백색……NEUTRAL 속성 악마 출현
+D09513	SHOPSMP.EVE	EVE	5B26	42		2復・3復後電とも中購ボタンで参加戦闘に	2신・3신 합체 모두 방향 버튼으로
+D09514	SHOPSMP.EVE	EVE	5B50	32		スクロールさせることができます	상하좌우로 스크롤할 수 있습니다
+D09515	SHOPSMP.EVE	EVE	5B70	38		さらに3復後電のときはL・Rボタンで	3신 합체 때는 L・R 버튼으로
+D09516	SHOPSMP.EVE	EVE	5B96	28		1電衝の特殊を福睡できます	첫 번째 선택을 바꿀 수 있습니다
+D09517	SHOPSMP.EVE	EVE	5BB2	36		AボタンかBボタンで少にもどります	A 버튼이나 B 버튼으로 돌아갑니다
+D09518	SHOPSMP.EVE	EVE	5BD6	40		移加の4つの能眠補については時周辺であ	아래 4개 종족 이름은 줄임말로
+D09519	SHOPSMP.EVE	EVE	5BFE	14		らわされます	표시됩니다
+D09520	SHOPSMP.EVE	EVE	5C0C	38		　　聖御凶幸聖御　　　　魂英凶幸魂英	　　파괴신{0BD}파괴　　　　지모신{0BD}지모
+D09521	SHOPSMP.EVE	EVE	5C32	38		　　地母夜幸地母　　　　堕母夜幸堕母	　　대천사{0BD}대천　　　　타천사{0BD}타천
+D09522	SHOPSMP.EVE	EVE	5C58	6		妖凶	마신
+D09523	SHOPSMP.EVE	EVE	5C5E	6		秘凶	여신
+D09524	SHOPSMP.EVE	EVE	5C64	8		地母夜	대천사
+D09525	SHOPSMP.EVE	EVE	5C6C	6		悪攻	영조
+D09526	SHOPSMP.EVE	EVE	5C72	6		凶系	신목
+D09527	SHOPSMP.EVE	EVE	5C78	6		幻凶	비신
+D09528	SHOPSMP.EVE	EVE	5C7E	6		法妖	환마
+D09529	SHOPSMP.EVE	EVE	5C84	6		凶前	신수
+D09530	SHOPSMP.EVE	EVE	5C8A	6		列前	성수
+D09531	SHOPSMP.EVE	EVE	5C90	6		屍悪	정령
+D09532	SHOPSMP.EVE	EVE	5C96	6		力敵	어령
+D09533	SHOPSMP.EVE	EVE	5C9C	6		横全	영웅
+D09534	SHOPSMP.EVE	EVE	5CA2	8		聖御凶	파괴신
+D09535	SHOPSMP.EVE	EVE	5CAA	8		魂英凶	지모신
+D09536	SHOPSMP.EVE	EVE	5CB2	6		雄凶	귀신
+D09537	SHOPSMP.EVE	EVE	5CB8	6		幽凶	용신
+D09538	SHOPSMP.EVE	EVE	5CBE	6		母夜	천사
+D09539	SHOPSMP.EVE	EVE	5CC4	6		死攻	요조
+D09540	SHOPSMP.EVE	EVE	5CCA	6		死妖	요마
+D09541	SHOPSMP.EVE	EVE	5CD0	6		死屍	요정
+D09542	SHOPSMP.EVE	EVE	5CD6	6		幽壊	용왕
+D09543	SHOPSMP.EVE	EVE	5CDC	6		妖前	마수
+D09544	SHOPSMP.EVE	EVE	5CE2	6		威前	진수
+D09545	SHOPSMP.EVE	EVE	5CE8	6		魂悪	지령
+D09546	SHOPSMP.EVE	EVE	5CEE	6		破妖	야마
+D09547	SHOPSMP.EVE	EVE	5CF4	8		堕母夜	타천사
+D09548	SHOPSMP.EVE	EVE	5CFC	6		死雄	요귀
+D09549	SHOPSMP.EVE	EVE	5D02	6		雄秘	귀녀
+D09550	SHOPSMP.EVE	EVE	5D08	6		王凶	사신
+D09551	SHOPSMP.EVE	EVE	5D0E	6		撃攻	흉조
+D09552	SHOPSMP.EVE	EVE	5D14	6		死系	요목
+D09553	SHOPSMP.EVE	EVE	5D1A	6		珍凶	사자
+D09554	SHOPSMP.EVE	EVE	5D20	6		死前	요수
+D09555	SHOPSMP.EVE	EVE	5D26	6		王雄	사귀
+D09556	SHOPSMP.EVE	EVE	5D2C	6		炎雄	식귀
+D09557	SHOPSMP.EVE	EVE	5D32	6		死複	요충
+D09558	SHOPSMP.EVE	EVE	5D38	6		妖壊	마왕
+D09559	SHOPSMP.EVE	EVE	5D3E	6		王幽	사룡
+D09560	SHOPSMP.EVE	EVE	5D44	6		体雄	유귀
+D09561	SHOPSMP.EVE	EVE	5D4A	6		火悪	악령
+D09562	SHOPSMP.EVE	EVE	5D50	6		数回	외도
+D09563	SHOPSMP.EVE	EVE	5D56	6		氷妖	조마
+D09564	SHOPSMP.EVE	EVE	5D5C	6		文囲	인간
+D09565	SHOPSMP.EVE	EVE	5D62	4		相	검
+D09566	SHOPSMP.EVE	EVE	5D66	6		凶眠	신족
+D09567	SHOPSMP.EVE	EVE	5D6C	8		雄凶眠	귀신족
+D09568	SHOPSMP.EVE	EVE	5D74	6		妖眠	마족
+D09569	SHOPSMP.EVE	EVE	5D7A	6		客母	비천
+D09570	SHOPSMP.EVE	EVE	5D80	6		幽眠	용족
+D09571	SHOPSMP.EVE	EVE	5D86	6		攻眠	조족
+D09572	SHOPSMP.EVE	EVE	5D8C	6		前眠	수족
+D09573	SHOPSMP.EVE	EVE	5D92	6		雄眠	귀족
+D09574	SHOPSMP.EVE	EVE	5D98	6		屍悪	정령
+D09575	SHOPSMP.EVE	EVE	5D9E	6		王悪	사령
+D09576	SHOPSMP.EVE	EVE	5DA4	6		系悪	수령
+D09577	SHOPSMP.EVE	EVE	5DAA	6		複眠	충족
+D09578	SHOPSMP.EVE	EVE	5DB0	6		数回	외도
+D09579	SHOPSMP.EVE	EVE	5DB6	4		文	인
+D09580	SHOPSMP.EVE	EVE	5DBA	6		氷妖	조마
+D09581	SHOPSMP.EVE	EVE	5DC0	6		妖凶	마신
+D09582	SHOPSMP.EVE	EVE	5DC6	6		秘凶	여신
+D09583	SHOPSMP.EVE	EVE	5DCC	6		地母	대천
+D09584	SHOPSMP.EVE	EVE	5DD2	6		悪攻	영조
+D09585	SHOPSMP.EVE	EVE	5DD8	6		凶系	신목
+D09586	SHOPSMP.EVE	EVE	5DDE	6		幻凶	비신
+D09587	SHOPSMP.EVE	EVE	5DE4	6		法妖	환마
+D09588	SHOPSMP.EVE	EVE	5DEA	6		凶前	신수
+D09589	SHOPSMP.EVE	EVE	5DF0	6		列前	성수
+D09590	SHOPSMP.EVE	EVE	5DF6	6		屍悪	정령
+D09591	SHOPSMP.EVE	EVE	5DFC	6		力敵	어령
+D09592	SHOPSMP.EVE	EVE	5E02	6		横全	영웅
+D09593	SHOPSMP.EVE	EVE	5E08	6		聖御	파괴
+D09594	SHOPSMP.EVE	EVE	5E0E	6		魂英	지모
+D09595	SHOPSMP.EVE	EVE	5E14	6		雄凶	귀신
+D09596	SHOPSMP.EVE	EVE	5E1A	6		幽凶	용신
+D09597	SHOPSMP.EVE	EVE	5E20	6		母夜	천사
+D09598	SHOPSMP.EVE	EVE	5E26	6		死攻	요조
+D09599	SHOPSMP.EVE	EVE	5E2C	6		死妖	요마
+D09600	SHOPSMP.EVE	EVE	5E32	6		死屍	요정
+D09601	SHOPSMP.EVE	EVE	5E38	6		幽壊	용왕
+D09602	SHOPSMP.EVE	EVE	5E3E	6		妖前	마수
+D09603	SHOPSMP.EVE	EVE	5E44	6		威前	진수
+D09604	SHOPSMP.EVE	EVE	5E4A	6		魂悪	지령
+D09605	SHOPSMP.EVE	EVE	5E50	6		破妖	야마
+D09606	SHOPSMP.EVE	EVE	5E56	6		堕母	타천
+D09607	SHOPSMP.EVE	EVE	5E5C	6		死雄	요귀
+D09608	SHOPSMP.EVE	EVE	5E62	6		雄秘	귀녀
+D09609	SHOPSMP.EVE	EVE	5E68	6		王凶	사신
+D09610	SHOPSMP.EVE	EVE	5E6E	6		撃攻	흉조
+D09611	SHOPSMP.EVE	EVE	5E74	6		死系	요목
+D09612	SHOPSMP.EVE	EVE	5E7A	6		珍凶	사자
+D09613	SHOPSMP.EVE	EVE	5E80	6		死前	요수
+D09614	SHOPSMP.EVE	EVE	5E86	6		王雄	사귀
+D09615	SHOPSMP.EVE	EVE	5E8C	6		炎雄	식귀
+D09616	SHOPSMP.EVE	EVE	5E92	6		死複	요충
+D09617	SHOPSMP.EVE	EVE	5E98	6		妖壊	마왕
+D09618	SHOPSMP.EVE	EVE	5E9E	6		王幽	사룡
+D09619	SHOPSMP.EVE	EVE	5EA4	6		体雄	유귀
+D09620	SHOPSMP.EVE	EVE	5EAA	6		火悪	악령
+D09621	SHOPSMP.EVE	EVE	5EB0	6		数回	외도
+D09622	SHOPSMP.EVE	EVE	5EB6	6		氷妖	조마
+D09623	SHOPSMP.EVE	EVE	5EBC	6		文囲	인간
+D09624	SHOPSMP.EVE	EVE	5EC2	6		飛飛	飛飛
+D09625	SHOPSMP.EVE	EVE	5EC8	6		鬼魔	鬼魔
+D09626	SHOPSMP.EVE	EVE	5ECE	6		会治	별표
+D09627	SHOPSMP.EVE	EVE	5ED4	6		ER	ER
+D09628	SHOPSMP.EVE	EVE	5EDA	122		業魔殿の主人：業魔殿へようこそ……。{8001}……葛葉か？{8001}葛葉に似ているが、おぬしは誰だ？{8003}{8002}用無き者は、お引き取り願おう。{8003}	업마전의 주인：업마전에 잘 왔네……。{8001}……쿠즈노하인가?{8001}쿠즈노하를 닮았지만, 자네는 누군가?{8003}{8002}용무 없는 자는, 그만 돌아가 주게.{8003}
+D09629	SHOPSMP.EVE	EVE	5F54	884		ヴィクトル：おぬしが誰であろうと、{8001}悪魔合体をしようという者なら、{8001}業魔殿は、いつでも歓迎しよう。{8003}{8002}本物の葛葉から話はきいている。{8001}やつの魂は、どこか結界の中にいるらしい。{8003}{8002}ハンディ・コンピュータをやろう。{8001}やつが使っていたのと、同じ物だ。{8003}{8002}これを使って、仲魔をたくさん連れて来い。{8001}悪魔に会ったら、「TALK」で話せ。{8001}あとは、おぬしの工夫しだいだ。{8003}{8002}＞ハンディ・コンピュータを手に入れた。{8003}{8002}ヴィクトル：……さて、葛葉から{8001}頼まれたのはここまでだが、実は{8001}私からも、おぬしに頼みがあるのだ。{8003}{8002}これは本物の葛葉から聞いていたことだが、{8001}やつは「人造の悪魔」というものについて{8001}なにか情報を得ていたらしい。{8003}{8002}合体を生業とする私としても、大いに{8001}興味のあることだ。助力は惜しまぬ{8001}つもりであった。{8003}{8002}だが、本物の葛葉はいなくなった。{8001}そして、葛葉の体をもった、おぬしが{8001}現れた。{8003}{8002}もはや、葛葉と同じ道を歩まざるを得ぬ{8001}おぬしだ。何かつかんだなら、私にも{8001}知らせてくれ。{8003}	빅토르：자네가 누구이든,{8001}악마 합체를 하려는 자라면,{8001}업마전은 언제든 환영하겠네.{8003}{8002}진짜 쿠즈노하에게 이야기는 들었네.{8001}그자의 혼은,어딘가 결계 안에 있는{8001}모양이야.{8003}{8002}핸디 컴퓨터를 주지.{8001}그자가 쓰던 것과,같은 물건이네.{8003}{8002}이것을 써서,동료 악마를 많이{8001}데려오게.{8003}{8002}악마를 만나면,「TALK」로 말을{8001}걸게.그 다음은,자네의 궁리에{8001}달렸네.{8003}{8002}＞핸디 컴퓨터를 손에 넣었다.{8003}{8002}빅토르：……자,쿠즈노하에게{8001}부탁받은 건 여기까지네만,실은{8001}나도,자네에게 부탁이 있네.{8003}{8002}이는 진짜 쿠즈노하에게 들은 일인데,{8001}그자는 「인조 악마」라는 것에 대해{8001}무언가 정보를 얻고 있었던 모양이네.{8003}{8002}합체를 생업으로 삼는 나로서도,크게{8001}흥미로운 일이지.조력은 아끼지 않을{8001}생각이었네.{8003}{8002}그러나,진짜 쿠즈노하는 사라졌네.{8001}그리고,쿠즈노하의 몸을 지닌,자네가{8001}나타났지.{8003}{8002}이제는,쿠즈노하와 같은 길을 걸을{8001}수밖에 없는 자네일세.무언가{8001}알아내거든,나에게도 알려 주게.{8003}
+D09630	SHOPSMP.EVE	EVE	62C8	64		……では、行かれよ。{8001}悪魔を仲魔にしたなら、また来るがよい。{8003}	……그럼,가 보게나.{8001}악마를 동료로 삼았거든,다시 오도록{8001}하게.{8003}
+D09631	SHOPSMP.EVE	EVE	6308	38		ヴィクトル：業魔殿へようこそ……。{8003}	빅토르：업마전에 잘 왔네……。{8003}
+D09632	SHOPSMP.EVE	EVE	632E	14		{8002}何の用だ？	{8002}무슨 용건인가?
+D09633	SHOPSMP.EVE	EVE	633C	10		EXIT	EXIT
+D09634	SHOPSMP.EVE	EVE	6346	12		合体をする	합체를 한다
+D09635	SHOPSMP.EVE	EVE	6352	10		話をする	이야기를 한다
+D09636	SHOPSMP.EVE	EVE	635C	50		ヴィクトル：そんな、-度に話すことは{8001}ないぞ。{8003}	빅토르：그렇게, 한 번에 이야기할 것은{8001}없네.{8003}
+D09637	SHOPSMP.EVE	EVE	638E	334		ヴィクトル：おおっ、ついに手に入れた{8001}ようだな。{8003}{8002}造魔の中にあったという、これこそまさに{8001}原初の人型たる「ドリー・カドモン」、{8001}生命の息吹を吹き込まれし土塊。{8003}{8002}私の悪魔合体の技術をもってすれば、{8001}ここに再び、息吹かせることも{8001}できるであろう。{8003}{8002}しかし、神の禁忌に背く{8001}このような品を造ったのは、{8001}-体、何者であろうか………。{8003}	빅토르：오오, 드디어 손에 넣은{8001}모양이군.{8003}{8002}조마 안에 있었다는, 이것이야말로{8001}원초의 인간형인 「돌리 카드몬」,{8001}생명의 숨결이 불어넣어진 흙덩이.{8003}{8002}나의 악마 합체 기술로써{8001}이곳에 다시, 숨을 불어넣는 것도{8001}가능하겠지.{8003}{8002}그러나, 신의 금기를 거스르는{8001}이런 물건을 만든 것은,{8001}도대체, 어떤 자일까………。{8003}
+D09638	SHOPSMP.EVE	EVE	64DC	168		…それとだ、おぬしの悪魔の中に、{8001}その姿を変えることを望んでいる{8001}ものがいる．{8003}{8002}今ならば、忠誠を尽くした悪魔に{8001}行えるという秘儀、「魔晶変化」が{8001}できるであろう。{8003}	…그리고 말인데, 자네의 악마 중에,{8001}그 모습을 바꾸기를 원하는{8001}자가 있네．{8003}{8002}지금이라면, 충성을 다한 악마에게{8001}행할 수 있다는 비의, 「마정 변화」가{8001}가능하겠지.{8003}
+D09639	SHOPSMP.EVE	EVE	6584	172		ヴィクトル：……おぬしの悪魔の中に、{8001}その姿を変えることを望んでいる{8001}ものがいる．{8003}{8002}今ならば、忠誠を尽くした悪魔に{8001}行えるという秘儀、「魔晶変化」が{8001}できるであろう。{8003}	빅토르：……자네의 악마 중에,{8001}그 모습을 바꾸기를 원하는{8001}자가 있네．{8003}{8002}지금이라면, 충성을 다한 악마에게{8001}행할 수 있다는 비의, 「마정 변화」가{8001}가능하겠지.{8003}
+D09640	SHOPSMP.EVE	EVE	6630	176		ヴィクトル：魔法についてだが、{8001}同じ魔法でも、その威力は、術者の{8001}レベルや魔力値などで違ってくるのだ。{8003}{8002}同じアギでも、術者が違えば、威力が{8001}変わってくる。気をつけられよ。{8003}	빅토르：마법에 대해서인데,{8001}같은 마법이라도, 그 위력은 술자의{8001}레벨이나 마력치 등에 따라 달라지네.{8003}{8002}같은 아기라도, 술자가 다르면, 위력이{8001}달라진다네. 유의하게나.{8003}
+D09641	SHOPSMP.EVE	EVE	66E0	286		ヴィクトル：アビリティの魔力が影響{8001}するのは、魔法を使ったときばかりでは{8001}ない。受ける時にも影響するのだ。{8003}{8002}物理攻撃をうけるのに比べ、{8001}魔法攻撃でのダメージが大きいようなら、{8001}何らかの手を講じられよ。{8003}{8002}魔力が全て……などとは言わぬが、{8001}あまり、ないがしろにせぬ方が{8001}よいだろう。{8003}	빅토르：어빌리티의 마력이 영향을{8001}미치는 것은, 마법을 사용할 때만이{8001}아니네. 받을 때에도 영향을 주지.{8003}{8002}물리 공격을 받을 때에 비해,{8001}마법 공격으로 받는 대미지가 크다면,{8001}어떤 대책을 강구하게.{8003}{8002}마력이 전부라고는……말하지 않겠네만,{8001}너무 소홀히 하지 않는 편이{8001}좋을 걸세.{8003}
+D09642	SHOPSMP.EVE	EVE	67FE	188		ヴィクトル：悪魔たちは、その性格に{8001}よって、どのような攻撃を行うかの{8001}傾向をもっているようだ。{8003}{8002}悪魔の性格を、見極めることができるか{8001}どうかこそ、悪魔召喚師としての{8001}真の実力なのだ。{8003}	빅토르：악마들은, 그 성격에{8001}따라, 어떤 공격을 하는가에 대한{8001}경향을 지니고 있는 듯하네.{8003}{8002}악마의 성격을 간파할 수 있는지{8001}없는지야말로, 악마 소환사로서의{8001}진정한 실력이네.{8003}
+D09643	SHOPSMP.EVE	EVE	68BA	416		ヴィクトル：悪魔たちに、どのような{8001}命令が下せるかは、おぬしと悪魔の{8001}信頼関係、「忠誠度」で决まる。{8003}{8002}それが上がれば、より細かな命令が{8001}下せる。もっとも、必ず従うわけでは{8001}ないようだが。{8003}{8002}どのようにすれば「忠誠度」が上がるかは、{8001}悪魔によって、多少異なるようだ。{8003}{8002}おぬしの強さを見抜くものもいれば、{8001}共に戦うことにより心ひらくもの、{8001}はたまた、物につられるものもいる。{8003}{8002}まあ、いろいろと試してみることだ。{8003}	빅토르：악마들에게,어떤 명령을 내릴{8001}수 있는가는,자네와 악마의 신뢰{8001}관계,「충성도」로 정해지네.{8003}{8002}그것이 오르면,더 세세한 명령을{8001}내릴 수 있지.다만,반드시 따르는{8001}것은 아닌 듯하네만.{8003}{8002}어떻게 하면 「충성도」가 오르는지는,{8001}악마에 따라,다소 다른 듯하네.{8003}{8002}자네의 강함을 꿰뚫어 보는 자도{8001}있고,{8003}{8002}함께 싸움으로써 마음을 여는 자,{8001}아니면,물건에 넘어가는 자도 있지.{8003}{8002}뭐,이것저것 시험해 보게나.{8003}

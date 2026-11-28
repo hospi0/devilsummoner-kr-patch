@@ -1,0 +1,425 @@
+파일	원문	번역	범위	메모
+LOAD.BIN	図書館	도서관	all	장소 이름 칸
+SAVE.BIN	図書館	도서관	all	장소 이름 칸
+MAZE.BIN	図書館	도서관	all	장소 이름 칸
+AUTOMAPC.BIN	図書館	도서관	all	장소 이름 칸
+MAZEDATA/*	図書館	도서관	all	장소 이름 칸
+LOAD.BIN	矢東ビル	야토빌딩	all	장소 이름 칸
+SAVE.BIN	矢東ビル	야토빌딩	all	장소 이름 칸
+MAZE.BIN	矢東ビル	야토빌딩	all	장소 이름 칸
+AUTOMAPC.BIN	矢東ビル	야토빌딩	all	장소 이름 칸
+MAZEDATA/*	矢東ビル	야토빌딩	all	장소 이름 칸
+LOAD.BIN	工事現場	공사현장	all	장소 이름 칸
+SAVE.BIN	工事現場	공사현장	all	장소 이름 칸
+MAZE.BIN	工事現場	공사현장	all	장소 이름 칸
+AUTOMAPC.BIN	工事現場	공사현장	all	장소 이름 칸
+MAZEDATA/*	工事現場	공사현장	all	장소 이름 칸
+LOAD.BIN	臨海病院	임해병원	all	장소 이름 칸
+SAVE.BIN	臨海病院	임해병원	all	장소 이름 칸
+MAZE.BIN	臨海病院	임해병원	all	장소 이름 칸
+AUTOMAPC.BIN	臨海病院	임해병원	all	장소 이름 칸
+MAZEDATA/*	臨海病院	임해병원	all	장소 이름 칸
+LOAD.BIN	矢来銀座	긴자거리	all	장소 이름 칸
+SAVE.BIN	矢来銀座	긴자거리	all	장소 이름 칸
+MAZE.BIN	矢来銀座	긴자거리	all	장소 이름 칸
+AUTOMAPC.BIN	矢来銀座	긴자거리	all	장소 이름 칸
+MAZEDATA/*	矢来銀座	긴자거리	all	장소 이름 칸
+LOAD.BIN	警察署	경찰서	all	장소 이름 칸
+SAVE.BIN	警察署	경찰서	all	장소 이름 칸
+MAZE.BIN	警察署	경찰서	all	장소 이름 칸
+AUTOMAPC.BIN	警察署	경찰서	all	장소 이름 칸
+MAZEDATA/*	警察署	경찰서	all	장소 이름 칸
+LOAD.BIN	カーサ乾	카사이누	all	장소 이름 칸
+SAVE.BIN	カーサ乾	카사이누	all	장소 이름 칸
+MAZE.BIN	カーサ乾	카사이누	all	장소 이름 칸
+AUTOMAPC.BIN	カーサ乾	카사이누	all	장소 이름 칸
+MAZEDATA/*	カーサ乾	카사이누	all	장소 이름 칸
+LOAD.BIN	北山大学	키타대학	all	장소 이름 칸
+SAVE.BIN	北山大学	키타대학	all	장소 이름 칸
+MAZE.BIN	北山大学	키타대학	all	장소 이름 칸
+AUTOMAPC.BIN	北山大学	키타대학	all	장소 이름 칸
+MAZEDATA/*	北山大学	키타대학	all	장소 이름 칸
+LOAD.BIN	大学本館	대학본관	all	장소 이름 칸
+SAVE.BIN	大学本館	대학본관	all	장소 이름 칸
+MAZE.BIN	大学本館	대학본관	all	장소 이름 칸
+AUTOMAPC.BIN	大学本館	대학본관	all	장소 이름 칸
+MAZEDATA/*	大学本館	대학본관	all	장소 이름 칸
+LOAD.BIN	地下水道	지하수도	all	장소 이름 칸
+SAVE.BIN	地下水道	지하수도	all	장소 이름 칸
+MAZE.BIN	地下水道	지하수도	all	장소 이름 칸
+AUTOMAPC.BIN	地下水道	지하수도	all	장소 이름 칸
+MAZEDATA/*	地下水道	지하수도	all	장소 이름 칸
+LOAD.BIN	笠置山	카사기산	all	장소 이름 칸
+SAVE.BIN	笠置山	카사기산	all	장소 이름 칸
+MAZE.BIN	笠置山	카사기산	all	장소 이름 칸
+AUTOMAPC.BIN	笠置山	카사기산	all	장소 이름 칸
+MAZEDATA/*	笠置山	카사기산	all	장소 이름 칸
+LOAD.BIN	かさぎ荘	카사기장	all	장소 이름 칸
+SAVE.BIN	かさぎ荘	카사기장	all	장소 이름 칸
+MAZE.BIN	かさぎ荘	카사기장	all	장소 이름 칸
+AUTOMAPC.BIN	かさぎ荘	카사기장	all	장소 이름 칸
+MAZEDATA/*	かさぎ荘	카사기장	all	장소 이름 칸
+LOAD.BIN	氷川神社	히카와	all	장소 이름 칸
+SAVE.BIN	氷川神社	히카와	all	장소 이름 칸
+MAZE.BIN	氷川神社	히카와	all	장소 이름 칸
+AUTOMAPC.BIN	氷川神社	히카와	all	장소 이름 칸
+MAZEDATA/*	氷川神社	히카와	all	장소 이름 칸
+LOAD.BIN	博物館	박물관	all	장소 이름 칸
+SAVE.BIN	博物館	박물관	all	장소 이름 칸
+MAZE.BIN	博物館	박물관	all	장소 이름 칸
+AUTOMAPC.BIN	博物館	박물관	all	장소 이름 칸
+MAZEDATA/*	博物館	박물관	all	장소 이름 칸
+LOAD.BIN	新市庁舎	신시청사	all	장소 이름 칸
+SAVE.BIN	新市庁舎	신시청사	all	장소 이름 칸
+MAZE.BIN	新市庁舎	신시청사	all	장소 이름 칸
+AUTOMAPC.BIN	新市庁舎	신시청사	all	장소 이름 칸
+MAZEDATA/*	新市庁舎	신시청사	all	장소 이름 칸
+LOAD.BIN	古墳迷宮	고분미궁	all	장소 이름 칸
+SAVE.BIN	古墳迷宮	고분미궁	all	장소 이름 칸
+MAZE.BIN	古墳迷宮	고분미궁	all	장소 이름 칸
+AUTOMAPC.BIN	古墳迷宮	고분미궁	all	장소 이름 칸
+MAZEDATA/*	古墳迷宮	고분미궁	all	장소 이름 칸
+LOAD.BIN	妖樹林	요수림	all	장소 이름 칸
+SAVE.BIN	妖樹林	요수림	all	장소 이름 칸
+MAZE.BIN	妖樹林	요수림	all	장소 이름 칸
+AUTOMAPC.BIN	妖樹林	요수림	all	장소 이름 칸
+MAZEDATA/*	妖樹林	요수림	all	장소 이름 칸
+LOAD.BIN	擬似異界	의사이계	all	장소 이름 칸
+SAVE.BIN	擬似異界	의사이계	all	장소 이름 칸
+MAZE.BIN	擬似異界	의사이계	all	장소 이름 칸
+AUTOMAPC.BIN	擬似異界	의사이계	all	장소 이름 칸
+MAZEDATA/*	擬似異界	의사이계	all	장소 이름 칸
+LOAD.BIN	無間地獄	무간지옥	all	장소 이름 칸
+SAVE.BIN	無間地獄	무간지옥	all	장소 이름 칸
+MAZE.BIN	無間地獄	무간지옥	all	장소 이름 칸
+AUTOMAPC.BIN	無間地獄	무간지옥	all	장소 이름 칸
+MAZEDATA/*	無間地獄	무간지옥	all	장소 이름 칸
+LOAD.BIN	中華街	중화거리	all	장소 이름 칸
+SAVE.BIN	中華街	중화거리	all	장소 이름 칸
+MAZE.BIN	中華街	중화거리	all	장소 이름 칸
+AUTOMAPC.BIN	中華街	중화거리	all	장소 이름 칸
+MAZEDATA/*	中華街	중화거리	all	장소 이름 칸
+LOAD.BIN	電波塔	전파탑	all	장소 이름 칸
+SAVE.BIN	電波塔	전파탑	all	장소 이름 칸
+MAZE.BIN	電波塔	전파탑	all	장소 이름 칸
+AUTOMAPC.BIN	電波塔	전파탑	all	장소 이름 칸
+MAZEDATA/*	電波塔	전파탑	all	장소 이름 칸
+LOAD.BIN	首領邸	수령저택	all	장소 이름 칸
+SAVE.BIN	首領邸	수령저택	all	장소 이름 칸
+MAZE.BIN	首領邸	수령저택	all	장소 이름 칸
+AUTOMAPC.BIN	首領邸	수령저택	all	장소 이름 칸
+MAZEDATA/*	首領邸	수령저택	all	장소 이름 칸
+LOAD.BIN	地下階	지하층	all	장소 이름 칸
+SAVE.BIN	地下階	지하층	all	장소 이름 칸
+MAZE.BIN	地下階	지하층	all	장소 이름 칸
+AUTOMAPC.BIN	地下階	지하층	all	장소 이름 칸
+MAZEDATA/*	地下階	지하층	all	장소 이름 칸
+LOAD.BIN	異界	이계	all	장소 이름 칸
+SAVE.BIN	異界	이계	all	장소 이름 칸
+MAZE.BIN	異界	이계	all	장소 이름 칸
+AUTOMAPC.BIN	異界	이계	all	장소 이름 칸
+MAZEDATA/*	異界	이계	all	장소 이름 칸
+DA_3D.BIN	魔神	마신	all	장소·종족 이름 칸
+EVENT.BIN	魔神	마신	all	장소·종족 이름 칸
+NORMCOM.BIN	魔神	마신	all	장소·종족 이름 칸
+COMBAT.BIN	魔神	마신	all	장소·종족 이름 칸
+DA_3D.BIN	女神	여신	all	장소·종족 이름 칸
+EVENT.BIN	女神	여신	all	장소·종족 이름 칸
+NORMCOM.BIN	女神	여신	all	장소·종족 이름 칸
+COMBAT.BIN	女神	여신	all	장소·종족 이름 칸
+DA_3D.BIN	大天使	대천사	all	장소·종족 이름 칸
+EVENT.BIN	大天使	대천사	all	장소·종족 이름 칸
+NORMCOM.BIN	大天使	대천사	all	장소·종족 이름 칸
+COMBAT.BIN	大天使	대천사	all	장소·종족 이름 칸
+DA_3D.BIN	霊鳥	영조	all	장소·종족 이름 칸
+EVENT.BIN	霊鳥	영조	all	장소·종족 이름 칸
+NORMCOM.BIN	霊鳥	영조	all	장소·종족 이름 칸
+COMBAT.BIN	霊鳥	영조	all	장소·종족 이름 칸
+DA_3D.BIN	神樹	신목	all	장소·종족 이름 칸
+EVENT.BIN	神樹	신목	all	장소·종족 이름 칸
+NORMCOM.BIN	神樹	신목	all	장소·종족 이름 칸
+COMBAT.BIN	神樹	신목	all	장소·종족 이름 칸
+DA_3D.BIN	秘神	비신	all	장소·종족 이름 칸
+EVENT.BIN	秘神	비신	all	장소·종족 이름 칸
+NORMCOM.BIN	秘神	비신	all	장소·종족 이름 칸
+COMBAT.BIN	秘神	비신	all	장소·종족 이름 칸
+DA_3D.BIN	幻魔	환마	all	장소·종족 이름 칸
+EVENT.BIN	幻魔	환마	all	장소·종족 이름 칸
+NORMCOM.BIN	幻魔	환마	all	장소·종족 이름 칸
+COMBAT.BIN	幻魔	환마	all	장소·종족 이름 칸
+DA_3D.BIN	神獣	신수	all	장소·종족 이름 칸
+EVENT.BIN	神獣	신수	all	장소·종족 이름 칸
+NORMCOM.BIN	神獣	신수	all	장소·종족 이름 칸
+COMBAT.BIN	神獣	신수	all	장소·종족 이름 칸
+DA_3D.BIN	聖獣	성수	all	장소·종족 이름 칸
+EVENT.BIN	聖獣	성수	all	장소·종족 이름 칸
+NORMCOM.BIN	聖獣	성수	all	장소·종족 이름 칸
+COMBAT.BIN	聖獣	성수	all	장소·종족 이름 칸
+DA_3D.BIN	精霊	정령	all	장소·종족 이름 칸
+EVENT.BIN	精霊	정령	all	장소·종족 이름 칸
+NORMCOM.BIN	精霊	정령	all	장소·종족 이름 칸
+COMBAT.BIN	精霊	정령	all	장소·종족 이름 칸
+DA_3D.BIN	御魂	어령	all	장소·종족 이름 칸
+EVENT.BIN	御魂	어령	all	장소·종족 이름 칸
+NORMCOM.BIN	御魂	어령	all	장소·종족 이름 칸
+COMBAT.BIN	御魂	어령	all	장소·종족 이름 칸
+DA_3D.BIN	英雄	영웅	all	장소·종족 이름 칸
+EVENT.BIN	英雄	영웅	all	장소·종족 이름 칸
+NORMCOM.BIN	英雄	영웅	all	장소·종족 이름 칸
+COMBAT.BIN	英雄	영웅	all	장소·종족 이름 칸
+DA_3D.BIN	破壊神	파괴신	all	장소·종족 이름 칸
+EVENT.BIN	破壊神	파괴신	all	장소·종족 이름 칸
+NORMCOM.BIN	破壊神	파괴신	all	장소·종족 이름 칸
+COMBAT.BIN	破壊神	파괴신	all	장소·종족 이름 칸
+DA_3D.BIN	地母神	지모신	all	장소·종족 이름 칸
+EVENT.BIN	地母神	지모신	all	장소·종족 이름 칸
+NORMCOM.BIN	地母神	지모신	all	장소·종족 이름 칸
+COMBAT.BIN	地母神	지모신	all	장소·종족 이름 칸
+DA_3D.BIN	鬼神	귀신	all	장소·종족 이름 칸
+EVENT.BIN	鬼神	귀신	all	장소·종족 이름 칸
+NORMCOM.BIN	鬼神	귀신	all	장소·종족 이름 칸
+COMBAT.BIN	鬼神	귀신	all	장소·종족 이름 칸
+DA_3D.BIN	龍神	용신	all	장소·종족 이름 칸
+EVENT.BIN	龍神	용신	all	장소·종족 이름 칸
+NORMCOM.BIN	龍神	용신	all	장소·종족 이름 칸
+COMBAT.BIN	龍神	용신	all	장소·종족 이름 칸
+DA_3D.BIN	天使	천사	all	장소·종족 이름 칸
+EVENT.BIN	天使	천사	all	장소·종족 이름 칸
+NORMCOM.BIN	天使	천사	all	장소·종족 이름 칸
+COMBAT.BIN	天使	천사	all	장소·종족 이름 칸
+DA_3D.BIN	妖鳥	요조	all	장소·종족 이름 칸
+EVENT.BIN	妖鳥	요조	all	장소·종족 이름 칸
+NORMCOM.BIN	妖鳥	요조	all	장소·종족 이름 칸
+COMBAT.BIN	妖鳥	요조	all	장소·종족 이름 칸
+DA_3D.BIN	妖魔	요마	all	장소·종족 이름 칸
+EVENT.BIN	妖魔	요마	all	장소·종족 이름 칸
+NORMCOM.BIN	妖魔	요마	all	장소·종족 이름 칸
+COMBAT.BIN	妖魔	요마	all	장소·종족 이름 칸
+DA_3D.BIN	妖精	요정	all	장소·종족 이름 칸
+EVENT.BIN	妖精	요정	all	장소·종족 이름 칸
+NORMCOM.BIN	妖精	요정	all	장소·종족 이름 칸
+COMBAT.BIN	妖精	요정	all	장소·종족 이름 칸
+DA_3D.BIN	龍王	용왕	all	장소·종족 이름 칸
+EVENT.BIN	龍王	용왕	all	장소·종족 이름 칸
+NORMCOM.BIN	龍王	용왕	all	장소·종족 이름 칸
+COMBAT.BIN	龍王	용왕	all	장소·종족 이름 칸
+DA_3D.BIN	魔獣	마수	all	장소·종족 이름 칸
+EVENT.BIN	魔獣	마수	all	장소·종족 이름 칸
+NORMCOM.BIN	魔獣	마수	all	장소·종족 이름 칸
+COMBAT.BIN	魔獣	마수	all	장소·종족 이름 칸
+DA_3D.BIN	珍獣	진수	all	장소·종족 이름 칸
+EVENT.BIN	珍獣	진수	all	장소·종족 이름 칸
+NORMCOM.BIN	珍獣	진수	all	장소·종족 이름 칸
+COMBAT.BIN	珍獣	진수	all	장소·종족 이름 칸
+DA_3D.BIN	地霊	지령	all	장소·종족 이름 칸
+EVENT.BIN	地霊	지령	all	장소·종족 이름 칸
+NORMCOM.BIN	地霊	지령	all	장소·종족 이름 칸
+COMBAT.BIN	地霊	지령	all	장소·종족 이름 칸
+DA_3D.BIN	夜魔	야마	all	장소·종족 이름 칸
+EVENT.BIN	夜魔	야마	all	장소·종족 이름 칸
+NORMCOM.BIN	夜魔	야마	all	장소·종족 이름 칸
+COMBAT.BIN	夜魔	야마	all	장소·종족 이름 칸
+DA_3D.BIN	堕天使	타천사	all	장소·종족 이름 칸
+EVENT.BIN	堕天使	타천사	all	장소·종족 이름 칸
+NORMCOM.BIN	堕天使	타천사	all	장소·종족 이름 칸
+COMBAT.BIN	堕天使	타천사	all	장소·종족 이름 칸
+DA_3D.BIN	妖鬼	요귀	all	장소·종족 이름 칸
+EVENT.BIN	妖鬼	요귀	all	장소·종족 이름 칸
+NORMCOM.BIN	妖鬼	요귀	all	장소·종족 이름 칸
+COMBAT.BIN	妖鬼	요귀	all	장소·종족 이름 칸
+DA_3D.BIN	鬼女	귀녀	all	장소·종족 이름 칸
+EVENT.BIN	鬼女	귀녀	all	장소·종족 이름 칸
+NORMCOM.BIN	鬼女	귀녀	all	장소·종족 이름 칸
+COMBAT.BIN	鬼女	귀녀	all	장소·종족 이름 칸
+DA_3D.BIN	邪神	사신	all	장소·종족 이름 칸
+EVENT.BIN	邪神	사신	all	장소·종족 이름 칸
+NORMCOM.BIN	邪神	사신	all	장소·종족 이름 칸
+COMBAT.BIN	邪神	사신	all	장소·종족 이름 칸
+DA_3D.BIN	凶鳥	흉조	all	장소·종족 이름 칸
+EVENT.BIN	凶鳥	흉조	all	장소·종족 이름 칸
+NORMCOM.BIN	凶鳥	흉조	all	장소·종족 이름 칸
+COMBAT.BIN	凶鳥	흉조	all	장소·종족 이름 칸
+DA_3D.BIN	妖樹	요목	all	장소·종족 이름 칸
+EVENT.BIN	妖樹	요목	all	장소·종족 이름 칸
+NORMCOM.BIN	妖樹	요목	all	장소·종족 이름 칸
+COMBAT.BIN	妖樹	요목	all	장소·종족 이름 칸
+DA_3D.BIN	死神	사자	all	장소·종족 이름 칸
+EVENT.BIN	死神	사자	all	장소·종족 이름 칸
+NORMCOM.BIN	死神	사자	all	장소·종족 이름 칸
+COMBAT.BIN	死神	사자	all	장소·종족 이름 칸
+DA_3D.BIN	妖獣	요수	all	장소·종족 이름 칸
+EVENT.BIN	妖獣	요수	all	장소·종족 이름 칸
+NORMCOM.BIN	妖獣	요수	all	장소·종족 이름 칸
+COMBAT.BIN	妖獣	요수	all	장소·종족 이름 칸
+DA_3D.BIN	邪鬼	사귀	all	장소·종족 이름 칸
+EVENT.BIN	邪鬼	사귀	all	장소·종족 이름 칸
+NORMCOM.BIN	邪鬼	사귀	all	장소·종족 이름 칸
+COMBAT.BIN	邪鬼	사귀	all	장소·종족 이름 칸
+DA_3D.BIN	屍鬼	식귀	all	장소·종족 이름 칸
+EVENT.BIN	屍鬼	식귀	all	장소·종족 이름 칸
+NORMCOM.BIN	屍鬼	식귀	all	장소·종족 이름 칸
+COMBAT.BIN	屍鬼	식귀	all	장소·종족 이름 칸
+DA_3D.BIN	妖虫	요충	all	장소·종족 이름 칸
+EVENT.BIN	妖虫	요충	all	장소·종족 이름 칸
+NORMCOM.BIN	妖虫	요충	all	장소·종족 이름 칸
+COMBAT.BIN	妖虫	요충	all	장소·종족 이름 칸
+DA_3D.BIN	魔王	마왕	all	장소·종족 이름 칸
+EVENT.BIN	魔王	마왕	all	장소·종족 이름 칸
+NORMCOM.BIN	魔王	마왕	all	장소·종족 이름 칸
+COMBAT.BIN	魔王	마왕	all	장소·종족 이름 칸
+DA_3D.BIN	邪龍	사룡	all	장소·종족 이름 칸
+EVENT.BIN	邪龍	사룡	all	장소·종족 이름 칸
+NORMCOM.BIN	邪龍	사룡	all	장소·종족 이름 칸
+COMBAT.BIN	邪龍	사룡	all	장소·종족 이름 칸
+DA_3D.BIN	幽鬼	유귀	all	장소·종족 이름 칸
+EVENT.BIN	幽鬼	유귀	all	장소·종족 이름 칸
+NORMCOM.BIN	幽鬼	유귀	all	장소·종족 이름 칸
+COMBAT.BIN	幽鬼	유귀	all	장소·종족 이름 칸
+DA_3D.BIN	悪霊	악령	all	장소·종족 이름 칸
+EVENT.BIN	悪霊	악령	all	장소·종족 이름 칸
+NORMCOM.BIN	悪霊	악령	all	장소·종족 이름 칸
+COMBAT.BIN	悪霊	악령	all	장소·종족 이름 칸
+DA_3D.BIN	外道	외도	all	장소·종족 이름 칸
+EVENT.BIN	外道	외도	all	장소·종족 이름 칸
+NORMCOM.BIN	外道	외도	all	장소·종족 이름 칸
+COMBAT.BIN	外道	외도	all	장소·종족 이름 칸
+DA_3D.BIN	造魔	조마	all	장소·종족 이름 칸
+EVENT.BIN	造魔	조마	all	장소·종족 이름 칸
+NORMCOM.BIN	造魔	조마	all	장소·종족 이름 칸
+COMBAT.BIN	造魔	조마	all	장소·종족 이름 칸
+DA_3D.BIN	人間	인간	all	장소·종족 이름 칸
+EVENT.BIN	人間	인간	all	장소·종족 이름 칸
+NORMCOM.BIN	人間	인간	all	장소·종족 이름 칸
+COMBAT.BIN	人間	인간	all	장소·종족 이름 칸
+CFG_SET.BIN	バトルメッセージ	전투 메시지	sub	
+CFG_SET.BIN	オートマッピング	오토 매핑	sub	
+CFG_SET.BIN	パーティーパネル	파티 패널	sub	
+CFG_SET.BIN	デビルアナライズ	데빌 애널라이즈	sub	
+CFG_SET.BIN	サウンド	사운드	sub	
+CFG_SET.BIN	魔法の表示順序	마법 표시순	sub	
+CFG_SET.BIN	ITEM表示順序	ITEM 표시순	sub	
+CFG_SET.BIN	速い	빠름	sub	
+CFG_SET.BIN	普通	보통	sub	
+CFG_SET.BIN	遅い	느림	sub	
+CFG_SET.BIN	固定	고정	sub	
+CFG_SET.BIN	フリー	프리	sub	
+CFG_SET.BIN	グラフ	그래프	sub	
+CFG_SET.BIN	通常表示	정순	sub	
+CFG_SET.BIN	逆順表示	역순	sub	
+CFG_SET.BIN	ステレオ	스테레오	sub	
+CFG_SET.BIN	モノラル	모노럴	sub	
+CFG_SET.BIN	コントロールパッド	컨트롤 패드	sub	
+CFG_SET.BIN	ノーマル	노멀	sub	
+CFG_SET.BIN	カスタム	커스텀	sub	
+CFG_SET.BIN	回復	회복	sub	
+CFG_SET.BIN	補助・特殊攻撃	보조・특수공격	sub	
+CFG_SET.BIN	攻撃補助	공격보조	sub	
+CFG_SET.BIN	硝費タイプ	소모품	sub	
+CFG_SET.BIN	宝石	보석	sub	
+CFG_SET.BIN	装備タイプ	장비품	sub	
+CFG_SET.BIN	スタート：設定変更	시작：설정 변경	sub	
+CFG_SET.BIN	スタート：設定終了	시작：설정 종료	sub	
+MAZE.BIN	＞誰かいる。話しかけますか？	＞누군가 있다。말을 걸까？	sub	
+MAZE.BIN	操作不能です	조작 불가	sub	
+MAZE.BIN	めぼしい物は無かった	쓸 만한 건 없었다	sub	
+MAZE.BIN	何も見つからなかった	아무것도 못 찾았다	sub	
+MAZE.BIN	アイテムがいっぱいだ	아이템이 가득 찼다	sub	
+MAZE.BIN	すでにしらべている	이미 조사했다	sub	
+MAZE.BIN	を手に入れた	 획득!	sub	
+MAZE.BIN	はいっぱいだ	 가득 참	sub	
+MAZE.BIN	を見つけた	 발견!	sub	
+MAZE.BIN	悪魔に不意をつかれた	악마에게 기습당했다	sub	
+MAZE.BIN	悪魔に後ろをとられた	악마에게 뒤를 잡혔다	sub	
+MAZE.BIN	先制攻撃のチャンス	선제공격 찬스	sub	
+MAZE.BIN	効果がなかった	효과가 없었다	sub	
+MAZE.BIN	オートリカバーON	오토 리커버 ON	sub	
+BTL_HELP.DAT	防御系の行動を「VICE」で選択	방어 행동을「VICE」로 선택	sub	
+BTL_HELP.DAT	COMP内へ帰還	COMP로 귀환	sub	
+LOAD.BIN	このままゲームを開始した場合記録を保存することができません。	이대로 게임을 시작하면 기록을 저장할 수 없습니다.	sub	
+LOAD.BIN	それでもゲームを開始する場合はスタートボタンを押して下さい。	그래도 시작하려면 스타트 버튼을 눌러 주십시오.	sub	
+LOAD.BIN	このゲームの記録を、保存するためには、	이 게임의 기록을 저장하려면,	sub	
+LOAD.BIN	の空き容量が必要です。	의 여유 용량 필요.	sub	
+LOAD.BIN	セガサターン本体の保存データ管理画面で他ゲームの記録を硝す、またはカートリッジ	세가새턴 데이터 관리 화면에서 다른 게임 기록을 지우거나 카트리지	sub	
+LOAD.BIN	にコピーしてからゲームを再スタートして下さい。	에 복사한 후 다시 시작해 주십시오.	sub	
+LOAD.BIN	ファイルを正しくロードできませんでした。	파일을 제대로 로드하지 못했습니다.	sub	
+LOAD.BIN	未_使_用	미　사　용	sub	
+SAVE.BIN	未_使_用	미　사　용	sub	
+LOAD.BIN	容量不足のためセーブできません	용량 부족으로 세이브 불가	sub	
+SAVE.BIN	容量不足のためセーブできません	용량 부족으로 세이브 불가	sub	
+LOAD.BIN	セーブには	세이브에는	sub	
+SAVE.BIN	セーブには	세이브에는	sub	
+LOAD.BIN	ブロックが必要です	블록이 필요합니다	sub	
+SAVE.BIN	ブロックが必要です	블록이 필요합니다	sub	
+LOAD.BIN	やり直してください。	다시 해 주십시오.	sub	
+SAVE.BIN	やり直してください。	다시 해 주십시오.	sub	
+SAVE.BIN	正しく記録を保存できませんでした。	기록을 저장하지 못했습니다.	sub	
+SAVE.BIN	記録の更新をしますか？	기록을 갱신할까요？	sub	
+SAVE.BIN	ゲームを終了しますか？	게임을 종료할까요？	sub	
+SAVE.BIN	記録を保存できません。	저장할 수 없습니다.	sub	
+SAVE.BIN	記録には	기록에는	sub	
+SAVE.BIN	ブロックの容量が必要です。	블록 용량이 필요합니다.	sub	
+LOAD.BIN	自宅	자택	sub	
+SAVE.BIN	自宅	자택	sub	
+LOAD.BIN	探偵事務所	탐정사무소	sub	
+SAVE.BIN	探偵事務所	탐정사무소	sub	
+LOAD.BIN	朝日区_臨海公園笠置山_矢来区_中央区_雲雀ヶ丘	아사히구임해공원카사기산야라이구중앙구 히바리 	full	
+SAVE.BIN	朝日区_臨海公園笠置山_矢来区_中央区_雲雀ヶ丘	아사히구임해공원카사기산야라이구중앙구 히바리 	full	
+NORMHELP.DAT	＜アイテム＞	＜아이템＞	@4EC	
+NORMHELP.DAT	現在選択中のアイテムを放棄	선택 중인 아이템을 버림	sub	
+NORMHELP.DAT	＜パーティー属性・エラー＞	＜파티 속성・오류＞	sub	
+NORMHELP.DAT	パーティー属性と異なる属性の仲魔を選択中	파티와 속성이 다른 동료를 선택 중	sub	
+NORMHELP.DAT	＜パーティーの編	＜파티 편성＞ 	sub	
+MAP2D.BIN	_朝日区	아사히구	sub	
+MAP2D.BIN	_臨海公園	 임해공원	sub	
+MAP2D.BIN	笠置山	카사기	sub	
+MAP2D.BIN	_矢来区	야라이구	sub	
+MAP2D.BIN	_中央区	 중앙구	sub	
+MAP2D.BIN	_雲雀ヶ丘	히바리언덕	sub	
+MAP2D.BIN	平崎市	히라사	sub	
+MAP2D.BIN	区	구	@1E6DE	
+MAP2D.BIN	市	시	@1E6E2	
+COMBAT.BIN	アンタ_左肩んとこの子供ダレ？	네 어깨 위 꼬마 누구？	sub	
+COMBAT.BIN	グッチャグチャに_引き裂いてやるから！	갈기갈기 찢어 줄 테니까!	sub	
+COMBAT.BIN	ウオオオオオオ_オオオオォォオォオォ！！	우오오오오오오　오오오오오오오오오！！	sub	
+COMBAT.BIN	ミラー	미러	sub	
+COMBAT.BIN	カード	카드	sub	
+DA_3D.BIN	火炎に弱	화염에 약	@444AA	내성(추출 빠짐)
+DA_3D.BIN	火炎反射_氷結に弱_破魔無効	화염반사 빙결약파마무효	@44532	내성(추출 빠짐)
+DA_3D.BIN	氷結反射_火炎に弱_破魔無効	빙결반사 화염약파마무효	@44576	내성(추출 빠짐)
+DA_3D.BIN	衝撃反射_技に強破魔無効	충격반사 특기강파마무효	@44620	내성(추출 빠짐)
+DA_3D.BIN	破魔・呪殺反射_技・剣技に弱	파마・주살반사　특기・검기약	@44774	내성(추출 빠짐)
+DA_3D.BIN	火炎に弱	화염에 약	@44862	내성(추출 빠짐)
+DA_3D.BIN	電撃に強	전격에 강	@44B4E	내성(추출 빠짐)
+DA_3D.BIN	火炎吸収	화염흡수	@44B70	내성(추출 빠짐)
+DA_3D.BIN	衝撃・念動に強	충격・염동강	@44BF8	내성(추출 빠짐)
+DA_3D.BIN	呪殺・神経無効_火炎・破魔に弱	주살・신경무효　화염・파마약	@44C1A	내성(추출 빠짐)
+DA_3D.BIN	火炎・氷結に弱	화염・빙결약	@44C80	내성(추출 빠짐)
+DA_3D.BIN	呪殺無効	주살무효	@44D08	내성(추출 빠짐)
+DA_3D.BIN	破魔・呪殺・精神・神経無効	파마・주살・정신・신경무효	@44D2A	내성(추출 빠짐)
+EVENT.BIN	火炎に弱	화염에 약	@5494C	내성(추출 빠짐)
+EVENT.BIN	火炎反射_氷結に弱_破魔無効	화염반사 빙결약파마무효	@549D4	내성(추출 빠짐)
+EVENT.BIN	氷結反射_火炎に弱_破魔無効	빙결반사 화염약파마무효	@54A18	내성(추출 빠짐)
+EVENT.BIN	衝撃反射_技に強破魔無効	충격반사 특기강파마무효	@54AC2	내성(추출 빠짐)
+EVENT.BIN	破魔・呪殺反射_技・剣技に弱	파마・주살반사　특기・검기약	@54C16	내성(추출 빠짐)
+EVENT.BIN	火炎に弱	화염에 약	@54D04	내성(추출 빠짐)
+EVENT.BIN	電撃に強	전격에 강	@54FF0	내성(추출 빠짐)
+EVENT.BIN	火炎吸収	화염흡수	@55012	내성(추출 빠짐)
+EVENT.BIN	衝撃・念動に強	충격・염동강	@5509A	내성(추출 빠짐)
+EVENT.BIN	呪殺・神経無効_火炎・破魔に弱	주살・신경무효　화염・파마약	@550BC	내성(추출 빠짐)
+EVENT.BIN	火炎・氷結に弱	화염・빙결약	@55122	내성(추출 빠짐)
+EVENT.BIN	呪殺無効	주살무효	@551AA	내성(추출 빠짐)
+EVENT.BIN	破魔・呪殺・精神・神経無効	파마・주살・정신・신경무효	@551CC	내성(추출 빠짐)
+NORMCOM.BIN	火炎に弱	화염에 약	@1FA98	내성(추출 빠짐)
+NORMCOM.BIN	火炎反射_氷結に弱_破魔無効	화염반사 빙결약파마무효	@1FB20	내성(추출 빠짐)
+NORMCOM.BIN	氷結反射_火炎に弱_破魔無効	빙결반사 화염약파마무효	@1FB64	내성(추출 빠짐)
+NORMCOM.BIN	衝撃反射_技に強破魔無効	충격반사 특기강파마무효	@1FC0E	내성(추출 빠짐)
+NORMCOM.BIN	破魔・呪殺反射_技・剣技に弱	파마・주살반사　특기・검기약	@1FD62	내성(추출 빠짐)
+NORMCOM.BIN	火炎に弱	화염에 약	@1FE50	내성(추출 빠짐)
+NORMCOM.BIN	電撃に強	전격에 강	@2013C	내성(추출 빠짐)
+NORMCOM.BIN	火炎吸収	화염흡수	@2015E	내성(추출 빠짐)
+NORMCOM.BIN	衝撃・念動に強	충격・염동강	@201E6	내성(추출 빠짐)
+NORMCOM.BIN	呪殺・神経無効_火炎・破魔に弱	주살・신경무효　화염・파마약	@20208	내성(추출 빠짐)
+NORMCOM.BIN	火炎・氷結に弱	화염・빙결약	@2026E	내성(추출 빠짐)
+NORMCOM.BIN	呪殺無効	주살무효	@202F6	내성(추출 빠짐)
+NORMCOM.BIN	破魔・呪殺・精神・神経無効	파마・주살・정신・신경무효	@20318	내성(추출 빠짐)
+COMBAT.BIN	物理に強い魔法に強い全攻撃に強火炎を反射火炎無効_氷結反射_火炎に弱い氷結無効_電撃反射_電撃無効_衝撃反射_呪殺反射_念動吸収_特技反射_呪殺に強い破魔反射_突撃に弱い衝撃に強い電撃に強い念動反射_技に弱い_魔法に強い火炎吸収_電撃吸収_ガンに弱い火炎に弱い火炎に弱い火炎に弱い火炎に強い衝撃に強い火炎に弱い物理に弱い念動に強い呪殺に弱い電撃に弱い火炎吸収_氷結反射_衝撃反射_電撃吸収_物理に弱い火炎に強い魔法反射_物理に弱いガンに弱い呪殺反射_氷結に弱い衝撃に強い氷結吸収_電撃吸収_電撃に強い火炎吸収_電撃に弱い呪殺吸収_剣技に弱い衝撃に強い破魔に弱い破魔に弱い氷結に弱い火炎に弱い物理反射_破魔無効_物理に強い呪殺無効_破・呪無効	물리에 강마법에 강전공격 강화염 반사화염 무효빙결 반사화염에 약빙결 무효전격 반사전격 무효충격 반사주살 반사염동 흡수특기 반사주살에 강파마 반사돌격에 약충격에 강전격에 강염동 반사기술에 약마법에 강화염 흡수전격 흡수총에 약 화염에 약화염에 약화염에 약화염에 강충격에 강화염에 약물리에 약염동에 강주살에 약전격에 약화염 흡수빙결 반사충격 반사전격 흡수물리에 약화염에 강마법 반사물리에 약총에 약 주살 반사빙결에 약충격에 강빙결 흡수전격 흡수전격에 강화염 흡수전격에 약주살 흡수검기에 약충격에 강파마에 약파마에 약빙결에 약화염에 약물리 반사파마 무효물리에 강주살 무효파・주무효	@50F72	전투 분석 내성 5칸×64

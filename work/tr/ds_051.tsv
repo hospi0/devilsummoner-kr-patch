@@ -1,0 +1,196 @@
+id	파일	종류	위치	바이트	최대	원문	번역
+D07066	COMBDATA/TLK_LADY.EVE	EVE	BB40	12		命乞いする	목숨을 구걸한다
+D07067	COMBDATA/TLK_LADY.EVE	EVE	BB4C	76		フフッ…　{8004}情けない人ね…{8004}{8001}こんな　くだらない人{8001}かまっていられないわ！	후훗…{8004} 한심한 사람이네…{8004}{8001}이런 시시한 사람{8001}상대해 줄 시간 없어!
+D07068	COMBDATA/TLK_LADY.EVE	EVE	BB98	56		ぜったいに　許せない！{8004}{8001}じっとしてなさい　いくわよ！	절대 용서 못 해!{8004}{8001}가만히 있어, 간다!
+D07069	COMBDATA/TLK_LADY.EVE	EVE	BBD0	68		仕方ないわね…{8003}{8001}いいわ　どこへでも　行きなさい{8001}さあ　はやく！！	어쩔 수 없네…{8003}{8001}좋아, 어디로든 가 버려{8001}자, 어서!!
+D07070	COMBDATA/TLK_LADY.EVE	EVE	BC14	78		フフフ…　{8004}そんなことしてもムダよ！{8003}{8001}あなたは　こうなるのよ…　{8004}フフフ…	후후후…{8004} 그런 짓 해 봤자 소용없어!{8003}{8001}당신은 이렇게 될 거야…{8004} 후후후…
+D07071	COMBDATA/TLK_LADY.EVE	EVE	BC62	102		あら　あなたは…{8004}{8001}うれしい！　{8004}約束　覚えてくれていたのね{8003}{8001}あなたのこと　忘れられなかったのよ…	어머, 당신은…{8004}{8001}기뻐!{8004} 약속 기억해 줬구나{8003}{8001}당신을 잊을 수가 없었어…
+D07072	COMBDATA/TLK_LADY.EVE	EVE	BCC8	30		何か　お礼がしたいんだけど…	뭔가 보답을 하고 싶은데…
+D07073	COMBDATA/TLK_LADY.EVE	EVE	BCE6	12		仲魔になれ	동료가 돼라
+D07074	COMBDATA/TLK_LADY.EVE	EVE	BCF2	16		なにもいらない	아무것도 필요 없어
+D07075	COMBDATA/TLK_LADY.EVE	EVE	BD02	66		それは　できないわ…{8004}{8001}かわりって訳じゃないけど{8001}{8014}を　あげる！	그건 안 돼…{8004}{8001}대신이라는 건 아니지만{8001}{8014} 줄게!
+D07076	COMBDATA/TLK_LADY.EVE	EVE	BD44	40		ごめんなさい{8001}それだけは　できないの…	미안해{8001}그것만큼은 안 돼…
+D07077	COMBDATA/TLK_LADY.EVE	EVE	BD6C	84		なんだ　ほんとに　それでいいの？{8003}{8001}それなら　回復してあげる{8001}これで　いいでしょ！	뭐야, 정말 그걸로 괜찮아?{8003}{8001}그럼 회복시켜 줄게{8001}이러면 됐지!
+D07078	COMBDATA/TLK_LADY.EVE	EVE	BDC0	58		そうなの…{8001}それは残念ね…{8003}{8001}せっかく　また会ったのに…	그렇구나…{8001}아쉽네…{8003}{8001}모처럼 또 만났는데…
+D07079	COMBDATA/TLK_LADY.EVE	EVE	BDFA	36		それは　できないの{8004}{8001}ごめんなさい	그건 안 돼{8004}{8001}미안해
+D07080	COMBDATA/TLK_LADY.EVE	EVE	BE1E	52		あら…　{8004}もう持てないみたい…{8004}{8001}残念だったわね…	어머…{8004} 더는 못 들겠나 봐…{8004}{8001}안됐네…
+D07081	COMBDATA/TLK_LADY.EVE	EVE	BE52	32		待って{8004}{8001}私と　お話しましょ…	기다려{8004}{8001}나랑 얘기하자…
+D07082	COMBDATA/TLK_LADY.EVE	EVE	BE72	50		何を　してるの{8004}{8001}あなたの　目当ては　こっちよ！	뭐 하는 거야?{8004}{8001}당신이 노리는 건 이쪽이잖아!
+D07083	COMBDATA/TLK_LADY.EVE	EVE	BEA4	24		待って{8004}{8001}私は　ここよ	기다려{8004}{8001}나는 여기 있어
+D07084	COMBDATA/TLK_LADY.EVE	EVE	BEBC	56		何　してるの{8004}{8001}あれ…　私に　気付いて　なかったのね…	뭐 하는 거야?{8004}{8001}어라… 나를 눈치 못 챘구나
+D07085	COMBDATA/TLK_LADY.EVE	EVE	BEF4	66		気をもたせておいて　悪いんだけど…{8001}実は　私　仲魔になれないの…	기대하게 해 놓고 미안하지만…{8001}사실 나, 동료가 될 수 없어…
+D07086	COMBDATA/TLK_LADY.EVE	EVE	BF36	110		…ごめんなさい{8004}{8001}いろいろ　してもらって　悪いんだけど{8002}あなたの仲魔{8001}私のこと　なんだか　きらってるみたい…	…미안해{8004}{8001}이것저것 해 줬는데 미안하지만{8002}당신 동료들이{8001}나를 어쩐지 싫어하는 것 같아…
+D07087	COMBDATA/TLK_LADY.EVE	EVE	BFA4	112		…ごめんなさい{8004}{8001}いろいろ　してもらって　悪いんだけど…{8002}やっぱり　あなたって{8001}私とは　つりあわないみたいね…	…미안해{8004}{8001}이것저것 해 줬는데 미안하지만…{8002}역시 당신은{8001}나랑은 어울리지 않나 봐…
+D07088	COMBDATA/TLK_LADY.EVE	EVE	C014	76		せっかくだけど　失礼するわ{8003}{8001}かわりって訳じゃないけど　{8001}{8014}持っていって！	모처럼이지만 실례할게{8003}{8001}대신이라는 건 아니지만{8001}{8014} 가져가!
+D07089	COMBDATA/TLK_LADY.EVE	EVE	C060	42		せっかくだけど　失礼するわ{8003}{8001}じゃあね…	모처럼이지만 실례할게{8003}{8001}그럼 안녕…
+D07090	COMBDATA/TLK_LADY.EVE	EVE	C08A	34		そんなの　イヤ！{8001}絶対にイヤ！！	그런 건 싫어!{8001}절대 싫어!!
+D07091	COMBDATA/TLK_LADY.EVE	EVE	C0AC	72		待って{8004}　私は　ここよ！{8003}{8001}…なんだ{8001}もう私の友達が　-緒にいるのね…	기다려{8004} 나는 여기 있어!{8003}{8001}…뭐야{8001}벌써 내 친구가 함께 있구나…
+D07092	COMBDATA/TLK_WEST.EVE	EVE	5000	74		{8025}ただいま　メッセージ　さくせいちゅう{8001}{8022}　　　COMING　SOON{8020}	{8025}지금 메시지 작성 중{8001}{8022}   COMING SOON{8020}
+D07093	COMBDATA/TLK_WEST.EVE	EVE	504A	24		MAKING{8025}NOW{8020}	MAKING{8025}NOW{8020}
+D07094	COMBDATA/TLK_WEST.EVE	EVE	5062	60		　　　　なかまにいるんだ～ぜ～！{8001}　　　　　　　　（かり）	동료로 있는 거라구~!{8001}　　　　　　　　(임시)
+D07095	COMBDATA/TLK_WEST.EVE	EVE	509E	68		オイラ　まんげつの　よるは　ハイ　なんだ{8001}　　　　　　　　（かり）	나는 보름달이 뜨는 밤엔 텐션이{8001}올라가거든 (임시)
+D07096	COMBDATA/TLK_WEST.EVE	EVE	50E2	68		このまえは　ありがとう　なかまになるぜ～{8001}　　　　　　　　（かり）	저번엔 고마웠어~동료가 되어 주겠어~{8001}　　　　　　　　(임시)
+D07097	COMBDATA/TLK_WEST.EVE	EVE	5126	68		このまえは　よくも　やっつけて　やるぜ～{8001}　　　　　　　　（かり）	저번엔 잘도 날 때려눕혔겠다~갚아{8001}주마~(임시)
+D07098	COMBDATA/TLK_WEST.EVE	EVE	516A	68		このまえは　ありがとう　れいを　するぜ～{8001}　　　　　　　　（かり）	저번엔 고마웠어~ 보답을 하겠어~{8001}　　　　　　　　(임시)
+D07099	COMBDATA/TLK_WEST.EVE	EVE	51AE	68		わりこみ　かいし　なんか　いうんだ～ぜ～{8001}　　　　　　　　（かり）	난입 개시~ 같은 걸 말한다구~{8001}　　　　　　　　(임시)
+D07100	COMBDATA/TLK_WEST.EVE	EVE	51F2	68		さいごの　ひとりに　なっちまったんだぜ～{8001}　　　　　　　　（かり）	마지막 한 명이 돼 버렸다구~{8001}　　　　　　　　(임시)
+D07101	COMBDATA/TLK_WEST.EVE	EVE	5236	4		{8016}	{8016}
+D07102	COMBDATA/TLK_WEST.EVE	EVE	523A	4		{8015}	{8015}
+D07103	COMBDATA/TLK_WEST.EVE	EVE	523E	4		{8010}	{8010}
+D07104	COMBDATA/TLK_WEST.EVE	EVE	5242	10		…………	…………
+D07105	COMBDATA/TLK_WEST.EVE	EVE	524C	14		愛想がいいな	싹싹하네
+D07106	COMBDATA/TLK_WEST.EVE	EVE	525A	14		気味が悪いな	소름 끼치네
+D07107	COMBDATA/TLK_WEST.EVE	EVE	5268	14		何だおまえは	넌 뭐야
+D07108	COMBDATA/TLK_WEST.EVE	EVE	5276	10		はあ…？	하아…?
+D07109	COMBDATA/TLK_WEST.EVE	EVE	5280	12		よろこんで	기꺼이
+D07110	COMBDATA/TLK_WEST.EVE	EVE	528C	10		分かった	알았다
+D07111	COMBDATA/TLK_WEST.EVE	EVE	5296	18		そんなに飮めない	그렇게는 못 마셔
+D07112	COMBDATA/TLK_WEST.EVE	EVE	52A8	14		酒は飮めない	술은 못 마셔
+D07113	COMBDATA/TLK_WEST.EVE	EVE	52B6	10		分かった	알았다
+D07114	COMBDATA/TLK_WEST.EVE	EVE	52C0	12		仕方ないな	어쩔 수 없군
+D07115	COMBDATA/TLK_WEST.EVE	EVE	52CC	14		はやく見せて	빨리 보여 줘
+D07116	COMBDATA/TLK_WEST.EVE	EVE	52DA	10		そうだな	그렇군
+D07117	COMBDATA/TLK_WEST.EVE	EVE	52E4	12		それは違う	그건 아니야
+D07118	COMBDATA/TLK_WEST.EVE	EVE	52F0	20		お好み焼きがウマイ	오코노미야키가 맛있어
+D07119	COMBDATA/TLK_WEST.EVE	EVE	5304	8		そうだ	맞아
+D07120	COMBDATA/TLK_WEST.EVE	EVE	530C	18		そんなことはない	그렇지 않아
+D07121	COMBDATA/TLK_WEST.EVE	EVE	531E	18		ラーメンが好きだ	라멘이 좋아
+D07122	COMBDATA/TLK_WEST.EVE	EVE	5330	8		くどい	끈질기네
+D07123	COMBDATA/TLK_WEST.EVE	EVE	5338	8		セコい	쪼잔하네
+D07124	COMBDATA/TLK_WEST.EVE	EVE	5340	10		調子乗り	잘난 척하긴
+D07125	COMBDATA/TLK_WEST.EVE	EVE	534A	8		どこが	어디가
+D07126	COMBDATA/TLK_WEST.EVE	EVE	5352	10		そうだな	그러게
+D07127	COMBDATA/TLK_WEST.EVE	EVE	535C	10		…………	…………
+D07128	COMBDATA/TLK_WEST.EVE	EVE	5366	14		欲しいのか？	갖고 싶어?
+D07129	COMBDATA/TLK_WEST.EVE	EVE	5374	20		おまえには必要ない	너한텐 필요 없어
+D07130	COMBDATA/TLK_WEST.EVE	EVE	5388	8		さあな	글쎄다
+D07131	COMBDATA/TLK_WEST.EVE	EVE	5390	18		おまえに会うため	너를 만나려고
+D07132	COMBDATA/TLK_WEST.EVE	EVE	53A2	12		なんとなく	그냥
+D07133	COMBDATA/TLK_WEST.EVE	EVE	53AE	8		なぜだ	왜지
+D07134	COMBDATA/TLK_WEST.EVE	EVE	53B6	18		俺も気に入らない	나도 마음에 안 들어
+D07135	COMBDATA/TLK_WEST.EVE	EVE	53C8	12		そうなのか	그런 거야?
+D07136	COMBDATA/TLK_WEST.EVE	EVE	53D4	8		そうだ	맞아
+D07137	COMBDATA/TLK_WEST.EVE	EVE	53DC	16		そんなことない	그렇지 않아
+D07138	COMBDATA/TLK_WEST.EVE	EVE	53EC	8		どこが	어디가
+D07139	COMBDATA/TLK_WEST.EVE	EVE	53F4	14		残念だったな	아쉽게 됐군
+D07140	COMBDATA/TLK_WEST.EVE	EVE	5402	10		おしいな	아깝네
+D07141	COMBDATA/TLK_WEST.EVE	EVE	540C	14		それは無理だ	그건 무리야
+D07142	COMBDATA/TLK_WEST.EVE	EVE	541A	10		惜しいな	아깝네
+D07143	COMBDATA/TLK_WEST.EVE	EVE	5424	14		分かりました	알겠습니다
+D07144	COMBDATA/TLK_WEST.EVE	EVE	5432	18		はあ…そうですか	하아… 그렇습니까
+D07145	COMBDATA/TLK_WEST.EVE	EVE	5444	10		難しいな	어렵군
+D07146	COMBDATA/TLK_WEST.EVE	EVE	544E	14		分かりました	알겠습니다
+D07147	COMBDATA/TLK_WEST.EVE	EVE	545C	18		はあ…そうですか	하아… 그렇습니까
+D07148	COMBDATA/TLK_WEST.EVE	EVE	546E	10		難しいな	어렵군
+D07149	COMBDATA/TLK_WEST.EVE	EVE	5478	16		もちろん大阪だ	당연히 오사카지
+D07150	COMBDATA/TLK_WEST.EVE	EVE	5488	10		実は違う	사실은 아니야
+D07151	COMBDATA/TLK_WEST.EVE	EVE	5492	10		その通り	맞아
+D07152	COMBDATA/TLK_WEST.EVE	EVE	549C	6		違う	아니야
+D07153	COMBDATA/TLK_WEST.EVE	EVE	54A2	10		ばれたか	들켰나
+D07154	COMBDATA/TLK_WEST.EVE	EVE	54AC	16		そんなことない	그렇지 않아
+D07155	COMBDATA/TLK_WEST.EVE	EVE	54BC	16		芸人になりたい	개그맨이 되고 싶어
+D07156	COMBDATA/TLK_WEST.EVE	EVE	54CC	10		ばれたか	들켰나
+D07157	COMBDATA/TLK_WEST.EVE	EVE	54D6	10		人違いだ	사람 잘못 봤어
+D07158	COMBDATA/TLK_WEST.EVE	EVE	54E0	14		ただの探偵だ	그냥 탐정이야
+D07159	COMBDATA/TLK_WEST.EVE	EVE	54EE	10		分かった	알았다
+D07160	COMBDATA/TLK_WEST.EVE	EVE	54F8	14		貸すだけなら	빌려주기만 하는 거라면
+D07161	COMBDATA/TLK_WEST.EVE	EVE	5506	8		いやだ	싫어
+D07162	COMBDATA/TLK_WEST.EVE	EVE	550E	10		いいのか	괜찮겠어?
+D07163	COMBDATA/TLK_WEST.EVE	EVE	5518	14		遠慮しておく	사양하겠어
+D07164	COMBDATA/TLK_WEST.EVE	EVE	5526	20		貸すと言わずよこせ	빌려준다는 말 말고 내놔
+D07165	COMBDATA/TLK_WEST.EVE	EVE	553A	2			
+D07166	COMBDATA/TLK_WEST.EVE	EVE	553C	18		こちらこそたのむ	나야말로 부탁해
+D07167	COMBDATA/TLK_WEST.EVE	EVE	554E	10		分かった	알았다
+D07168	COMBDATA/TLK_WEST.EVE	EVE	5558	14		遠慮しておく	사양하겠어
+D07169	COMBDATA/TLK_WEST.EVE	EVE	5566	8		いやだ	싫어
+D07170	COMBDATA/TLK_WEST.EVE	EVE	556E	8		別に…	딱히…
+D07171	COMBDATA/TLK_WEST.EVE	EVE	5576	12		仲魔になれ	동료가 돼라
+D07172	COMBDATA/TLK_WEST.EVE	EVE	5582	16		ここから硝えろ	여기서 사라져
+D07173	COMBDATA/TLK_WEST.EVE	EVE	5592	14		お願いします	부탁합니다
+D07174	COMBDATA/TLK_WEST.EVE	EVE	55A0	8		たのむ	부탁해
+D07175	COMBDATA/TLK_WEST.EVE	EVE	55A8	8		結構だ	됐다
+D07176	COMBDATA/TLK_WEST.EVE	EVE	55B0	14		絶対にいやだ	절대 싫어
+D07177	COMBDATA/TLK_WEST.EVE	EVE	55BE	12		そうだな…	그렇군…
+D07178	COMBDATA/TLK_WEST.EVE	EVE	55CA	8		いやだ	싫어
+D07179	COMBDATA/TLK_WEST.EVE	EVE	55D2	18		欲しいものを言え	원하는 걸 말해
+D07180	COMBDATA/TLK_WEST.EVE	EVE	55E4	14		お願いします	부탁합니다
+D07181	COMBDATA/TLK_WEST.EVE	EVE	55F2	10		分かった	알았다
+D07182	COMBDATA/TLK_WEST.EVE	EVE	55FC	18		放っておいてくれ	내버려 둬
+D07183	COMBDATA/TLK_WEST.EVE	EVE	560E	20		それなら助けてくれ	그럼 도와줘
+D07184	COMBDATA/TLK_WEST.EVE	EVE	5622	10		そうだな	그렇군
+D07185	COMBDATA/TLK_WEST.EVE	EVE	562C	10		そうかな	그런가
+D07186	COMBDATA/TLK_WEST.EVE	EVE	5636	18		そんなことはない	그렇지 않아
+D07187	COMBDATA/TLK_WEST.EVE	EVE	5648	10		なります	되겠습니다
+D07188	COMBDATA/TLK_WEST.EVE	EVE	5652	10		そうだな	그렇군
+D07189	COMBDATA/TLK_WEST.EVE	EVE	565C	8		だめだ	안 돼
+D07190	COMBDATA/TLK_WEST.EVE	EVE	5664	8		いやだ	싫어
+D07191	COMBDATA/TLK_WEST.EVE	EVE	566C	8		やめろ	그만둬
+D07192	COMBDATA/TLK_WEST.EVE	EVE	5674	12		待ってくれ	기다려 줘
+D07193	COMBDATA/TLK_WEST.EVE	EVE	5680	18		何をするつもりだ	뭘 할 셈이냐
+D07194	COMBDATA/TLK_WEST.EVE	EVE	5692	18		その前に俺がやる	그 전에 내가 한다
+D07195	COMBDATA/TLK_WEST.EVE	EVE	56A4	10		分かった	알았다
+D07196	COMBDATA/TLK_WEST.EVE	EVE	56AE	12		仕方がない	어쩔 수 없지
+D07197	COMBDATA/TLK_WEST.EVE	EVE	56BA	16		それはできない	그건 못 해
+D07198	COMBDATA/TLK_WEST.EVE	EVE	56CA	8		いやだ	싫어
+D07199	COMBDATA/TLK_WEST.EVE	EVE	56D2	14		ごめんなさい	미안해
+D07200	COMBDATA/TLK_WEST.EVE	EVE	56E0	10		分かった	알았다
+D07201	COMBDATA/TLK_WEST.EVE	EVE	56EA	16		それはできない	그건 못 해
+D07202	COMBDATA/TLK_WEST.EVE	EVE	56FA	8		いやだ	싫어
+D07203	COMBDATA/TLK_WEST.EVE	EVE	5702	40		どうも～　{8004}こんにちわ～{8004}{8001}{8010}で～{8004}す	어이~ {8004}안녕하이소~{8004}{8001}{8010}입~{8004}니더
+D07204	COMBDATA/TLK_WEST.EVE	EVE	572A	40		こらこら　おまえも　名前　言わんかい！	이봐 이봐, 니도 이름 말해라 마!
+D07205	COMBDATA/TLK_WEST.EVE	EVE	5752	36		{8016}さん　かいな～{8004}{8001}そうか　そうか	{8016} 씨라꼬~{8004}{8001}그렇나, 그렇나
+D07206	COMBDATA/TLK_WEST.EVE	EVE	5776	44		{8016}　言うんか～{8004}{8001}かあ～{8004}っこ　ええなあ～	{8016}? 그게 이름이가~{8004}{8001}멋~{8004}지네~
+D07207	COMBDATA/TLK_WEST.EVE	EVE	57A2	86		{8015}さん　ねえ…？{8001}あ～　{8004}そ～{8004}ですかあ　ふ～{8004}ん{8001}まあ　名前なんか　どうでも　ええ	{8015} 씨라꼬…?{8001}아~ {8004}그~{8004}렇습니꺼 흐~{8004}응{8001}뭐, 이름 같은 건 아무래도 좋다
+D07208	COMBDATA/TLK_WEST.EVE	EVE	57F8	78		{8015}やて～{8003}{8001}こないだ　病院で　ウワサに　なってた{8001}やつと　おんなじ　名前や～	{8015}? 그 이름이라꼬~{8003}{8001}저번에 병원에서 소문났던{8001}놈이랑 똑같은 이름이네~
+D07209	COMBDATA/TLK_WEST.EVE	EVE	5846	84		おい　おい{8001}それは　わいの　名前やろ！{8004}{8001}まあ　ええ　精-杯のボケ　見せてもろたし	어이 어이{8001}그건 내 이름 아이가!{8004}{8001}뭐 됐다, 혼신의 개그 잘 봤으니께
+D07210	COMBDATA/TLK_WEST.EVE	EVE	589A	60		なんやそれ？{8004}{8001}ボケた　つもりか？{8003}{8001}めっちゃ　さぶいなあ	뭐꼬 그기?{8004}{8001}웃기려고 한 기가?{8003}{8001}억수로 썰렁하네
+D07211	COMBDATA/TLK_WEST.EVE	EVE	58D6	42		なんや{8001}聞えてんのか？{8003}{8001}お～い　おまえ	뭐꼬{8001}듣고 있나?{8003}{8001}어~이 니
+D07212	COMBDATA/TLK_WEST.EVE	EVE	5900	58		なんや　われ！{8001}ひとが　聞いてんのに　何だまってんねん！	뭐꼬 니!{8001}사람이 묻는데 와 입 다물고 있노!
+D07213	COMBDATA/TLK_WEST.EVE	EVE	593A	20		いやあ　{8004}お客さん	아이고~ {8004}손님
+D07214	COMBDATA/TLK_WEST.EVE	EVE	594E	32		よう　いらっしゃいました　なあ	잘 오셨심더
+D07215	COMBDATA/TLK_WEST.EVE	EVE	596E	48		いやあ～{8004}{8001}それが　わいの　とりえやからなあ～	아이고~{8004}{8001}그기 내 장점이거든~
+D07216	COMBDATA/TLK_WEST.EVE	EVE	599E	36		そうかなあ{8001}こんなもんやろ　ふつう	글쎄{8001}이 정도 아이가, 보통은
+D07217	COMBDATA/TLK_WEST.EVE	EVE	59C2	66		それは　考えすぎや{8001}そんなこと　あらへんがな{8003}{8001}それよりもやな～	그건 너무 깊이 생각한 기다{8001}그런 거 아이다{8003}{8001}그보다 말이다~
+D07218	COMBDATA/TLK_WEST.EVE	EVE	5A04	32		なんや{8001}感じ悪い　やっちゃなあ	뭐꼬{8001}기분 나쁜 놈이네
+D07219	COMBDATA/TLK_WEST.EVE	EVE	5A24	60		わいのことか{8004}{8001}{8010}っちゅ～　悪魔や！{8003}{8001}それより　お客さん	내 말이가?{8004}{8001}이름하야 악마 {8010}!{8003}{8001}그보다 손님
+D07220	COMBDATA/TLK_WEST.EVE	EVE	5A60	58		「なんだ」言われてもなあ{8004}{8001}ふつうの　悪魔やから　なあ～	'뭐냐'고 해도 말이다{8004}{8001}평범한 악마니께 말이다~
+D07221	COMBDATA/TLK_WEST.EVE	EVE	5A9A	70		もっと　元気　ださな　あかん{8001}そんなんで　どうするんや{8003}{8001}よっしゃ！	더 기운을 내야 한다{8001}그래 가꼬 우짜겠노{8003}{8001}좋아!
+D07222	COMBDATA/TLK_WEST.EVE	EVE	5AE0	78		なんや　その　気ィのない　返事は{8004}{8001}もっと　シャキっと　せえ！{8001}シャキっと！	뭐꼬 그 맥 빠진 대답은{8004}{8001}좀 더 똑바로 해라!{8001}똑바로!
+D07223	COMBDATA/TLK_WEST.EVE	EVE	5B2E	50		おまえ…{8004}{8001}いきなりやけど{8001}相方に　ならへんか？	니…{8004}{8001}갑작스럽지만{8001}내 콤비 안 할래?
+D07224	COMBDATA/TLK_WEST.EVE	EVE	5B60	20		ええから　名前は？	됐고, 이름은?
+D07225	COMBDATA/TLK_WEST.EVE	EVE	5B74	50		そうやなあ…　{8004}コンビ名は{8001}{8016}&{8010}で{8001}どないや！	글쎄다…{8004} 콤비 이름은{8001}{8016}&{8010}{8001}어떻노!
+D07226	COMBDATA/TLK_WEST.EVE	EVE	5BA6	90		{8016}かあ…{8004}{8001}なんや　変わりばえ　せ～{8004}へん　名前やな～{8004}{8001}なんか　芸名つけな　あかんなあ	{8016}라…{8004}{8001}뭐꼬 별로 특~{8004}색 없는 이름이네~{8004}{8001}예명을 붙여야겠다
+D07227	COMBDATA/TLK_WEST.EVE	EVE	5C00	82		{8015}！{8001}どっかで　聞いたことあるなあ…{8004}{8001}まあ　気のせいやろうけどな！　{8003}それより	{8015}!{8001}어데서 들어 본 것 같은데…{8004}{8001}뭐 기분 탓이겠지만!{8003} 그보다
+D07228	COMBDATA/TLK_WEST.EVE	EVE	5C52	40		あかんわ…{8004}{8001}芸　向きの　名前してへん	안 되겠다…{8004}{8001}개그에 어울리는 이름이 아이다
+D07229	COMBDATA/TLK_WEST.EVE	EVE	5C7A	60		そら　わいの名前や　ゆうねん{8003}{8001}しょ～もない　やっちゃなあ	그건 내 이름이라 안 카나{8003}{8001}시시한 놈이네
+D07230	COMBDATA/TLK_WEST.EVE	EVE	5CB6	50		なに　今の？{8004}{8001}もしかして　笑うトコやったんか？	뭐꼬 방금?{8004}{8001}혹시 웃어야 되는 데였나?
+D07231	COMBDATA/TLK_WEST.EVE	EVE	5CE8	68		何や～　起きてるか～{8003}{8001}お～い{8003}{8001}ええから　わいの話　聞いてくれ～	뭐꼬~ 깨어 있나~{8003}{8001}어~이{8003}{8001}됐고 내 얘기 좀 들어 봐라~
+D07232	COMBDATA/TLK_WEST.EVE	EVE	5D2C	58		なに　緊張してんねん{8001}そんなことで　舞台　たてるんか～？	와 긴장하고 있노{8001}그래 가꼬 무대에 서겠나~?
+D07233	COMBDATA/TLK_WEST.EVE	EVE	5D66	34		おっ！{8004}{8001}久しぶりの　人間やんけ	오!{8004}{8001}오랜만의 인간이네
+D07234	COMBDATA/TLK_WEST.EVE	EVE	5D88	22		よう来た　よう来た！	잘 왔다 잘 왔다!
+D07235	COMBDATA/TLK_WEST.EVE	EVE	5D9E	34		おまえが　テンション低い　だけや	니가 텐션이 낮은 것뿐이다
+D07236	COMBDATA/TLK_WEST.EVE	EVE	5DC0	52		そんなこと　ないで{8001}ふつうのやつは　こんなもんや！	그런 거 아이다{8001}보통 놈들은 이 정도다!
+D07237	COMBDATA/TLK_WEST.EVE	EVE	5DF4	108		そうかなあ？　きにしてまうなあ{8004}{8001}そんなふうに　言わんといて　たのむわ！{8003}{8001}なんか　おもろい話　するから…	글쎄? 신경 쓰이네{8004}{8001}그렇게 말하지 마라 부탁이다!{8003}{8001}뭐 재밌는 얘기 해 줄 테니께…
+D07238	COMBDATA/TLK_WEST.EVE	EVE	5E60	48		なんでや！{8004}{8001}わい　メチャ　ええやつ　やんか！	와 그카노!{8004}{8001}내 억수로 좋은 놈 아이가!
+D07239	COMBDATA/TLK_WEST.EVE	EVE	5E90	42		わいは　{8010}や～{8001}もしかして　知ってたあ？	내 이름은 {8010}~{8001}혹시 알고 있었나?
+D07240	COMBDATA/TLK_WEST.EVE	EVE	5EBA	22		おまえこそ　なんや！	니야말로 뭐꼬!
+D07241	COMBDATA/TLK_WEST.EVE	EVE	5ED0	102		おい　おい　たのむで～！{8004}{8001}そんな　情けない声　出すなよ～{8003}{8001}よっしゃ　わいが　元気出る話　したる！	어이 어이 부탁이다~!{8004}{8001}그런 한심한 소리 내지 마라~{8003}{8001}좋아, 내가 힘 나는 얘기 해 주꾸마!
+D07242	COMBDATA/TLK_WEST.EVE	EVE	5F36	54		「はあ」や　あらへんで！{8001}もっと　元気だして　いこ！	'하아'가 아이다!{8001}더 기운 내서 가자!
+D07243	COMBDATA/TLK_WEST.EVE	EVE	5F6C	72		景気の悪そ～な　顔して…{8004}{8001}もっと　シャキっと　せんかい{8001}シャキっと！	우중충한 얼굴 하고…{8004}{8001}좀 더 똑바로 안 하나{8001}똑바로!
+D07244	COMBDATA/TLK_WEST.EVE	EVE	5FB4	30		おまえ　なんちゅう　名前や？	니 이름이 뭐라 카노?
+D07245	COMBDATA/TLK_WEST.EVE	EVE	5FD2	40		{8016}ねぇ…{8004}{8001}はい　はい　{8004}そ～ですかあ	{8016} 씨라…{8004}{8001}예 예 {8004}그~렇습니꺼
+D07246	COMBDATA/TLK_WEST.EVE	EVE	5FFA	64		おまえか{8004}{8001}あっちこちで　調子に乗って{8001}ブイブイいわしてんのは	니가{8004}{8001}여기저기서 우쭐대면서{8001}설치고 다닌다는 놈이가
+D07247	COMBDATA/TLK_WEST.EVE	EVE	603A	64		ふ～{8004}ん　{8004}あっ　そ～{8004}ですかあ～{8003}{8001}まあ　それは　それとして	흐~{8004}응 {8004}아 그~{8004}렇습니꺼~{8003}{8001}뭐, 그건 그렇다 치고
+D07248	COMBDATA/TLK_WEST.EVE	EVE	607A	38		な～{8004}んや　{8004}ありふれた　名前やなあ	뭐~{8004}꼬 {8004}흔해 빠진 이름이네
+D07249	COMBDATA/TLK_WEST.EVE	EVE	60A0	84		わいの名前　言うて{8001}どない　するんじゃ{8003}{8001}まあ　知ってくれてんのは　うれしいけど…	내 이름 말해서{8001}우짜려고 그카노{8003}{8001}뭐 알아 주는 건 기쁘지만…
+D07250	COMBDATA/TLK_WEST.EVE	EVE	60F4	88		おっと　そうや　忘れるとこ　やった{8001}前から　誰かに　聞きたいと{8001}思てたことが　あるんや	앗 맞다 깜빡할 뻔했네{8001}전부터 누군가한테 묻고 싶었던{8001}기 있다 아이가
+D07251	COMBDATA/TLK_WEST.EVE	EVE	614C	100		どない　言うてええか　分からへんわ～{8004}{8001}わけ　分からへん！{8003}{8001}さては　わいのこと　キライなんやろ？	뭐라 캐야 될지 모르겠다~{8004}{8001}영문을 모르겠다!{8003}{8001}설마 내 싫어하는 기가?
+D07252	COMBDATA/TLK_WEST.EVE	EVE	61B0	70		おまえ　なんで　だまってんねん！{8001}自分の名前　忘れたんと　違うやろ？	니 와 입 다물고 있노!{8001}자기 이름 까먹은 건 아이겠지?
+D07253	COMBDATA/TLK_WEST.EVE	EVE	61F6	68		だまってたら　分からへん　やんけ！{8001}ほんま　感じ悪い　やっちゃなあ	가만있으면 모르는 거 아이가!{8001}진짜 기분 나쁜 놈이네
+D07254	COMBDATA/TLK_WEST.EVE	EVE	623A	42		せっかく　気楽うに{8001}ぶらぶらしてたのに～	모처럼 편하게{8001}어슬렁거리고 있었는데~
+D07255	COMBDATA/TLK_WEST.EVE	EVE	6264	44		まあ　ええわ　{8004}せっかく　来たんやからな！	뭐 됐다 {8004}모처럼 왔으니께!
+D07256	COMBDATA/TLK_WEST.EVE	EVE	6290	34		別にィ　そんなことも　ないけどな	딱히~ 그런 것도 아이지만
+D07257	COMBDATA/TLK_WEST.EVE	EVE	62B2	58		おまえにまで　あいそよう{8001}するつもりは　ないんやけどな！	니한테까지 싹싹하게{8001}굴 생각은 없다만!
+D07258	COMBDATA/TLK_WEST.EVE	EVE	62EC	70		えらい　失礼な　やっちゃなあ{8004}{8001}いきなり　それかい！{8003}{8001}よう　見たら	억수로 실례되는 놈이네{8004}{8001}대뜸 그기가!{8003}{8001}자세히 보니
+D07259	COMBDATA/TLK_WEST.EVE	EVE	6332	28		誰に　言うてんねん　誰に！	누구한테 말하노 누구한테!
+D07260	COMBDATA/TLK_WEST.EVE	EVE	634E	84		よう　聞いてくれた{8001}{8010}いうんや　知ってるやろ？{8004}{8001}なんせ　わい　メジャーやからなあ	잘 물어봤다{8001}이름하야 {8010}! 알고 있제?{8004}{8001}뭐니 뭐니 해도 내가 메이저니께

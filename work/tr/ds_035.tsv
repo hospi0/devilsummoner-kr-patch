@@ -1,0 +1,196 @@
+id	파일	종류	위치	바이트	최대	원문	번역
+D04748	COMBDATA/TLK_BST.EVE	EVE	AB72	50		イイ　月夜ダ…　ウオオオオオ…！！！{8001}失礼シタ…	좋은 달밤이군… 우오오오오오…!!!{8001}실례했다…
+D04749	COMBDATA/TLK_BST.EVE	EVE	ABA4	28		風ノ　ザワメキヲ　感ジル…	바람의 술렁임을 느낀다…
+D04750	COMBDATA/TLK_BST.EVE	EVE	ABC0	10		そうかな	글쎄
+D04751	COMBDATA/TLK_BST.EVE	EVE	ABCA	20		いつもと変わらない	평소와 다르지 않아
+D04752	COMBDATA/TLK_BST.EVE	EVE	ABDE	18		自然に関心はない	자연엔 관심 없어
+D04753	COMBDATA/TLK_BST.EVE	EVE	ABF0	124		「そうかな」カ…{8003}{8001}フッ…　{8004}イイダロウ{8004}{8001}オヌシヲ　我ガ手デ　鍛エテヤル　{8004}ユクゾ！{8002}我ハ　{8012}{8010}{8001}修行ハ　キビシイ…ゾ…	「글쎄」라…{8003}훗…{8004}좋다{8004} 네놈을 내 손으로{8001}단련시켜 주마 {8004}간다!{8002}나는 {8012}{8010}{8001}수행은 혹독하…다…
+D04754	COMBDATA/TLK_BST.EVE	EVE	AC6C	102		ナンダ　ソレハ…{8003}{8001}マダ修行ガ　足リナイノダナ…　{8004}イヤ{8001}修行シテモ　無駄ナノカ！　{8003}ソレナラ　死ネ	뭐냐 그건…{8003}아직 수행이 부족한{8001}모양이군…{8004}아니 수행해도 소용없는{8001}것이냐!{8003}그렇다면 죽어라
+D04755	COMBDATA/TLK_BST.EVE	EVE	ACD2	138		ナンダ…　{8004}分カラナイノカ！！{8003}{8001}フッ…　{8004}イイダロウ{8004}{8001}オヌシヲ　我ガ手デ　鍛エテヤル　{8004}ユクゾ！{8002}我ハ　{8012}{8010}{8001}修行ハ　キビシイ…ゾ…	뭐냐…{8004}모르겠느냐!!{8003}훗…{8004}좋다{8004} 네놈을 내{8001}손으로 단련시켜 주마 {8004}간다!{8002}나는 {8012}{8010}{8001}수행은 혹독하…다…
+D04756	COMBDATA/TLK_BST.EVE	EVE	AD5C	96		ナンダ…　{8004}分カラナイノカ！！{8003}{8001}情ケナイ奴ダナ…{8004}{8001}分カラナイノナラ　ココデ死ヌガ　イイ！！	뭐냐… {8004}모르겠느냐!!{8003}{8001}한심한 녀석이군…{8004}{8001}모르겠다면 여기서 죽는 게 좋다!!
+D04757	COMBDATA/TLK_BST.EVE	EVE	ADBC	124		ナンダ…　{8004}ソレハ！！{8003}{8001}情ケナイ奴ダナ…{8004}{8001}ヨカロウ　教エテヤル　{8004}ツイテ　来イ！！{8002}我ハ　{8012}{8010}{8001}修行ハ　キビシイ…ゾ…	뭐냐… {8004}그건!!{8003}{8001}한심한 녀석이군…{8004}{8001}좋다 가르쳐 주마 {8004}따라와라!!{8002}나는 {8012}{8010}{8001}수행은 혹독하…다…
+D04758	COMBDATA/TLK_BST.EVE	EVE	AE38	90		ナンダ…　{8004}ソレハ！！{8003}{8001}情ケナイ奴ダナ…{8004}{8001}オヌシニ何ヲイッテモ　無駄ダ　{8004}ココデ死ネ	뭐냐…{8004}그건!!{8003}한심한 녀석이군…{8004}네놈에게{8001}무슨 말을 해도 소용없다 {8004}여기서{8001}죽어라
+D04759	COMBDATA/TLK_BST.EVE	EVE	AE92	30		オマエ…　{8004}{8001}アノ　トキノ…	네놈… {8004}{8001}그때의…
+D04760	COMBDATA/TLK_BST.EVE	EVE	AEB0	30		我ガ力ヲ　望ンデ　イルノカ…	내 힘을 원하는 것이냐…
+D04761	COMBDATA/TLK_BST.EVE	EVE	AECE	8		たのむ	부탁해
+D04762	COMBDATA/TLK_BST.EVE	EVE	AED6	8		別に…	딱히…
+D04763	COMBDATA/TLK_BST.EVE	EVE	AEDE	78		イイダロウ…{8001}我ガ身　滅ブマデ　共ニ　戦オウ！！{8002}我ハ　{8012}{8010}{8001}ヨロシク…ナ…	좋다…{8001}내 몸이 멸할 때까지 함께 싸우자!!{8002}나는 {8012}{8010}{8001}잘 부탁한…다…
+D04764	COMBDATA/TLK_BST.EVE	EVE	AF2C	78		オヌシ…　{8004}マダマダ　修行ガ必要ダ…{8004}{8001}我ヲ　アテニ　スルノハ　マダ　早イ！	네놈… {8004}아직 수행이 더 필요하다…{8004}{8001}나를 의지하기엔 아직 이르다!
+D04765	COMBDATA/TLK_BST.EVE	EVE	AF7A	94		フッ…　{8004}強ガリヲ　言ウナ…{8004}{8001}チカラヲ　貸シテ　ヤロウ！！{8002}我ハ　{8012}{8010}{8001}マカセテ…オケ！！	훗… {8004}허세 부리지 마라…{8004}{8001}힘을 빌려 주마!!{8002}나는 {8012}{8010}{8001}맡겨…둬라!!
+D04766	COMBDATA/TLK_BST.EVE	EVE	AFD8	42		ソレナラ　結構{8003}{8001}修行ニ　イソシムノダ！	그렇다면 됐다{8003}{8001}수행에 힘쓰도록 해라!
+D04767	COMBDATA/TLK_BST.EVE	EVE	B002	58		オマエ…　{8004}{8001}アノ　トキノ…{8001}クレグレモ　注意シロ…！！	네놈… {8004}{8001}그때의…{8001}부디 조심해라…!!
+D04768	COMBDATA/TLK_BST.EVE	EVE	B03C	30		オマエ…　{8004}{8001}アノ　トキノ…	네놈… {8004}{8001}그때의…
+D04769	COMBDATA/TLK_BST.EVE	EVE	B05A	38		ヨクモ　ノコノコト…　{8004}覚悟シロ！！	용케도 뻔뻔하게 나타났군… {8004}각오해라!!
+D04770	COMBDATA/TLK_BST.EVE	EVE	B080	10		あやまる	사과한다
+D04771	COMBDATA/TLK_BST.EVE	EVE	B08A	12		命乞いする	목숨을 구걸한다
+D04772	COMBDATA/TLK_BST.EVE	EVE	B096	62		フッ…　{8004}情ケナイ{8001}コンナ　奴ニ　カマッテ　イラレナイ…ナ…	훗…{8004}한심하군{8001}이런 녀석을 상대하고 있을 수는 없…{8001}군…
+D04773	COMBDATA/TLK_BST.EVE	EVE	B0D4	62		何ヲ　言ッテモ　無駄ダ…{8004}{8001}ウラミ　晴ラサセテ　モラオウカ！	무슨 말을 해도 소용없다…{8004}{8001}원한을 풀게 해 주마!
+D04774	COMBDATA/TLK_BST.EVE	EVE	B112	60		フッ…　{8004}仕方ナイ…{8003}{8001}早ク　行ケ！！　サア　ドウシタ！！	훗… {8004}어쩔 수 없군…{8003}{8001}어서 가라!! 자, 어찌 된 것이냐!!
+D04775	COMBDATA/TLK_BST.EVE	EVE	B14E	42		フッ…　{8004}甘イ！！{8003}{8001}コレデモ　クラエ！	훗… {8004}어림없다!!{8003}{8001}이것이라도 먹어라!
+D04776	COMBDATA/TLK_BST.EVE	EVE	B178	66		オマエ…　{8004}{8001}アノ　トキノ…{8004}{8001}コンナ　トコロデ…　{8004}奇遇ダナ…	네놈… {8004}{8001}그때의…{8004}{8001}이런 곳에서… {8004}기이한 인연이군…
+D04777	COMBDATA/TLK_BST.EVE	EVE	B1BA	26		何カ　礼ヲ　サセテクレ…	뭔가 사례를 하게 해 다오…
+D04778	COMBDATA/TLK_BST.EVE	EVE	B1D4	10		何かくれ	뭐 좀 줘
+D04779	COMBDATA/TLK_BST.EVE	EVE	B1DE	16		なにもいらない	아무것도 필요 없어
+D04780	COMBDATA/TLK_BST.EVE	EVE	B1EE	32		イイダロウ…{8004}{8001}{8014}ヲ　ヤロウ！	좋다…{8004}{8001}{8014}, 받아라!
+D04781	COMBDATA/TLK_BST.EVE	EVE	B20E	58		残念ダガ…{8004}{8001}オヌシノ　欲シガルモノハ{8001}持ッテ　イナイ…	유감이다만…{8004}{8001}네놈이 원하는 것은{8001}가지고 있지 않다…
+D04782	COMBDATA/TLK_BST.EVE	EVE	B248	62		ナンダ　イラナイノ…カ…{8003}{8001}ソウ言ワズ{8001}{8014}ヲ　持ッテ　イケ！	뭐냐 필요 없는…것이냐…{8003}{8001}그리 말하지 말고{8001}{8014}, 가져가라!
+D04783	COMBDATA/TLK_BST.EVE	EVE	B286	60		ソウカ…{8001}ソレハ残念ダ…{8003}{8001}セッカク　マタ会ッタノニ…ナ…	그런가…{8001}그거 유감이군…{8003}{8001}모처럼 다시 만났는데…말이다…
+D04784	COMBDATA/TLK_BST.EVE	EVE	B2C2	36		残念ダガ…{8004}{8001}ソレハ　ダメダ…ナ…	유감이다만…{8004}{8001}그건 안 되…겠군…
+D04785	COMBDATA/TLK_BST.EVE	EVE	B2E6	42		ウム…　{8004}持テナイ…ノカ…{8001}残念ダナ…{8004}	음… {8004}가질 수 없…는 것이냐…{8001}유감이군…{8004}
+D04786	COMBDATA/TLK_BST.EVE	EVE	B310	24		待テ{8004}{8001}我ハ　ココダ！	기다려라{8004}{8001}나는 여기다!
+D04787	COMBDATA/TLK_BST.EVE	EVE	B328	46		何ヲ　シテイル{8004}{8001}オヌシノ　相手ハ　ココダ！	뭘 하고 있느냐{8004}{8001}네놈의 상대는 여기다!
+D04788	COMBDATA/TLK_BST.EVE	EVE	B356	46		待テ！{8004}{8001}コチラダ…　{8004}ドコヲ　向イテイル…	기다려라!{8004}{8001}이쪽이다… {8004}어디를 보고 있느냐…
+D04789	COMBDATA/TLK_BST.EVE	EVE	B384	46		何ヲ　シテイル！{8004}{8001}気付イテ　イナイ…ノカ…	뭘 하고 있느냐!{8004}{8001}눈치채지 못한…것이냐…
+D04790	COMBDATA/TLK_BST.EVE	EVE	B3B2	70		…セッカク　ダガ…{8004}{8001}実ノトコロ{8001}我ラハ　仲魔ニハ　ナレナイ…ノダ…	…모처럼이다만…{8004}{8001}실은{8001}우리는 동료가 될 수 없…다…
+D04791	COMBDATA/TLK_BST.EVE	EVE	B3F8	70		…セッカク　ダガ…{8004}{8001}オヌシノ　仲魔ニ{8001}気ニ入ラナイ　モノガ　イル…	…모처럼이다만…{8004}{8001}네놈의 동료 중에{8001}마음에 들지 않는 자가 있다…
+D04792	COMBDATA/TLK_BST.EVE	EVE	B43E	94		…セッカク　ダガ…{8004}{8001}オヌシ　我ト行動ヲ　共ニスルニハ{8001}マダマダ修行ガ　足リヌ　ヨウダ…ナ…	…모처럼이다만…{8004}{8001}네놈이 나와 행동을 함께하기엔{8001}아직 수행이 한참 부족한 듯하…군…
+D04793	COMBDATA/TLK_BST.EVE	EVE	B49C	68		悪イガ　コレデ　失礼スルト　シヨウ…{8003}{8001}{8014}ヲ　持ッテイクガ　イイ…	미안하지만 이만 실례하겠다…{8003}{8001}{8014}, 가져가도록 해라…
+D04794	COMBDATA/TLK_BST.EVE	EVE	B4E0	54		悪イガ　コレデ　失礼スルト　シヨウ…{8003}{8001}サラバ…ダ…	미안하지만 이만 실례하겠다…{8003}{8001}그럼…이다…
+D04795	COMBDATA/TLK_BST.EVE	EVE	B516	54		イサギヨク　負ケヲ　認メヨウ…{8003}{8001}デハ　サラバ…ダ…	깨끗이 패배를 인정하마…{8003}{8001}그럼 이만…이다…
+D04796	COMBDATA/TLK_BST.EVE	EVE	B54C	50		オオ　ワガ同族モ　イルノカ！{8003}{8001}気ヲ　ツケテナ…	오오 내 동족도 있는 것이냐!{8003}{8001}조심하도록…
+D04797	COMBDATA/TLK_CRZY.EVE	EVE	5000	74		{8025}ただいま　メッセージ　さくせいちゅう{8001}{8022}　　　COMING　SOON{8020}	{8025}지금 메시지 작성 중{8001}{8022}　　　COMING　SOON{8020}
+D04798	COMBDATA/TLK_CRZY.EVE	EVE	504A	24		MAKING{8025}NOW{8020}	MAKING{8025}NOW{8020}
+D04799	COMBDATA/TLK_CRZY.EVE	EVE	5062	60		　　　　なかまにいるんだ～ぜ～！{8001}　　　　　　　　（かり）	　　　　동료로 있다고~!{8001}　　　　　　　　（임시）
+D04800	COMBDATA/TLK_CRZY.EVE	EVE	509E	68		オイラ　まんげつの　よるは　ハイ　なんだ{8001}　　　　　　　　（かり）	나는 보름달 밤엔 하이 상태라고{8001}　　　　　　　　（임시）
+D04801	COMBDATA/TLK_CRZY.EVE	EVE	50E2	68		このまえは　ありがとう　なかまになるぜ～{8001}　　　　　　　　（かり）	일전엔 고마웠어 동료가 되어 줄게~{8001}　　　　　　　　（임시）
+D04802	COMBDATA/TLK_CRZY.EVE	EVE	5126	68		このまえは　よくも　やっつけて　やるぜ～{8001}　　　　　　　　（かり）	일전엔 잘도 해줬겠다 해치워 주마~{8001}　　　　　　　　（임시）
+D04803	COMBDATA/TLK_CRZY.EVE	EVE	516A	68		このまえは　ありがとう　れいを　するぜ～{8001}　　　　　　　　（かり）	일전엔 고마웠어 보답을 할게~{8001}　　　　　　　　（임시）
+D04804	COMBDATA/TLK_CRZY.EVE	EVE	51AE	68		わりこみ　かいし　なんか　いうんだ～ぜ～{8001}　　　　　　　　（かり）	끼어들기 개시 같은 걸 말한다고~{8001}　　　　　　　　（임시）
+D04805	COMBDATA/TLK_CRZY.EVE	EVE	51F2	68		さいごの　ひとりに　なっちまったんだぜ～{8001}　　　　　　　　（かり）	마지막 한 명이 되어 버렸다고~{8001}　　　　　　　　（임시）
+D04806	COMBDATA/TLK_CRZY.EVE	EVE	5236	4		{8015}	{8015}
+D04807	COMBDATA/TLK_CRZY.EVE	EVE	523A	4		{8016}	{8016}
+D04808	COMBDATA/TLK_CRZY.EVE	EVE	523E	12		名乗らない	이름을 숨긴다
+D04809	COMBDATA/TLK_CRZY.EVE	EVE	524A	16		おまえこそ誰だ	너야말로 누구냐
+D04810	COMBDATA/TLK_CRZY.EVE	EVE	525A	14		なんのことだ	무슨 소리냐
+D04811	COMBDATA/TLK_CRZY.EVE	EVE	5268	12		もちろんだ	물론이다
+D04812	COMBDATA/TLK_CRZY.EVE	EVE	5274	10		…………	…………
+D04813	COMBDATA/TLK_CRZY.EVE	EVE	527E	16		何が見えるんだ	뭐가 보이는 거냐
+D04814	COMBDATA/TLK_CRZY.EVE	EVE	528E	8		見たい	보고 싶다
+D04815	COMBDATA/TLK_CRZY.EVE	EVE	5296	8		別に…	딱히…
+D04816	COMBDATA/TLK_CRZY.EVE	EVE	529E	12		見たくない	보고 싶지 않다
+D04817	COMBDATA/TLK_CRZY.EVE	EVE	52AA	16		見せてやろうか	보여줄까
+D04818	COMBDATA/TLK_CRZY.EVE	EVE	52BA	8		見たい	보고 싶다
+D04819	COMBDATA/TLK_CRZY.EVE	EVE	52C2	8		別に…	딱히…
+D04820	COMBDATA/TLK_CRZY.EVE	EVE	52CA	12		見たくない	보고 싶지 않다
+D04821	COMBDATA/TLK_CRZY.EVE	EVE	52D6	16		見せてやろうか	보여줄까
+D04822	COMBDATA/TLK_CRZY.EVE	EVE	52E6	6		違う	아니다
+D04823	COMBDATA/TLK_CRZY.EVE	EVE	52EC	8		そうだ	그렇다
+D04824	COMBDATA/TLK_CRZY.EVE	EVE	52F4	12		いやサルだ	아니 원숭이다
+D04825	COMBDATA/TLK_CRZY.EVE	EVE	5300	12		いや人間だ	아니 인간이다
+D04826	COMBDATA/TLK_CRZY.EVE	EVE	530C	6		違う	아니다
+D04827	COMBDATA/TLK_CRZY.EVE	EVE	5312	8		そうだ	그렇다
+D04828	COMBDATA/TLK_CRZY.EVE	EVE	531A	12		いやブタだ	아니 돼지다
+D04829	COMBDATA/TLK_CRZY.EVE	EVE	5326	12		いや人間だ	아니 인간이다
+D04830	COMBDATA/TLK_CRZY.EVE	EVE	5332	14		なんのことだ	무슨 소리냐
+D04831	COMBDATA/TLK_CRZY.EVE	EVE	5340	8		知るか	알 게 뭐냐
+D04832	COMBDATA/TLK_CRZY.EVE	EVE	5348	14		なんのことだ	무슨 소리냐
+D04833	COMBDATA/TLK_CRZY.EVE	EVE	5356	8		知るか	알 게 뭐냐
+D04834	COMBDATA/TLK_CRZY.EVE	EVE	535E	12		やってみろ	해봐라
+D04835	COMBDATA/TLK_CRZY.EVE	EVE	536A	8		だめだ	안 된다
+D04836	COMBDATA/TLK_CRZY.EVE	EVE	5372	12		やめておけ	관둬라
+D04837	COMBDATA/TLK_CRZY.EVE	EVE	537E	12		やってみろ	해봐라
+D04838	COMBDATA/TLK_CRZY.EVE	EVE	538A	8		だめだ	안 된다
+D04839	COMBDATA/TLK_CRZY.EVE	EVE	5392	10		そうか…	그런가…
+D04840	COMBDATA/TLK_CRZY.EVE	EVE	539C	14		自分も楽しい	나도 즐겁다
+D04841	COMBDATA/TLK_CRZY.EVE	EVE	53AA	10		つまらん	시시하다
+D04842	COMBDATA/TLK_CRZY.EVE	EVE	53B4	10		そうか…	그런가…
+D04843	COMBDATA/TLK_CRZY.EVE	EVE	53BE	16		自分もうれしい	나도 기쁘다
+D04844	COMBDATA/TLK_CRZY.EVE	EVE	53CE	10		つまらん	시시하다
+D04845	COMBDATA/TLK_CRZY.EVE	EVE	53D8	18		分かってないのか	모르는 거냐
+D04846	COMBDATA/TLK_CRZY.EVE	EVE	53EA	16		自分で思い出せ	스스로 떠올려라
+D04847	COMBDATA/TLK_CRZY.EVE	EVE	53FA	16		いい加減にしろ	적당히 해라
+D04848	COMBDATA/TLK_CRZY.EVE	EVE	540A	10		…………	…………
+D04849	COMBDATA/TLK_CRZY.EVE	EVE	5414	16		おまえのせいだ	네 탓이다
+D04850	COMBDATA/TLK_CRZY.EVE	EVE	5424	10		分かった	알았다
+D04851	COMBDATA/TLK_CRZY.EVE	EVE	542E	10		…………	…………
+D04852	COMBDATA/TLK_CRZY.EVE	EVE	5438	8		いやだ	싫다
+D04853	COMBDATA/TLK_CRZY.EVE	EVE	5440	10		分かった	알았다
+D04854	COMBDATA/TLK_CRZY.EVE	EVE	544A	8		いやだ	싫다
+D04855	COMBDATA/TLK_CRZY.EVE	EVE	5452	14		おまえがやれ	네가 해라
+D04856	COMBDATA/TLK_CRZY.EVE	EVE	5460	14		これでも食え	이거나 먹어라
+D04857	COMBDATA/TLK_CRZY.EVE	EVE	546E	12		ガマンしろ	참아라
+D04858	COMBDATA/TLK_CRZY.EVE	EVE	547A	12		そうなのか	그런 거냐
+D04859	COMBDATA/TLK_CRZY.EVE	EVE	5486	12		ガマンしろ	참아라
+D04860	COMBDATA/TLK_CRZY.EVE	EVE	5492	12		ほんとう？	정말?
+D04861	COMBDATA/TLK_CRZY.EVE	EVE	549E	10		分かった	알았다
+D04862	COMBDATA/TLK_CRZY.EVE	EVE	54A8	8		いやだ	싫다
+D04863	COMBDATA/TLK_CRZY.EVE	EVE	54B0	10		分かった	알았다
+D04864	COMBDATA/TLK_CRZY.EVE	EVE	54BA	8		いやだ	싫다
+D04865	COMBDATA/TLK_CRZY.EVE	EVE	54C2	14		無理を言うな	무리한 소릴 마라
+D04866	COMBDATA/TLK_CRZY.EVE	EVE	54D0	6		飮む	마신다
+D04867	COMBDATA/TLK_CRZY.EVE	EVE	54D6	8		なめる	핥는다
+D04868	COMBDATA/TLK_CRZY.EVE	EVE	54DE	10		飮まない	마시지 않는다
+D04869	COMBDATA/TLK_CRZY.EVE	EVE	54E8	8		食べる	먹는다
+D04870	COMBDATA/TLK_CRZY.EVE	EVE	54F0	12		-口かじる	한 입 베어 문다
+D04871	COMBDATA/TLK_CRZY.EVE	EVE	54FC	12		投げ捨てる	내던진다
+D04872	COMBDATA/TLK_CRZY.EVE	EVE	5508	18		こちらこそたのむ	나야말로 부탁한다
+D04873	COMBDATA/TLK_CRZY.EVE	EVE	551A	10		分かった	알았다
+D04874	COMBDATA/TLK_CRZY.EVE	EVE	5524	14		遠慮しておく	사양하겠다
+D04875	COMBDATA/TLK_CRZY.EVE	EVE	5532	8		いやだ	싫다
+D04876	COMBDATA/TLK_CRZY.EVE	EVE	553A	8		別に…	딱히…
+D04877	COMBDATA/TLK_CRZY.EVE	EVE	5542	12		仲魔になれ	동료가 되어라
+D04878	COMBDATA/TLK_CRZY.EVE	EVE	554E	16		ここから硝えろ	여기서 꺼져라
+D04879	COMBDATA/TLK_CRZY.EVE	EVE	555E	14		お願いします	부탁드립니다
+D04880	COMBDATA/TLK_CRZY.EVE	EVE	556C	8		たのむ	부탁한다
+D04881	COMBDATA/TLK_CRZY.EVE	EVE	5574	8		結構だ	됐다
+D04882	COMBDATA/TLK_CRZY.EVE	EVE	557C	14		絶対にいやだ	절대 싫다
+D04883	COMBDATA/TLK_CRZY.EVE	EVE	558A	12		そうだな…	그렇군…
+D04884	COMBDATA/TLK_CRZY.EVE	EVE	5596	8		いやだ	싫다
+D04885	COMBDATA/TLK_CRZY.EVE	EVE	559E	18		欲しいものを言え	원하는 걸 말해라
+D04886	COMBDATA/TLK_CRZY.EVE	EVE	55B0	10		そうだな	그렇군
+D04887	COMBDATA/TLK_CRZY.EVE	EVE	55BA	10		分かった	알았다
+D04888	COMBDATA/TLK_CRZY.EVE	EVE	55C4	14		なんのことだ	무슨 소리냐
+D04889	COMBDATA/TLK_CRZY.EVE	EVE	55D2	16		それがどうした	그게 어쨌다고
+D04890	COMBDATA/TLK_CRZY.EVE	EVE	55E2	10		そうだな	그렇군
+D04891	COMBDATA/TLK_CRZY.EVE	EVE	55EC	10		そうかな	글쎄
+D04892	COMBDATA/TLK_CRZY.EVE	EVE	55F6	18		そんなことはない	그렇지 않다
+D04893	COMBDATA/TLK_CRZY.EVE	EVE	5608	14		分かりました	알겠습니다
+D04894	COMBDATA/TLK_CRZY.EVE	EVE	5616	10		そうだな	그렇군
+D04895	COMBDATA/TLK_CRZY.EVE	EVE	5620	8		だめだ	안 된다
+D04896	COMBDATA/TLK_CRZY.EVE	EVE	5628	8		いやだ	싫다
+D04897	COMBDATA/TLK_CRZY.EVE	EVE	5630	8		やめろ	그만둬
+D04898	COMBDATA/TLK_CRZY.EVE	EVE	5638	12		待ってくれ	기다려 줘
+D04899	COMBDATA/TLK_CRZY.EVE	EVE	5644	18		何をするつもりだ	뭘 할 셈이냐
+D04900	COMBDATA/TLK_CRZY.EVE	EVE	5656	18		その前に俺がやる	그 전에 내가 한다
+D04901	COMBDATA/TLK_CRZY.EVE	EVE	5668	10		分かった	알았다
+D04902	COMBDATA/TLK_CRZY.EVE	EVE	5672	12		仕方がない	어쩔 수 없다
+D04903	COMBDATA/TLK_CRZY.EVE	EVE	567E	16		それはできない	그건 못 한다
+D04904	COMBDATA/TLK_CRZY.EVE	EVE	568E	8		いやだ	싫다
+D04905	COMBDATA/TLK_CRZY.EVE	EVE	5696	14		ごめんなさい	미안합니다
+D04906	COMBDATA/TLK_CRZY.EVE	EVE	56A4	10		分かった	알았다
+D04907	COMBDATA/TLK_CRZY.EVE	EVE	56AE	16		それはできない	그건 못 한다
+D04908	COMBDATA/TLK_CRZY.EVE	EVE	56BE	8		いやだ	싫다
+D04909	COMBDATA/TLK_CRZY.EVE	EVE	56C6	32		あれ？{8004}{8001}ん？{8004}{8001}う　ううん…	어라?{8004}{8001}응?{8004}{8001}으, 으응…
+D04910	COMBDATA/TLK_CRZY.EVE	EVE	56E6	28		あなた　どなたでしたっけ？	당신 누구셨죠?
+D04911	COMBDATA/TLK_CRZY.EVE	EVE	5702	36		あ…　{8004}あああ…{8003}{8001}思い出せんな…	아… {8004}아아아…{8003}{8001}기억이 안 나는군…
+D04912	COMBDATA/TLK_CRZY.EVE	EVE	5726	62		クッ　ククッ　{8004}クッ…{8001}フフフ　ハハハハハハ…{8001}思い出したぞ	큭 크큭 {8004}큭…{8001}후후후 하하하하하하…{8001}기억났다
+D04913	COMBDATA/TLK_CRZY.EVE	EVE	5764	68		そうか…{8001}今日は　日曜日か…{8001}クッ　ククッ　{8004}クッ…　{8004}ハハハハ…	그렇군…{8001}오늘은 일요일인가…{8001}큭 크큭 {8004}큭… {8004}하하하하…
+D04914	COMBDATA/TLK_CRZY.EVE	EVE	57A8	64		そうか　知らなかった…{8003}{8001}いや　知っていたの…かな…{8001}ううん…	그렇군 몰랐어…{8003}{8001}아니 알고 있었…나…{8001}으음…
+D04915	COMBDATA/TLK_CRZY.EVE	EVE	57E8	36		そうか…{8001}今日は　大根が安いのか…	그렇군…{8001}오늘은 무가 싼가…
+D04916	COMBDATA/TLK_CRZY.EVE	EVE	580C	78		クスッ　ククッ　ケケケケキヒ{8001}あなた…　{8004}あんたあ{8001}口が　きけないんだあなあ	큿 크큭 케케케케키히{8001}당신… {8004}너어{8001}말을 못 하는구나아
+D04917	COMBDATA/TLK_CRZY.EVE	EVE	585A	82		あなたは…　お　おまえっ…{8001}クッ　ククッ　{8004}クッ…　{8004}ハハハハ…{8001}ヒーッヒヒヒヒ	당신은… 너, 너…{8001}큭 크큭 {8004}큭… {8004}하하하하…{8001}히이~ 히히히히
+D04918	COMBDATA/TLK_CRZY.EVE	EVE	58AC	58		ああーん？{8001}オレは…だな{8001}えーっと　{8004}…誰だっけかなあ？	아아~앙?{8001}나는… 말이지{8001}으음 {8004}…누구였더라아?
+D04919	COMBDATA/TLK_CRZY.EVE	EVE	58E6	68		オレのことかあ？{8001}あーん…　{8004}うーん{8004}{8001}もちろん　{8016}だああああ！！	나 말이냐아?{8001}아~앙… {8004}으음{8004}{8001}물론 {8016}, 이다아아아!!
+D04920	COMBDATA/TLK_CRZY.EVE	EVE	592A	40		いやあ？{8004}{8001}うんん？{8004}{8001}あれえええ！？	어어?{8004}{8001}으응?{8004}{8001}어라아아!?
+D04921	COMBDATA/TLK_CRZY.EVE	EVE	5952	34		あ　あなたにもお　見えますよね？	다, 당신에게도 보이죠?
+D04922	COMBDATA/TLK_CRZY.EVE	EVE	5974	62		見えるんだあよう！{8001}ひぃいいいいっ{8001}や　{8004}やめてくれええ！！	보인다고오!{8001}히이이이잇{8001}그, {8004}그만해애!!
+D04923	COMBDATA/TLK_CRZY.EVE	EVE	59B2	74		なんだと{8001}あなっ…{8004}あんたああ！！{8001}あれが　見えないって言うのかああっ？	뭐라고{8001}당, 당신…{8004}너어어!!{8001}저게 안 보인다는 거냐아아?
+D04924	COMBDATA/TLK_CRZY.EVE	EVE	59FC	80		や　やっぱりいい…{8001}クッ　ククッ　{8004}クッ…　{8004}ハハハハ…{8001}ヒヒヒヒイイいいいっ	역, 역시이…{8001}큭 크큭 {8004}큭… {8004}하하하하…{8001}히히히히이이이이잇
+D04925	COMBDATA/TLK_CRZY.EVE	EVE	5A4C	100		なんか　いるんですか？{8001}私には　見えない…{8004}見えねえええぇ{8001}オレには　見えねええぇぇぇんだよう！！	뭔가 있나요?{8001}저한테는 안 보여…{8004}안 보여어어{8001}나한텐 안 보인단 말이야아아!!
+D04926	COMBDATA/TLK_CRZY.EVE	EVE	5AB0	74		ぎひっ　だまらないで　おくれよう！{8001}-人にしないで　おくれよおおおう！！	기힛 입 다물지 말아 줘어!{8001}혼자 두지 말아 줘어어어어!!
+D04927	COMBDATA/TLK_CRZY.EVE	EVE	5AFA	74		なんで　教えてくれなかったんだ！{8003}{8001}ヒッ！！{8004}{8001}たっ助けてくれええぇ！！	왜 가르쳐 주지 않았어!{8003}{8001}히익!!{8004}{8001}사, 살려줘어어!!
+D04928	COMBDATA/TLK_CRZY.EVE	EVE	5B44	62		あ～ああああ！！{8001}見えるううううぅぅぅぅぅ{8001}わあああああ！！	아~아아아아!!{8001}보여어어어어어{8001}와아아아아!!
+D04929	COMBDATA/TLK_CRZY.EVE	EVE	5B82	62		来るなあああああ！！{8001}助けてくれ～！！{8001}ひいいいいいいっ！！	오지 마아아아아!!{8001}살려줘~!!{8001}히이이이이이잇!!
+D04930	COMBDATA/TLK_CRZY.EVE	EVE	5BC0	32		うっ！{8004}{8001}ぬおっ{8004}{8001}くっ………	윽!{8004}{8001}으옷{8004}{8001}큭………
+D04931	COMBDATA/TLK_CRZY.EVE	EVE	5BE0	26		あんたあ…　{8004}誰だっけ？	너어… {8004}누구였지?
+D04932	COMBDATA/TLK_CRZY.EVE	EVE	5BFA	74		なんだあ　{8015}かあ…{8001}ひひ　久しぶりじゃねえかあ…{8001}ん？　{8004}あ　{8004}違う？？	뭐야 {8015}, 너였냐아…{8001}히히 오랜만이잖아아…{8001}응? {8004}아 {8004}아닌가??
+D04933	COMBDATA/TLK_CRZY.EVE	EVE	5C44	62		{8015}？？{8001}{8015}だって？？？{8001}クッ　ククッ　{8004}クッ…　{8004}ハハハハ…	{8015}??{8001}{8015}, 라고???{8001}큭 크큭 {8004}큭… {8004}하하하하…
+D04934	COMBDATA/TLK_CRZY.EVE	EVE	5C82	60		そうかあ{8004}{8001}{8016}ねえ…{8001}クッ　ククッ　{8004}クッ…　{8004}ハハハハ…	그렇구나아{8004}{8001}{8016}, 라…{8001}큭 크큭 {8004}큭… {8004}하하하하…
+D04935	COMBDATA/TLK_CRZY.EVE	EVE	5CBE	68		違うんだよお{8001}オレの知ってる{8016}は{8001}こんな顔じゃあ　ないんだよおお…	아니라고오{8001}내가 아는 {8016}, 그 사람은{8001}이런 얼굴이 아니란 말이야아…
+D04936	COMBDATA/TLK_CRZY.EVE	EVE	5D02	82		なーんだあ{8001}名前もねえのかよ…　{8004}ヒヒッ{8001}じゃあ　今日からああ「ポチ」だああ！！	뭐야아{8001}이름도 없는 거냐… {8004}히힛{8001}그럼 오늘부터어 「포치」다아아!!
+D04937	COMBDATA/TLK_CRZY.EVE	EVE	5D54	70		…………{8001}んー？　{8004}んん…？？{8001}今　オレ　なんか言ったっけえかなあ？	…………{8001}으음? {8004}으으응…??{8001}지금 나 뭐라고 했었나아?
+D04938	COMBDATA/TLK_CRZY.EVE	EVE	5D9A	78		オレかあ！{8004}{8001}オレは　なあ…　{8003}オレは　なあ…{8001}ええーっと…　{8004}なんだっけ？	나냐아!{8004}{8001}나는 말이야… {8003}나는 말이야…{8001}으음… {8004}뭐였더라?
+D04939	COMBDATA/TLK_CRZY.EVE	EVE	5DE8	88		オレの　実家は　長野だ！！{8003}…と思うけど{8001}それが　どうかしたのかあ？{8001}変な奴だあなあ…	내 본가는 나가노다!!{8003}…라고{8001}생각하는데 그게 어쨌다는 거냐아?{8001}이상한 녀석이구나아…
+D04940	COMBDATA/TLK_CRZY.EVE	EVE	5E40	54		うーんん！？{8004}{8001}ぐうおわお！！{8004}{8001}ん…　{8004}んんんん…	으으응!?{8004}{8001}구우오와오!!{8004}{8001}으음… {8004}으으으응…
+D04941	COMBDATA/TLK_CRZY.EVE	EVE	5E76	30		あんたにも　見えるだろう？？	너한테도 보이지?
+D04942	COMBDATA/TLK_CRZY.EVE	EVE	5E94	86		それは　だなあ　{8004}ほらあ！{8001}あれだよ！　あれ！{8001}あれ！　あれ！　あれ！　{8004}あれっ？？	그건 말이지이 {8004}저기이!{8001}저거야! 저거!{8001}저거! 저거! 저거! {8004}저거??

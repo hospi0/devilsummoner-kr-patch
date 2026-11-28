@@ -1,0 +1,207 @@
+id	파일	종류	위치	바이트	최대	원문	번역
+D06454	COMBDATA/TLK_KOFU.EVE	EVE	A9A2	86		なんだ　その言い方は{8003}{8001}情けない奴よのう…{8004}{8001}風流の　分からぬ奴は　ここで死ぬがよい	뭐냐, 그 말투는{8003}{8001}한심한 놈이로고…{8004}{8001}풍류를 모르는 놈은 여기서 죽거라
+D06455	COMBDATA/TLK_KOFU.EVE	EVE	A9F8	138		分からぬのか　{8004}今宵は　満月なのだぞ{8003}{8001}そなたに　風流の　なんたるかを{8001}教えてやるためにも　供を　しよう{8002}我は　{8012}{8010}{8001}では早速　参ろうか	모르겠느냐?{8004} 오늘 밤은 보름달이다{8003}{8001}그대에게 풍류가 무엇인지{8001}가르쳐 주기 위해서라도 동행하겠다{8002}나는 {8012}{8010}{8001}그럼 당장 가 볼까
+D06456	COMBDATA/TLK_KOFU.EVE	EVE	AA82	82		なに　分からぬのか{8001}情けない奴よのう…{8004}{8001}風流の　分からぬ奴は　ここで死ぬがよい	뭐라, 모르겠다는 것이냐{8001}한심한 놈이로고…{8004}{8001}풍류를 모르는 놈은 여기서 죽거라
+D06457	COMBDATA/TLK_KOFU.EVE	EVE	AAD4	98		そなたに　風流の　なんたるかを{8001}教えてやるためにも　供を　しよう{8002}我は　{8012}{8010}{8001}では早速　参ろうか	그대에게 풍류가 무엇인지{8001}가르쳐 주기 위해서라도 동행하겠다{8002}나는 {8012}{8010}{8001}그럼 당장 가 볼까
+D06458	COMBDATA/TLK_KOFU.EVE	EVE	AB36	32		無粋者め{8003}{8001}ここで　死ぬがよい	멋을 모르는 놈 같으니{8003}{8001}여기서 죽거라
+D06459	COMBDATA/TLK_KOFU.EVE	EVE	AB56	38		おお　{8004}そなたは　以前　お会いした…	오오{8004} 그대는 전에 만난…
+D06460	COMBDATA/TLK_KOFU.EVE	EVE	AB7C	20		我が力　お望みかな	내 힘을 원하는가
+D06461	COMBDATA/TLK_KOFU.EVE	EVE	AB90	8		たのむ	부탁한다
+D06462	COMBDATA/TLK_KOFU.EVE	EVE	AB98	8		別に…	딱히…
+D06463	COMBDATA/TLK_KOFU.EVE	EVE	ABA0	84		ふむ　{8004}よかろう{8001}存分に　働かせて　いだだきますぞ{8002}我は　{8012}{8010}{8001}では早速　参ろうか	흠{8004} 좋소{8001}마음껏 일하겠소이다{8002}나는 {8012}{8010}{8001}그럼 당장 가 볼까
+D06464	COMBDATA/TLK_KOFU.EVE	EVE	ABF4	60		はっはっはっ{8004}{8001}いま　しばらくは　自分の力で{8001}乗り切られよ	하하하{8004}{8001}당분간은 스스로의 힘으로{8001}헤쳐 나가시오
+D06465	COMBDATA/TLK_KOFU.EVE	EVE	AC30	128		なにも　そう　かたくなに　なることはない{8004}{8001}我が力　試されるがよい{8004}{8001}そなたと　ご-緒　しよう{8002}我は　{8012}{8010}{8001}では早速　参ろうか	그리 완고해질 필요는 없소{8004}{8001}내 힘을 시험해 보시오{8004}{8001}그대와 함께하겠소{8002}나는 {8012}{8010}{8001}그럼 당장 가 볼까
+D06466	COMBDATA/TLK_KOFU.EVE	EVE	ACB0	32		ならば　結構{8003}{8001}いずれ　戦場で	그렇다면 좋소{8003}{8001}언젠가 전장에서
+D06467	COMBDATA/TLK_KOFU.EVE	EVE	ACD0	72		おう　{8004}そなたは　以前　お会いした…{8004}{8001}期待しておりますぞ{8004}{8001}お達者で	오오{8004} 그대는 전에 만난…{8004}{8001}기대하고 있겠소{8004}{8001}건강하시오
+D06468	COMBDATA/TLK_KOFU.EVE	EVE	AD18	86		うむ…　{8004}そなた　どこかで…{8004}{8001}思い出したぞ{8001}過日は　よくも　恥を　かかせてくれたな	음…{8004} 그대 어디선가…{8004}{8001}기억났다{8001}지난날엔 잘도 나에게 창피를 줬겠다
+D06469	COMBDATA/TLK_KOFU.EVE	EVE	AD6E	34		お命　ちょうだい　いたす　{8004}覚悟	목숨을 받겠다{8004} 각오
+D06470	COMBDATA/TLK_KOFU.EVE	EVE	AD90	10		あやまる	사과한다
+D06471	COMBDATA/TLK_KOFU.EVE	EVE	AD9A	12		命乞いする	목숨을 구걸한다
+D06472	COMBDATA/TLK_KOFU.EVE	EVE	ADA6	68		ふっ　{8004}情けない{8001}こんな　くだらぬ奴に　かまっていられるか{8001}ふっ…	흥{8004} 한심하군{8001}이런 시시한 놈을 상대하고 있을 수야{8001}흥…
+D06473	COMBDATA/TLK_KOFU.EVE	EVE	ADEA	44		いいや　許せぬ{8001}刀の　サビに　してくれよう	아니, 용서 못 한다{8001}칼의 녹으로 만들어 주마
+D06474	COMBDATA/TLK_KOFU.EVE	EVE	AE16	62		ふう　{8004}仕方ない…{8003}{8001}殺生は　好まぬ{8001}どこへでも　ゆくがよい	후{8004} 어쩔 수 없군…{8003}{8001}살생은 좋아하지 않는다{8001}어디로든 가거라
+D06475	COMBDATA/TLK_KOFU.EVE	EVE	AE54	42		ふっ　{8004}甘いわ{8001}これでも　くらうが　よい	흥{8004} 어림없다{8001}이거라도 받아라
+D06476	COMBDATA/TLK_KOFU.EVE	EVE	AE7E	34		おお　そなたは…{8004}{8001}覚えておるぞ	오오 그대는…{8004}{8001}기억하고 있다
+D06477	COMBDATA/TLK_KOFU.EVE	EVE	AEA0	26		何か　礼がしたいのだが…	뭔가 사례를 하고 싶은데…
+D06478	COMBDATA/TLK_KOFU.EVE	EVE	AEBA	12		仲魔になれ	동료가 돼라
+D06479	COMBDATA/TLK_KOFU.EVE	EVE	AEC6	16		なにもいらない	아무것도 필요 없어
+D06480	COMBDATA/TLK_KOFU.EVE	EVE	AED6	64		それは　できぬ…{8004}{8001}かわりと　いっては　なんだが{8001}{8014}を　贈ろう	그건 못 하겠소…{8004}{8001}대신이라 하기엔 뭣하지만{8001}{8014} 드리겠소
+D06481	COMBDATA/TLK_KOFU.EVE	EVE	AF16	38		はっはっはっ{8001}それは　無理というもの	하하하{8001}그건 무리라는 것이오
+D06482	COMBDATA/TLK_KOFU.EVE	EVE	AF3C	52		なんだ　欲がないのだな…{8003}{8001}よし　{8004}回復してやろう	뭐냐, 욕심이 없구나…{8003}{8001}좋다{8004} 회복시켜 주마
+D06483	COMBDATA/TLK_KOFU.EVE	EVE	AF70	52		そうか…{8001}それは残念{8003}{8001}せっかくで　あったのにな…	그런가…{8001}그것참 아쉽군{8003}{8001}모처럼이었는데 말이지…
+D06484	COMBDATA/TLK_KOFU.EVE	EVE	AFA4	34		それは　できぬな{8004}{8001}はっはっはっ	그건 못 하겠군{8004}{8001}하하하
+D06485	COMBDATA/TLK_KOFU.EVE	EVE	AFC6	70		うむ…　{8004}もう持てないようだな{8001}はっはっはっ{8001}惜しいことを　したのう	음…{8004} 더는 들 수 없는 모양이군{8001}하하하{8001}아깝게 됐구나
+D06486	COMBDATA/TLK_KOFU.EVE	EVE	B00C	28		待たれい{8004}{8001}我と　話すのだ	기다리시오{8004}{8001}나와 이야기하는 것이오
+D06487	COMBDATA/TLK_KOFU.EVE	EVE	B028	56		何を　しておる{8004}{8001}そなたの　目当ては　こちらで　あろう	무엇을 하고 있느냐{8004}{8001}그대의 목적은 이쪽일 터
+D06488	COMBDATA/TLK_KOFU.EVE	EVE	B060	24		待て{8004}{8001}我は　ここだぞ	기다려라{8004}{8001}나는 여기 있다
+D06489	COMBDATA/TLK_KOFU.EVE	EVE	B078	58		何を　しておるのだ{8004}{8001}もしや　我に　気付いて　おらぬのか	무엇을 하고 있는 것이냐{8004}{8001}설마 나를 눈치채지 못한 것이냐
+D06490	COMBDATA/TLK_KOFU.EVE	EVE	B0B2	66		くっ…　不覚{8003}{8001}今にして　気づくとは{8003}{8001}そなたの仲魔には　なれぬ	크윽… 불찰이다{8003}{8001}이제 와서 깨닫다니{8003}{8001}그대의 동료는 될 수 없소
+D06491	COMBDATA/TLK_KOFU.EVE	EVE	B0F4	72		くっ…　不覚{8003}{8001}今にして　気づくとは{8003}{8001}そなたの連れは　我とは相入れぬ	크윽… 불찰이다{8003}{8001}이제 와서 깨닫다니{8003}{8001}그대의 일행은 나와 맞지 않소
+D06492	COMBDATA/TLK_KOFU.EVE	EVE	B13C	78		くっ…　不覚{8003}{8001}今にして　気づくとは{8003}{8001}そなた　まだまだ修行が足りぬようだな	크윽… 불찰이다{8003}{8001}이제 와서 깨닫다니{8003}{8001}그대는 아직 수행이 부족한 모양이구나
+D06493	COMBDATA/TLK_KOFU.EVE	EVE	B18A	56		これにて失礼{8003}{8001}{8014}を　おいてゆこう{8001}持っていくが　よい	이만 실례하겠소{8003}{8001}{8014} 두고 가겠소{8001}가져가시오
+D06494	COMBDATA/TLK_KOFU.EVE	EVE	B1C2	38		これにて失礼{8003}{8001}いずれ　また会おう…	이만 실례하겠소{8003}{8001}언젠가 다시 만납시다…
+D06495	COMBDATA/TLK_KOFU.EVE	EVE	B1E8	52		見直したぞ{8004}{8001}これからも　修行をおこたらぬようにな	다시 봤다{8004}{8001}앞으로도 수행을 게을리하지 마라
+D06496	COMBDATA/TLK_KOFU.EVE	EVE	B21C	72		待て{8003}{8001}…おお　やはり　{8004}我が同族も　-緒か{8004}{8001}気をつけて　ゆかれよ…	기다려라{8003}{8001}…오오, 역시{8004} 내 동족도 함께인가{8004}{8001}조심해서 가시오…
+D06497	COMBDATA/TLK_LADY.EVE	EVE	5000	74		{8025}ただいま　メッセージ　さくせいちゅう{8001}{8022}　　　COMING　SOON{8020}	{8025}지금 메시지 작성 중{8001}{8022}   COMING SOON{8020}
+D06498	COMBDATA/TLK_LADY.EVE	EVE	504A	24		MAKING{8025}NOW{8020}	MAKING{8025}NOW{8020}
+D06499	COMBDATA/TLK_LADY.EVE	EVE	5062	60		　　　　なかまにいるんだ～ぜ～！{8001}　　　　　　　　（かり）	동료로 있는 거라구~!{8001}　　　　　　　　(임시)
+D06500	COMBDATA/TLK_LADY.EVE	EVE	509E	68		オイラ　まんげつの　よるは　ハイ　なんだ{8001}　　　　　　　　（かり）	나는 보름달이 뜨는 밤엔 텐션이{8001}올라가거든 (임시)
+D06501	COMBDATA/TLK_LADY.EVE	EVE	50E2	68		このまえは　ありがとう　なかまになるぜ～{8001}　　　　　　　　（かり）	저번엔 고마웠어~동료가 되어 주겠어~{8001}　　　　　　　　(임시)
+D06502	COMBDATA/TLK_LADY.EVE	EVE	5126	68		このまえは　よくも　やっつけて　やるぜ～{8001}　　　　　　　　（かり）	저번엔 잘도 날 때려눕혔겠다~갚아{8001}주마~(임시)
+D06503	COMBDATA/TLK_LADY.EVE	EVE	516A	68		このまえは　ありがとう　れいを　するぜ～{8001}　　　　　　　　（かり）	저번엔 고마웠어~ 보답을 하겠어~{8001}　　　　　　　　(임시)
+D06504	COMBDATA/TLK_LADY.EVE	EVE	51AE	68		わりこみ　かいし　なんか　いうんだ～ぜ～{8001}　　　　　　　　（かり）	난입 개시~ 같은 걸 말한다구~{8001}　　　　　　　　(임시)
+D06505	COMBDATA/TLK_LADY.EVE	EVE	51F2	68		さいごの　ひとりに　なっちまったんだぜ～{8001}　　　　　　　　（かり）	마지막 한 명이 돼 버렸다구~{8001}　　　　　　　　(임시)
+D06506	COMBDATA/TLK_LADY.EVE	EVE	5236	10		ほほえむ	미소 짓는다
+D06507	COMBDATA/TLK_LADY.EVE	EVE	5240	14		あいさつする	인사한다
+D06508	COMBDATA/TLK_LADY.EVE	EVE	524E	16		冷静をよそおう	냉정한 척한다
+D06509	COMBDATA/TLK_LADY.EVE	EVE	525E	10		無視する	무시한다
+D06510	COMBDATA/TLK_LADY.EVE	EVE	5268	8		最高だ	최고야
+D06511	COMBDATA/TLK_LADY.EVE	EVE	5270	12		まあまあだ	그저 그래
+D06512	COMBDATA/TLK_LADY.EVE	EVE	527C	12		いまいちだ	별로야
+D06513	COMBDATA/TLK_LADY.EVE	EVE	5288	8		最低だ	최악이야
+D06514	COMBDATA/TLK_LADY.EVE	EVE	5290	8		まあな	그럭저럭
+D06515	COMBDATA/TLK_LADY.EVE	EVE	5298	10		どうかな	글쎄
+D06516	COMBDATA/TLK_LADY.EVE	EVE	52A2	10		そうかな	그런가
+D06517	COMBDATA/TLK_LADY.EVE	EVE	52AC	12		ありがとう	고마워
+D06518	COMBDATA/TLK_LADY.EVE	EVE	52B8	8		まあな	그럭저럭
+D06519	COMBDATA/TLK_LADY.EVE	EVE	52C0	10		そうかな	그런가
+D06520	COMBDATA/TLK_LADY.EVE	EVE	52CA	16		そんなことない	그렇지 않아
+D06521	COMBDATA/TLK_LADY.EVE	EVE	52DA	10		分かった	알았다
+D06522	COMBDATA/TLK_LADY.EVE	EVE	52E4	8		いやだ	싫어
+D06523	COMBDATA/TLK_LADY.EVE	EVE	52EC	12		よろこんで	기꺼이
+D06524	COMBDATA/TLK_LADY.EVE	EVE	52F8	12		ほんとう？	정말?
+D06525	COMBDATA/TLK_LADY.EVE	EVE	5304	10		分かった	알았다
+D06526	COMBDATA/TLK_LADY.EVE	EVE	530E	8		だめだ	안 돼
+D06527	COMBDATA/TLK_LADY.EVE	EVE	5316	6		OK	OK
+D06528	COMBDATA/TLK_LADY.EVE	EVE	531C	10		分かった	알았다
+D06529	COMBDATA/TLK_LADY.EVE	EVE	5326	8		いやだ	싫어
+D06530	COMBDATA/TLK_LADY.EVE	EVE	532E	16		そんな暇はない	그럴 시간 없어
+D06531	COMBDATA/TLK_LADY.EVE	EVE	533E	10		それで？	그래서?
+D06532	COMBDATA/TLK_LADY.EVE	EVE	5348	12		そうなのか	그런 거야?
+D06533	COMBDATA/TLK_LADY.EVE	EVE	5354	12		いいだろう	좋아
+D06534	COMBDATA/TLK_LADY.EVE	EVE	5360	10		分かった	알았다
+D06535	COMBDATA/TLK_LADY.EVE	EVE	536A	8		だめだ	안 돼
+D06536	COMBDATA/TLK_LADY.EVE	EVE	5372	8		いやだ	싫어
+D06537	COMBDATA/TLK_LADY.EVE	EVE	537A	10		そうだな	그렇군
+D06538	COMBDATA/TLK_LADY.EVE	EVE	5384	8		まあな	그럭저럭
+D06539	COMBDATA/TLK_LADY.EVE	EVE	538C	12		そうかな？	그런가?
+D06540	COMBDATA/TLK_LADY.EVE	EVE	5398	16		関係ないだろう	상관없잖아
+D06541	COMBDATA/TLK_LADY.EVE	EVE	53A8	12		もちろんだ	물론이지
+D06542	COMBDATA/TLK_LADY.EVE	EVE	53B4	12		仕方がない	어쩔 수 없지
+D06543	COMBDATA/TLK_LADY.EVE	EVE	53C0	16		そんな訳がない	그럴 리가 없어
+D06544	COMBDATA/TLK_LADY.EVE	EVE	53D0	16		そんなことない	그렇지 않아
+D06545	COMBDATA/TLK_LADY.EVE	EVE	53E0	12		仕方がない	어쩔 수 없지
+D06546	COMBDATA/TLK_LADY.EVE	EVE	53EC	14		どうでもいい	아무래도 좋아
+D06547	COMBDATA/TLK_LADY.EVE	EVE	53FA	12		よろこんで	기꺼이
+D06548	COMBDATA/TLK_LADY.EVE	EVE	5406	12		いいだろう	좋아
+D06549	COMBDATA/TLK_LADY.EVE	EVE	5412	18		悪魔とデートしろ	악마랑 데이트해
+D06550	COMBDATA/TLK_LADY.EVE	EVE	5424	8		いやだ	싫어
+D06551	COMBDATA/TLK_LADY.EVE	EVE	542C	6		OK	OK
+D06552	COMBDATA/TLK_LADY.EVE	EVE	5432	12		仕方ないな	어쩔 수 없군
+D06553	COMBDATA/TLK_LADY.EVE	EVE	543E	16		そんな暇はない	그럴 시간 없어
+D06554	COMBDATA/TLK_LADY.EVE	EVE	544E	18		それほどでもない	그 정도는 아니야
+D06555	COMBDATA/TLK_LADY.EVE	EVE	5460	12		もちろんだ	물론이지
+D06556	COMBDATA/TLK_LADY.EVE	EVE	546C	20		もっと強くなりたい	더 강해지고 싶어
+D06557	COMBDATA/TLK_LADY.EVE	EVE	5480	12		そうかな？	그런가?
+D06558	COMBDATA/TLK_LADY.EVE	EVE	548C	14		そうでもない	그렇지도 않아
+D06559	COMBDATA/TLK_LADY.EVE	EVE	549A	12		ただの悪魔	그냥 악마
+D06560	COMBDATA/TLK_LADY.EVE	EVE	54A6	8		美しい	아름다워
+D06561	COMBDATA/TLK_LADY.EVE	EVE	54AE	8		好きだ	좋아해
+D06562	COMBDATA/TLK_LADY.EVE	EVE	54B6	6		OK	OK
+D06563	COMBDATA/TLK_LADY.EVE	EVE	54BC	8		だめだ	안 돼
+D06564	COMBDATA/TLK_LADY.EVE	EVE	54C4	8		いやだ	싫어
+D06565	COMBDATA/TLK_LADY.EVE	EVE	54CC	10		そうだな	그렇군
+D06566	COMBDATA/TLK_LADY.EVE	EVE	54D6	12		そうかな？	그런가?
+D06567	COMBDATA/TLK_LADY.EVE	EVE	54E2	14		装備してない	장비 안 했어
+D06568	COMBDATA/TLK_LADY.EVE	EVE	54F0	8		逃げる	도망친다
+D06569	COMBDATA/TLK_LADY.EVE	EVE	54F8	10		とどまる	남는다
+D06570	COMBDATA/TLK_LADY.EVE	EVE	5502	14		お願いします	부탁합니다
+D06571	COMBDATA/TLK_LADY.EVE	EVE	5510	10		分かった	알았다
+D06572	COMBDATA/TLK_LADY.EVE	EVE	551A	8		いやだ	싫어
+D06573	COMBDATA/TLK_LADY.EVE	EVE	5522	12		やめてくれ	그만둬 줘
+D06574	COMBDATA/TLK_LADY.EVE	EVE	552E	10		そうだな	그렇군
+D06575	COMBDATA/TLK_LADY.EVE	EVE	5538	14		試してみるか	해 볼까
+D06576	COMBDATA/TLK_LADY.EVE	EVE	5546	18		こちらこそたのむ	나야말로 부탁해
+D06577	COMBDATA/TLK_LADY.EVE	EVE	5558	10		分かった	알았다
+D06578	COMBDATA/TLK_LADY.EVE	EVE	5562	14		遠慮しておく	사양하겠어
+D06579	COMBDATA/TLK_LADY.EVE	EVE	5570	8		いやだ	싫어
+D06580	COMBDATA/TLK_LADY.EVE	EVE	5578	8		別に…	딱히…
+D06581	COMBDATA/TLK_LADY.EVE	EVE	5580	12		仲魔になれ	동료가 돼라
+D06582	COMBDATA/TLK_LADY.EVE	EVE	558C	16		ここから硝えろ	여기서 사라져
+D06583	COMBDATA/TLK_LADY.EVE	EVE	559C	14		お願いします	부탁합니다
+D06584	COMBDATA/TLK_LADY.EVE	EVE	55AA	8		たのむ	부탁해
+D06585	COMBDATA/TLK_LADY.EVE	EVE	55B2	8		結構だ	됐다
+D06586	COMBDATA/TLK_LADY.EVE	EVE	55BA	14		絶対にいやだ	절대 싫어
+D06587	COMBDATA/TLK_LADY.EVE	EVE	55C8	12		そうだな…	그렇군…
+D06588	COMBDATA/TLK_LADY.EVE	EVE	55D4	12		守ってやる	지켜 줄게
+D06589	COMBDATA/TLK_LADY.EVE	EVE	55E0	18		欲しいものを言え	원하는 걸 말해
+D06590	COMBDATA/TLK_LADY.EVE	EVE	55F2	10		分かった	알았다
+D06591	COMBDATA/TLK_LADY.EVE	EVE	55FC	12		おまえもな	너도 마찬가지야
+D06592	COMBDATA/TLK_LADY.EVE	EVE	5608	18		放っておいてくれ	내버려 둬
+D06593	COMBDATA/TLK_LADY.EVE	EVE	561A	20		それなら助けてくれ	그럼 도와줘
+D06594	COMBDATA/TLK_LADY.EVE	EVE	562E	10		そうだな	그렇군
+D06595	COMBDATA/TLK_LADY.EVE	EVE	5638	10		そうかな	그런가
+D06596	COMBDATA/TLK_LADY.EVE	EVE	5642	18		そんなことはない	그렇지 않아
+D06597	COMBDATA/TLK_LADY.EVE	EVE	5654	14		生まれつきだ	타고난 거야
+D06598	COMBDATA/TLK_LADY.EVE	EVE	5662	10		そうかな	그런가
+D06599	COMBDATA/TLK_LADY.EVE	EVE	566C	10		そうだな	그렇군
+D06600	COMBDATA/TLK_LADY.EVE	EVE	5676	10		悪いのか	나쁜가
+D06601	COMBDATA/TLK_LADY.EVE	EVE	5680	14		やめて下さい	그만두세요
+D06602	COMBDATA/TLK_LADY.EVE	EVE	568E	12		待ってくれ	기다려 줘
+D06603	COMBDATA/TLK_LADY.EVE	EVE	569A	14		できるのか？	할 수 있겠어?
+D06604	COMBDATA/TLK_LADY.EVE	EVE	56A8	18		その前に俺がやる	그 전에 내가 한다
+D06605	COMBDATA/TLK_LADY.EVE	EVE	56BA	10		分かった	알았다
+D06606	COMBDATA/TLK_LADY.EVE	EVE	56C4	12		仕方がない	어쩔 수 없지
+D06607	COMBDATA/TLK_LADY.EVE	EVE	56D0	16		それはできない	그건 못 해
+D06608	COMBDATA/TLK_LADY.EVE	EVE	56E0	8		いやだ	싫어
+D06609	COMBDATA/TLK_LADY.EVE	EVE	56E8	14		ごめんなさい	미안해
+D06610	COMBDATA/TLK_LADY.EVE	EVE	56F6	10		分かった	알았다
+D06611	COMBDATA/TLK_LADY.EVE	EVE	5700	16		それはできない	그건 못 해
+D06612	COMBDATA/TLK_LADY.EVE	EVE	5710	8		いやだ	싫어
+D06613	COMBDATA/TLK_LADY.EVE	EVE	5718	40		あなたの　ような人に{8001}会いたかったのよ	당신 같은 사람을{8001}만나고 싶었어
+D06614	COMBDATA/TLK_LADY.EVE	EVE	5740	20		ごきげん　いかが…	기분 어때…
+D06615	COMBDATA/TLK_LADY.EVE	EVE	5754	78		ステキな笑顔ね{8001}戦っている人には　見えないわ{8003}{8001}突然で　おどろくでしょうけど	멋진 미소네{8001}싸우는 사람으로는 안 보여{8003}{8001}갑작스러워서 놀라겠지만
+D06616	COMBDATA/TLK_LADY.EVE	EVE	57A2	36		フフフ{8003}{8001}かわいいとこ　あるのね…	후후후{8003}{8001}귀여운 구석이 있네…
+D06617	COMBDATA/TLK_LADY.EVE	EVE	57C6	50		ごきげん　みたいね{8003}{8001}そう{8004}{8001}それは　よかった…	기분이 좋은가 보네{8003}{8001}그래{8004}{8001}다행이야…
+D06618	COMBDATA/TLK_LADY.EVE	EVE	57F8	60		よかった{8001}返事してくれて…{8003}{8001}いきなりだけど　よく聞いてね	다행이야{8001}대답해 줘서…{8003}{8001}갑작스럽지만 잘 들어 줘
+D06619	COMBDATA/TLK_LADY.EVE	EVE	5834	56		なんだ　普通の答えなのね…{8001}もっと　楽しみにしてたのに	뭐야, 평범한 대답이네…{8001}더 기대하고 있었는데
+D06620	COMBDATA/TLK_LADY.EVE	EVE	586C	28		フフフ{8003}{8001}ムリしちゃって…	후후후{8003}{8001}무리하고 있네…
+D06621	COMBDATA/TLK_LADY.EVE	EVE	5888	56		どうして　だまっているの…{8001}もっと　お話　しましょうよ	왜 입을 다물고 있어…{8001}좀 더 얘기하자
+D06622	COMBDATA/TLK_LADY.EVE	EVE	58C0	22		クールなひとなのね…	쿨한 사람이네…
+D06623	COMBDATA/TLK_LADY.EVE	EVE	58D6	58		そんな　冷たい態度とらないで…{8001}イジワルな人ね…{8003}{8001}でも	그런 차가운 태도 취하지 마…{8001}심술궂은 사람이네…{8003}{8001}그래도
+D06624	COMBDATA/TLK_LADY.EVE	EVE	5910	60		どうして　無視するのよ{8001}あなたのこと　気になっていたのに…	왜 무시하는 거야{8001}당신이 신경 쓰였는데…
+D06625	COMBDATA/TLK_LADY.EVE	EVE	594C	48		今日は　お天気も　良くって{8001}いい-日だったわね	오늘은 날씨도 좋아서{8001}좋은 하루였지
+D06626	COMBDATA/TLK_LADY.EVE	EVE	597C	26		あなたの　気分は　どう？	당신 기분은 어때?
+D06627	COMBDATA/TLK_LADY.EVE	EVE	5996	54		そう　{8004}よかったわね{8003}{8001}あなたには{8001}はっきり　言うわ	그래{8004} 다행이네{8003}{8001}당신한테는{8001}확실히 말할게
+D06628	COMBDATA/TLK_LADY.EVE	EVE	59CC	44		そう　{8004}それじゃあ{8001}私と　お話　しましょう	그래{8004} 그럼{8001}나랑 얘기하자
+D06629	COMBDATA/TLK_LADY.EVE	EVE	59F8	80		そうなの{8001}それじゃあ　すこしは　かまってくれる？{8001}あなた　とっても　優しそう…	그렇구나{8001}그럼 조금은 상대해 줄래?{8001}당신 아주 다정해 보여…
+D06630	COMBDATA/TLK_LADY.EVE	EVE	5A48	52		それは　残念ね…{8003}{8001}こんなに　お天気が　いいのに…	그거 아쉽네…{8003}{8001}이렇게 날씨가 좋은데…
+D06631	COMBDATA/TLK_LADY.EVE	EVE	5A7C	50		じゃあ　私が{8001}気分を　まぎらわせて　あげる{8026}♡{8020}	그럼 내가{8001}기분을 풀어 줄게{8026}♡{8020}
+D06632	COMBDATA/TLK_LADY.EVE	EVE	5AAE	88		どうして　そんなに　強がりを　言うの{8001}良くないなら　はっきり言えば　いいのに…{8003}{8001}でも	왜 그렇게 센 척을 해{8001}안 좋으면 확실히 말하면 되는데…{8003}{8001}그래도
+D06633	COMBDATA/TLK_LADY.EVE	EVE	5B06	56		お気の毒ね…{8001}それで　そんなに　無口になっているのね…	안됐네…{8001}그래서 그렇게 말이 없어진 거구나…
+D06634	COMBDATA/TLK_LADY.EVE	EVE	5B3E	44		じゃあ　かまってもらえないのね{8001}残念だわ…	그럼 상대해 주지 않는구나{8001}아쉬워…
+D06635	COMBDATA/TLK_LADY.EVE	EVE	5B6A	26		あら…{8001}あなた　人間ね…	어머…{8001}당신 인간이네…
+D06636	COMBDATA/TLK_LADY.EVE	EVE	5B84	14		どう　元気？	어때, 잘 지내?
+D06637	COMBDATA/TLK_LADY.EVE	EVE	5B92	38		よかった…　元気そうで{8003}{8001}その笑顔…	다행이야… 건강해 보여서{8003}{8001}그 미소…
+D06638	COMBDATA/TLK_LADY.EVE	EVE	5BB8	64		そう　{8004}それは　よかった…{8001}あまり　おしゃべりな人じゃないのね	그래{8004} 다행이야…{8001}그다지 수다스러운 사람은 아니구나
+D06639	COMBDATA/TLK_LADY.EVE	EVE	5BF8	40		フフフ{8003}{8001}そう　{8004}それは　よかったわね	후후후{8003}{8001}그래{8004} 다행이네
+D06640	COMBDATA/TLK_LADY.EVE	EVE	5C20	48		フフフ{8003}{8001}あいさつしてくれる　元気は　あるのね	후후후{8003}{8001}인사해 줄 기운은 있구나
+D06641	COMBDATA/TLK_LADY.EVE	EVE	5C50	52		なにを　そんなに　かしこまっているの？{8003}{8001}変な人…	뭘 그렇게 격식 차리고 있어?{8003}{8001}이상한 사람…
+D06642	COMBDATA/TLK_LADY.EVE	EVE	5C84	64		そんなに　かたくならなくっても　いいのよ{8003}{8001}私　普通のオンナよ	그렇게 굳지 않아도 돼{8003}{8001}나 평범한 여자야
+D06643	COMBDATA/TLK_LADY.EVE	EVE	5CC4	26		なに　かたくなってるの…	왜 그렇게 굳어 있어…
+D06644	COMBDATA/TLK_LADY.EVE	EVE	5CDE	42		すこしは　かまってくれても　いいじゃない	조금은 상대해 줘도 되잖아
+D06645	COMBDATA/TLK_LADY.EVE	EVE	5D08	24		そんな　目で見ないで…	그런 눈으로 보지 마…
+D06646	COMBDATA/TLK_LADY.EVE	EVE	5D20	60		今日は　いいお天気だったけど{8001}なんか　気分は　イマイチね…	오늘은 날씨가 좋았지만{8001}왠지 기분은 별로네…
+D06647	COMBDATA/TLK_LADY.EVE	EVE	5D5C	18		あなたは　どう？	당신은 어때?
+D06648	COMBDATA/TLK_LADY.EVE	EVE	5D6E	56		そう　{8004}よかったわね…{8001}あなた　とっても　明るいのね…	그래{8004} 다행이네…{8001}당신 아주 밝구나…
+D06649	COMBDATA/TLK_LADY.EVE	EVE	5DA6	40		そうなの…{8003}{8001}私は　こんなふうなのに…	그렇구나…{8003}{8001}나는 이런데…
+D06650	COMBDATA/TLK_LADY.EVE	EVE	5DCE	56		私よりは　すこし　マシみたいね…{8003}{8001}それは　よかった…	나보다는 조금 나은 모양이네…{8003}{8001}다행이야…
+D06651	COMBDATA/TLK_LADY.EVE	EVE	5E06	44		そうやって　いられるのなら{8001}いいじゃない…	그렇게 있을 수 있다면{8001}좋잖아…
+D06652	COMBDATA/TLK_LADY.EVE	EVE	5E32	44		いいわね…{8001}私のことも　元気づけて欲しいわ	좋겠다…{8001}나도 기운 나게 해 줬으면 좋겠어
+D06653	COMBDATA/TLK_LADY.EVE	EVE	5E5E	28		そう　{8004}私と　おんなじね…	그래{8004} 나랑 똑같네…
+D06654	COMBDATA/TLK_LADY.EVE	EVE	5E7A	46		そうやって　合わせてくれなくっても{8001}いいのよ	그렇게 맞춰 주지 않아도{8001}돼
+D06655	COMBDATA/TLK_LADY.EVE	EVE	5EA8	56		ウソ　{8003}そんなこと　ないんでしょ{8003}{8001}私には　分かるのよ	거짓말{8003} 그렇지 않잖아{8003}{8001}나는 알 수 있어
+D06656	COMBDATA/TLK_LADY.EVE	EVE	5EE0	82		そうなの…{8004}{8001}あなたも　いろいろ　あるみたいね{8003}{8001}でも　うかない顔しちゃ　ダメ…	그렇구나…{8004}{8001}당신도 이런저런 일이 있나 보네{8003}{8001}그래도 우울한 얼굴 하면 안 돼…
+D06657	COMBDATA/TLK_LADY.EVE	EVE	5F32	52		そんなこと　ないんじゃない？{8001}そうは　見えないわよ	그렇지 않을걸?{8001}그렇게는 안 보여
+D06658	COMBDATA/TLK_LADY.EVE	EVE	5F66	44		なんだ{8001}人間のオトコかあ…{8003}{8001}まぁ　いいわ	뭐야{8001}인간 남자구나…{8003}{8001}뭐, 됐어
+D06659	COMBDATA/TLK_LADY.EVE	EVE	5F92	12		こんにちは	안녕

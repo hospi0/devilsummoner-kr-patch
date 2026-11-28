@@ -1,0 +1,203 @@
+id	파일	종류	위치	바이트	최대	원문	번역
+D03654	COMBDATA/SLM.EVE	EVE	9B62	36		グゲェ　丸イ月月月　美美美美ジイィ	구게에 둥근 달달달 아름름름 지이이
+D03655	COMBDATA/SLM.EVE	EVE	9B86	64		オオオオオォ{8001}おでノ{8004}ダダ{8004}魂ノ叫ビヲ　{8004}ギギギ{8004}聞イデグレェ	오오오오오오{8001}내{8004}영혼의{8004}외침을 {8004}기기기{8004}들어 줘어어
+D03656	COMBDATA/SLM.EVE	EVE	9BC6	100		アアアアアァ{8001}{8003}ゲゲゲゲ{8004}硝ザナイデグレェ{8002}助ゲデ{8004}ゲデゲデゲデグレェ{8001}{8014}　置イデグガラ{8004}ラララァ	아아아아아아{8001}{8003}게게게게{8004}없애지 말아 줘어{8002}도와 줘{8004}줘줘줘줘어{8001}{8014} 놓고 갈게{8004}라라라아
+D03657	COMBDATA/TLK_BOY.EVE	EVE	5000	74		{8025}ただいま　メッセージ　さくせいちゅう{8001}{8022}　　　COMING　SOON{8020}	{8025}현재 메시지 작성 중{8001}{8022}　　　COMING　SOON{8020}
+D03658	COMBDATA/TLK_BOY.EVE	EVE	504A	24		MAKING{8025}NOW{8020}	MAKING{8025}NOW{8020}
+D03659	COMBDATA/TLK_BOY.EVE	EVE	5062	60		　　　　なかまにいるんだ～ぜ～！{8001}　　　　　　　　（かり）	　　　　동료로 있는 거다~제~!{8001}　　　　　　　　（임시）
+D03660	COMBDATA/TLK_BOY.EVE	EVE	509E	68		オイラ　まんげつの　よるは　ハイ　なんだ{8001}　　　　　　　　（かり）	나는 보름달 뜨는 밤엔 하이야{8001}　　　　　　　　（임시）
+D03661	COMBDATA/TLK_BOY.EVE	EVE	50E2	68		このまえは　ありがとう　なかまになるぜ～{8001}　　　　　　　　（かり）	지난번엔 고마웠어 동료가 되겠어~{8001}　　　　　　　　（임시）
+D03662	COMBDATA/TLK_BOY.EVE	EVE	5126	68		このまえは　よくも　やっつけて　やるぜ～{8001}　　　　　　　　（かり）	지난번엔 잘도 혼내 줬겠다 갚아{8001}주마~（임시）
+D03663	COMBDATA/TLK_BOY.EVE	EVE	516A	68		このまえは　ありがとう　れいを　するぜ～{8001}　　　　　　　　（かり）	지난번엔 고마웠어 보답하겠어~{8001}　　　　　　　　（임시）
+D03664	COMBDATA/TLK_BOY.EVE	EVE	51AE	68		わりこみ　かいし　なんか　いうんだ～ぜ～{8001}　　　　　　　　（かり）	끼어들기 개시 같은 걸 말하는 거다~{8001}제~（임시）
+D03665	COMBDATA/TLK_BOY.EVE	EVE	51F2	68		さいごの　ひとりに　なっちまったんだぜ～{8001}　　　　　　　　（かり）	마지막 한 명이 되어 버렸다구~{8001}　　　　　　　　（임시）
+D03666	COMBDATA/TLK_BOY.EVE	EVE	5236	16		よく分からない	잘 모르겠다
+D03667	COMBDATA/TLK_BOY.EVE	EVE	5246	10		知らない	모른다
+D03668	COMBDATA/TLK_BOY.EVE	EVE	5250	14		どこでもいい	어디든 좋다
+D03669	COMBDATA/TLK_BOY.EVE	EVE	525E	8		異空間	이공간
+D03670	COMBDATA/TLK_BOY.EVE	EVE	5266	10		教えない	말 안 해
+D03671	COMBDATA/TLK_BOY.EVE	EVE	5270	4		{8016}	{8016}
+D03672	COMBDATA/TLK_BOY.EVE	EVE	5274	4		{8015}	{8015}
+D03673	COMBDATA/TLK_BOY.EVE	EVE	5278	10		関係ない	상관없다
+D03674	COMBDATA/TLK_BOY.EVE	EVE	5282	6		好き	좋아
+D03675	COMBDATA/TLK_BOY.EVE	EVE	5288	8		きらい	싫어
+D03676	COMBDATA/TLK_BOY.EVE	EVE	5290	12		種類による	종류 나름
+D03677	COMBDATA/TLK_BOY.EVE	EVE	529C	6		好き	좋아
+D03678	COMBDATA/TLK_BOY.EVE	EVE	52A2	8		きらい	싫어
+D03679	COMBDATA/TLK_BOY.EVE	EVE	52AA	14		車の方が好き	차가 더 좋아
+D03680	COMBDATA/TLK_BOY.EVE	EVE	52B8	12		歩いてきた	걸어왔다
+D03681	COMBDATA/TLK_BOY.EVE	EVE	52C4	12		分からない	모르겠다
+D03682	COMBDATA/TLK_BOY.EVE	EVE	52D0	16		飛ばされてきた	날려 왔다
+D03683	COMBDATA/TLK_BOY.EVE	EVE	52E0	14		ひとりで来た	혼자 왔다
+D03684	COMBDATA/TLK_BOY.EVE	EVE	52EE	20		おまえが連れてきた	네가 데려왔다
+D03685	COMBDATA/TLK_BOY.EVE	EVE	5302	12		分からない	모르겠다
+D03686	COMBDATA/TLK_BOY.EVE	EVE	530E	18		こたえは「2」だ	정답은 「2」다
+D03687	COMBDATA/TLK_BOY.EVE	EVE	5320	18		こたえは「田」だ	정답은 「밭 전」 자다
+D03688	COMBDATA/TLK_BOY.EVE	EVE	5332	10		…………	…………
+D03689	COMBDATA/TLK_BOY.EVE	EVE	533C	8		YES	YES
+D03690	COMBDATA/TLK_BOY.EVE	EVE	5344	6		NO	NO
+D03691	COMBDATA/TLK_BOY.EVE	EVE	534A	10		…………	…………
+D03692	COMBDATA/TLK_BOY.EVE	EVE	5354	18		そんなことしない	그런 짓 안 해
+D03693	COMBDATA/TLK_BOY.EVE	EVE	5366	10		ばれたか	들켰나
+D03694	COMBDATA/TLK_BOY.EVE	EVE	5370	18		そうかもしれない	그럴지도 모른다
+D03695	COMBDATA/TLK_BOY.EVE	EVE	5382	20		そんなことしてない	그런 짓 안 했다
+D03696	COMBDATA/TLK_BOY.EVE	EVE	5396	16		なぜ知っている	어떻게 알지?
+D03697	COMBDATA/TLK_BOY.EVE	EVE	53A6	16		仕返しはやめて	복수는 그만해
+D03698	COMBDATA/TLK_BOY.EVE	EVE	53B6	26		そんな言葉どこで覚えた？	그런 말 어디서 배웠냐?
+D03699	COMBDATA/TLK_BOY.EVE	EVE	53D0	32		やめなさい！そんなこと言うのは	그만둬라! 그런 소리 하는 건
+D03700	COMBDATA/TLK_BOY.EVE	EVE	53F0	26		そんな言葉どこで覚えた？	그런 말 어디서 배웠냐?
+D03701	COMBDATA/TLK_BOY.EVE	EVE	540A	32		やめなさい！そんなこと言うのは	그만둬라! 그런 소리 하는 건
+D03702	COMBDATA/TLK_BOY.EVE	EVE	542A	10		さわるな	만지지마
+D03703	COMBDATA/TLK_BOY.EVE	EVE	5434	16		見せてやろうか	보여 줄까
+D03704	COMBDATA/TLK_BOY.EVE	EVE	5444	16		貸してやろうか	빌려 줄까
+D03705	COMBDATA/TLK_BOY.EVE	EVE	5454	14		あげようか？	줄까?
+D03706	COMBDATA/TLK_BOY.EVE	EVE	5462	14		自分で買え！	직접 사!
+D03707	COMBDATA/TLK_BOY.EVE	EVE	5470	16		自分でうばえ！	직접 뺏어!
+D03708	COMBDATA/TLK_BOY.EVE	EVE	5480	14		よく知らない	잘 모른다
+D03709	COMBDATA/TLK_BOY.EVE	EVE	548E	12		つまらない	재미없다
+D03710	COMBDATA/TLK_BOY.EVE	EVE	549A	8		楽しい	재밌다
+D03711	COMBDATA/TLK_BOY.EVE	EVE	54A2	18		行ったことがない	가 본 적 없다
+D03712	COMBDATA/TLK_BOY.EVE	EVE	54B4	12		つまらない	재미없다
+D03713	COMBDATA/TLK_BOY.EVE	EVE	54C0	8		楽しい	재밌다
+D03714	COMBDATA/TLK_BOY.EVE	EVE	54C8	12		グーを出す	바위 낸다
+D03715	COMBDATA/TLK_BOY.EVE	EVE	54D4	14		チョキを出す	가위 낸다
+D03716	COMBDATA/TLK_BOY.EVE	EVE	54E2	12		パーを出す	보 낸다
+D03717	COMBDATA/TLK_BOY.EVE	EVE	54EE	16		あと出しをする	늦게 낸다
+D03718	COMBDATA/TLK_BOY.EVE	EVE	54FE	14		よし！やろう	좋아! 하자
+D03719	COMBDATA/TLK_BOY.EVE	EVE	550C	24		付き合っていられないな	상대해 줄 수 없군
+D03720	COMBDATA/TLK_BOY.EVE	EVE	5524	12		待ってくれ	기다려 줘
+D03721	COMBDATA/TLK_BOY.EVE	EVE	5530	10		分かった	알았다
+D03722	COMBDATA/TLK_BOY.EVE	EVE	553A	12		いいだろう	좋다
+D03723	COMBDATA/TLK_BOY.EVE	EVE	5546	8		いやだ	싫다
+D03724	COMBDATA/TLK_BOY.EVE	EVE	554E	10		分かった	알았다
+D03725	COMBDATA/TLK_BOY.EVE	EVE	5558	12		いいだろう	좋다
+D03726	COMBDATA/TLK_BOY.EVE	EVE	5564	14		きらいで結構	싫어해도 돼
+D03727	COMBDATA/TLK_BOY.EVE	EVE	5572	10		そんな…	그런…
+D03728	COMBDATA/TLK_BOY.EVE	EVE	557C	10		そうか…	그런가…
+D03729	COMBDATA/TLK_BOY.EVE	EVE	5586	8		まあな	그렇지
+D03730	COMBDATA/TLK_BOY.EVE	EVE	558E	8		そうだ	그렇다
+D03731	COMBDATA/TLK_BOY.EVE	EVE	5596	6		違う	아냐
+D03732	COMBDATA/TLK_BOY.EVE	EVE	559C	16		本当は頭がいい	사실은 똑똑해
+D03733	COMBDATA/TLK_BOY.EVE	EVE	55AC	18		こちらこそたのむ	나야말로 부탁해
+D03734	COMBDATA/TLK_BOY.EVE	EVE	55BE	10		分かった	알았다
+D03735	COMBDATA/TLK_BOY.EVE	EVE	55C8	14		遠慮しておく	사양하겠다
+D03736	COMBDATA/TLK_BOY.EVE	EVE	55D6	8		いやだ	싫다
+D03737	COMBDATA/TLK_BOY.EVE	EVE	55DE	8		別に…	딱히…
+D03738	COMBDATA/TLK_BOY.EVE	EVE	55E6	12		仲魔になれ	동료가 돼
+D03739	COMBDATA/TLK_BOY.EVE	EVE	55F2	16		ここから硝えろ	여기서 사라져
+D03740	COMBDATA/TLK_BOY.EVE	EVE	5602	14		お願いします	부탁합니다
+D03741	COMBDATA/TLK_BOY.EVE	EVE	5610	8		たのむ	부탁해
+D03742	COMBDATA/TLK_BOY.EVE	EVE	5618	8		結構だ	됐다
+D03743	COMBDATA/TLK_BOY.EVE	EVE	5620	14		絶対にいやだ	절대 싫다
+D03744	COMBDATA/TLK_BOY.EVE	EVE	562E	12		そうだな…	그렇군…
+D03745	COMBDATA/TLK_BOY.EVE	EVE	563A	12		守ってやる	지켜 주마
+D03746	COMBDATA/TLK_BOY.EVE	EVE	5646	18		欲しいものを言え	원하는 걸 말해
+D03747	COMBDATA/TLK_BOY.EVE	EVE	5658	14		右のを食べる	오른쪽 먹자
+D03748	COMBDATA/TLK_BOY.EVE	EVE	5666	18		真ん中のを食べる	가운데 먹자
+D03749	COMBDATA/TLK_BOY.EVE	EVE	5678	14		左のを食べる	왼쪽 먹자
+D03750	COMBDATA/TLK_BOY.EVE	EVE	5686	20		それなら助けてくれ	그럼 도와줘
+D03751	COMBDATA/TLK_BOY.EVE	EVE	569A	10		そうだな	그렇군
+D03752	COMBDATA/TLK_BOY.EVE	EVE	56A4	10		そうかな	그럴까
+D03753	COMBDATA/TLK_BOY.EVE	EVE	56AE	18		そんなことはない	그렇지 않다
+D03754	COMBDATA/TLK_BOY.EVE	EVE	56C0	10		なります	되겠다
+D03755	COMBDATA/TLK_BOY.EVE	EVE	56CA	10		そうだな	그렇군
+D03756	COMBDATA/TLK_BOY.EVE	EVE	56D4	8		だめだ	안 돼
+D03757	COMBDATA/TLK_BOY.EVE	EVE	56DC	8		いやだ	싫다
+D03758	COMBDATA/TLK_BOY.EVE	EVE	56E4	8		やめろ	그만둬
+D03759	COMBDATA/TLK_BOY.EVE	EVE	56EC	12		待ってくれ	기다려 줘
+D03760	COMBDATA/TLK_BOY.EVE	EVE	56F8	18		何をするつもりだ	뭘 할 셈이야
+D03761	COMBDATA/TLK_BOY.EVE	EVE	570A	18		その前に俺がやる	그 전에 내가 해
+D03762	COMBDATA/TLK_BOY.EVE	EVE	571C	10		分かった	알았다
+D03763	COMBDATA/TLK_BOY.EVE	EVE	5726	12		仕方がない	할 수 없지
+D03764	COMBDATA/TLK_BOY.EVE	EVE	5732	16		それはできない	그건 못 해
+D03765	COMBDATA/TLK_BOY.EVE	EVE	5742	8		いやだ	싫다
+D03766	COMBDATA/TLK_BOY.EVE	EVE	574A	14		ごめんなさい	미안해요
+D03767	COMBDATA/TLK_BOY.EVE	EVE	5758	10		分かった	알았다
+D03768	COMBDATA/TLK_BOY.EVE	EVE	5762	16		それはできない	그건 못 해
+D03769	COMBDATA/TLK_BOY.EVE	EVE	5772	8		いやだ	싫다
+D03770	COMBDATA/TLK_BOY.EVE	EVE	577A	30		あっ！{8001}いいところで　あった	앗!{8001}마침 잘 만났네
+D03771	COMBDATA/TLK_BOY.EVE	EVE	5798	24		おじさん　ここ　どこ？	아저씨 여기 어디야?
+D03772	COMBDATA/TLK_BOY.EVE	EVE	57B0	40		なあんだ{8001}おじさんにも　わからないのか	뭐야{8001}아저씨도 모르는구나
+D03773	COMBDATA/TLK_BOY.EVE	EVE	57D8	50		ちえっ{8001}おじさんなら　しってると　おもったのにぃ	칫{8001}아저씨라면 알 줄 알았는데
+D03774	COMBDATA/TLK_BOY.EVE	EVE	580A	62		え～　{8004}しらないの～{8001}それ　ほんと　なの？{8003}{8001}まあ　いいかあ	에~ {8004}몰라~?{8001}그거 진짜야?{8003}{8001}뭐 됐나
+D03775	COMBDATA/TLK_BOY.EVE	EVE	5848	68		おじさん　おとな　でしょ{8001}もっと　しっかり　しなくちゃ{8001}ダメだよ！	아저씨 어른이잖아{8001}좀 더 똑바로 해야{8001}돼!
+D03776	COMBDATA/TLK_BOY.EVE	EVE	588C	40		そうだね{8001}おじさんの　いうとおり　だね	그렇네{8001}아저씨 말대로야
+D03777	COMBDATA/TLK_BOY.EVE	EVE	58B4	48		ちっとも　よくないよー！{8001}こまったなあ　もう！	하나도 안 좋아~!{8001}곤란하네 정말!
+D03778	COMBDATA/TLK_BOY.EVE	EVE	58E4	54		ふーん　そうなんだあ{8001}「いくうかん」って　いうんだ…	흐응 그렇구나{8001}「이공간」이라고 하는구나…
+D03779	COMBDATA/TLK_BOY.EVE	EVE	591A	50		「いくうかん」って　なに？{8004}{8001}ボク　わかんない…	「이공간」이 뭐야?{8004}{8001}나 모르겠어…
+D03780	COMBDATA/TLK_BOY.EVE	EVE	594C	18		カッチョイ～！！	멋져~!!
+D03781	COMBDATA/TLK_BOY.EVE	EVE	595E	22		おじさん　だれなの？	아저씨 누구야?
+D03782	COMBDATA/TLK_BOY.EVE	EVE	5974	74		ねえ～　おしえてよう！{8001}えっ　「でびる　さまな」？{8001}へー　そうなんだあ…	있잖아~ 알려 줘!{8001}엣 「데빌 사마나」?{8001}헤에 그렇구나…
+D03783	COMBDATA/TLK_BOY.EVE	EVE	59BE	26		いい　じゃ～ん！{8001}ケチ！	좀 알려 줘~!{8001}쪼잔해!
+D03784	COMBDATA/TLK_BOY.EVE	EVE	59D8	44		ふ～ん　そうなんだ{8001}かっこいい　なまえ～！	흐~응 그렇구나{8001}멋진 이름~!
+D03785	COMBDATA/TLK_BOY.EVE	EVE	5A04	30		ふ～ん　そうなんだ{8001}ふ～ん…	흐~응 그렇구나{8001}흐~응…
+D03786	COMBDATA/TLK_BOY.EVE	EVE	5A22	42		ふ～ん　そうなんだ{8001}へんな　なまえ　だね	흐~응 그렇구나{8001}이상한 이름이네
+D03787	COMBDATA/TLK_BOY.EVE	EVE	5A4C	46		ふ～ん　そうなんだ{8001}ボクは　{8010}って　いうんだ	흐~응 그렇구나{8001}나는 「{8010}」라고 해
+D03788	COMBDATA/TLK_BOY.EVE	EVE	5A7A	56		それも　そうだね{8003}{8001}まあ　どうでも　いいや　そんなこと	그것도 그렇네{8003}{8001}뭐 아무래도 좋아 그런 건
+D03789	COMBDATA/TLK_BOY.EVE	EVE	5AB2	52		そうか…{8004}{8001}おじさん　ボクのこと　キライ　なんだね	그렇구나…{8004}{8001}아저씨 나를 싫어하는구나
+D03790	COMBDATA/TLK_BOY.EVE	EVE	5AE6	32		あれ？{8001}はぐれちゃったのかな？	어라?{8001}일행을 놓쳤나?
+D03791	COMBDATA/TLK_BOY.EVE	EVE	5B06	28		おじさん　ここって　どこ？	아저씨 여기가 어디야?
+D03792	COMBDATA/TLK_BOY.EVE	EVE	5B22	52		へえ～{8004}っ{8001}おとなでも　わかんない　こと　あるんだ	헤에~{8004}{8001}어른도 모르는 게 있구나
+D03793	COMBDATA/TLK_BOY.EVE	EVE	5B56	32		わからないのかあ…{8003}{8001}ちぇっ！	모르는구나…{8003}{8001}칫!
+D03794	COMBDATA/TLK_BOY.EVE	EVE	5B76	42		そうか…{8004}{8001}おじさん　にんげん　だもんね	그렇구나…{8004}{8001}아저씨는 인간이니까
+D03795	COMBDATA/TLK_BOY.EVE	EVE	5BA0	64		しらないんだあ{8001}へんなの～{8003}{8001}や～{8004}い　や～{8004}い　{8004}へんなの～	모르는구나{8001}이상해~{8003}{8001}얼~{8004}레리 얼~{8004}레리 {8004}이상해~
+D03796	COMBDATA/TLK_BOY.EVE	EVE	5BE0	60		え～　こまっちゃうよ　ボク…{8004}{8001}そんなこと　いわれても～！	에~ 난처해 나…{8004}{8001}그런 말 들어도~!
+D03797	COMBDATA/TLK_BOY.EVE	EVE	5C1C	64		それで　いいの？{8003}{8001}いいなら　いいけど…{8004}{8001}ボクは　イヤだな！	그걸로 괜찮아?{8003}{8001}괜찮다면 됐지만…{8004}{8001}난 싫은데!
+D03798	COMBDATA/TLK_BOY.EVE	EVE	5C5C	56		なに　なに　それ？{8003}{8001}ふつうと　ちがうところ？{8001}ふ～ん	뭐야 뭐야 그게?{8003}{8001}보통이랑 다른 점?{8001}흐~응
+D03799	COMBDATA/TLK_BOY.EVE	EVE	5C94	76		「…{8004}そら{8004}{8004}あい…{8004}だ」！？{8003}{8001}そんな　むずかしい　じ　よめないよ　ボク	「…{8004}하늘{8004}{8004}사랑…{8004}이다」!?{8003}{8001}그런 어려운 글자 못 읽어 나
+D03800	COMBDATA/TLK_BOY.EVE	EVE	5CE0	34		なんか　ヘンな　ひとが　いるなあ	뭔가 이상한 사람이 있네
+D03801	COMBDATA/TLK_BOY.EVE	EVE	5D02	18		おじさん　だれ？	아저씨 누구야?
+D03802	COMBDATA/TLK_BOY.EVE	EVE	5D14	76		おしえてよう！{8001}おしえて　おしえて　おしえて　おしえて…{8004}{8001}あ～　つかれた	알려 줘~!{8001}알려 줘 알려 줘 알려 줘 알려 줘…{8004}{8001}아~ 지친다
+D03803	COMBDATA/TLK_BOY.EVE	EVE	5D60	62		おしえて　くれても　いいでしょ～{8001}もう　{8004}いじわる　オヤジ！	알려 줘도 되잖아~{8001}참나 {8004}심술쟁이 영감!
+D03804	COMBDATA/TLK_BOY.EVE	EVE	5D9E	48		ふ～ん　そうなんだあ{8001}そんな　なまえ　なんだね	흐~응 그렇구나{8001}그런 이름이구나
+D03805	COMBDATA/TLK_BOY.EVE	EVE	5DCE	66		ふ～ん　そうなんだあ…{8003}{8001}なまえ　きいても　しょうがないんだけど	흐~응 그렇구나…{8003}{8001}이름 들어 봤자 소용없지만
+D03806	COMBDATA/TLK_BOY.EVE	EVE	5E10	56		ふ～ん　そうなんだ{8004}{8001}おかしな　なまえ！{8001}ハハハハハ…	흐~응 그렇구나{8004}{8001}웃긴 이름!{8001}하하하하하…
+D03807	COMBDATA/TLK_BOY.EVE	EVE	5E48	86		ふ～ん　そうなんだ{8004}{8001}でも　ボクのほうが　いいなまえ　だもんね{8001}{8010}って　いうんだい！	흐~응 그렇구나{8004}{8001}그래도 내 이름이 더 좋은걸{8001}「{8010}」라고 한다구!
+D03808	COMBDATA/TLK_BOY.EVE	EVE	5E9E	24		そうなの…{8004}{8001}ちぇっ！	그렇구나…{8004}{8001}칫!
+D03809	COMBDATA/TLK_BOY.EVE	EVE	5EB6	60		そんなふうに　いわなくったって…{8003}{8001}いいじゃないかあ～！！	그렇게까지 말 안 해도…{8003}{8001}되잖아~!!
+D03810	COMBDATA/TLK_BOY.EVE	EVE	5EF2	42		なんで　こんなとこ{8001}きちゃったのかなあ…	왜 이런 곳에{8001}와 버린 걸까…
+D03811	COMBDATA/TLK_BOY.EVE	EVE	5F1C	38		おじさん　ここ　どこか　おしえてよ！	아저씨 여기 어딘지 알려 줘!
+D03812	COMBDATA/TLK_BOY.EVE	EVE	5F42	44		ハハッ！{8001}おとなの　くせに　だらしないなあ	하하!{8001}어른이면서 칠칠맞지 못하네
+D03813	COMBDATA/TLK_BOY.EVE	EVE	5F6E	36		そうなの～{8004}{8001}カッチョ　わる～い！	그렇구나~{8004}{8001}안 멋져~!
+D03814	COMBDATA/TLK_BOY.EVE	EVE	5F92	44		しらない　なんて{8001}そんなの　おっかしいの～	모른다니{8001}그거 웃겨~
+D03815	COMBDATA/TLK_BOY.EVE	EVE	5FBE	56		おじさん{8001}それで　よく　いきてられるね{8004}{8001}ふしぎだなあ	아저씨{8001}그러고도 잘 살아 있네{8004}{8001}신기하다
+D03816	COMBDATA/TLK_BOY.EVE	EVE	5FF6	50		おきらくな　せいかくだね{8004}{8001}いいな～　そういうの	태평한 성격이네{8004}{8001}좋겠다~ 그런 거
+D03817	COMBDATA/TLK_BOY.EVE	EVE	6028	56		よくないよ～{8004}{8001}それじゃあ　ボク　こまるもん　{8004}もう！	안 좋아~{8004}{8001}그럼 난 곤란하단 말이야 {8004}정말!
+D03818	COMBDATA/TLK_BOY.EVE	EVE	6060	44		えっ　{8004}なんて　いったの{8001}ボク　わかんない	엣 {8004}뭐라고 했어?{8001}나 모르겠어
+D03819	COMBDATA/TLK_BOY.EVE	EVE	608C	96		むずかしいこと　いえば{8001}どっか　いくと　おもって　いるんでしょ{8003}{8001}そうは　いかない　もんねー！	어려운 말 하면{8001}어딘가 갈 줄 알았지?{8003}{8001}그렇게는 안 되거든~!
+D03820	COMBDATA/TLK_BOY.EVE	EVE	60EC	60		ぼくと　おなじ　カタチ　してない　なんて{8001}かわってるなあ！	나랑 같은 모습이 아니라니{8001}특이하네!
+D03821	COMBDATA/TLK_BOY.EVE	EVE	6128	28		だれなんだよう　おじさん！	누구냐고 아저씨!
+D03822	COMBDATA/TLK_BOY.EVE	EVE	6144	74		べつに　いいもん！{8001}ちぇっ　カワイクない　おとなだなっ{8001}まあ　いいけど！	뭐 상관없는걸!{8001}칫 귀엽지 않은 어른이야{8001}뭐 괜찮지만!
+D03823	COMBDATA/TLK_BOY.EVE	EVE	618E	56		あっ　そう{8004}{8001}いいですよ～{8003}{8001}じゃあね　バイバ～{8004}イ！	아 그래{8004}{8001}좋아요~{8003}{8001}그럼 안녕 빠이빠~{8004}이!
+D03824	COMBDATA/TLK_BOY.EVE	EVE	61C6	48		ふ～ん　そうなんだ{8004}{8001}バカっぽい　なまえだね！	흐~응 그렇구나{8004}{8001}바보 같은 이름이네!
+D03825	COMBDATA/TLK_BOY.EVE	EVE	61F6	48		ふ～ん　そうなんだ{8001}それ　ほんとう？{8004}{8001}ふ～ん	흐~응 그렇구나{8001}그거 정말이야?{8004}{8001}흐~응
+D03826	COMBDATA/TLK_BOY.EVE	EVE	6226	58		ふ～ん　そうなんだ{8001}とくに　かわった　なまえじゃ　ないね	흐~응 그렇구나{8001}딱히 특이한 이름은 아니네
+D03827	COMBDATA/TLK_BOY.EVE	EVE	6260	68		そんな　なまえ　きいたこと　あったかなあ{8001}ふつうの　ひと　なんだね	그런 이름 들어 본 적 있나{8001}평범한 사람이구나
+D03828	COMBDATA/TLK_BOY.EVE	EVE	62A4	50		そんなこと　いっちゃうんだあ{8001}ふ～{8004}ん　そ～{8004}う	그런 말을 하는구나{8001}흐~{8004}응 그~{8004}래
+D03829	COMBDATA/TLK_BOY.EVE	EVE	62D6	70		なんだよ～　それ　{8004}むかつくなあ{8001}ちぇっ！　ひどいなあ～{8003}{8001}それより	뭐야~ 그게 {8004}열받네{8001}칫! 너무하네~{8003}{8001}그것보다
+D03830	COMBDATA/TLK_BOY.EVE	EVE	631C	52		おじさん　さあ{8004}{8001}ボク　どうぶつ　すき　なんだぁ！	아저씨 말이야{8004}{8001}나 동물 좋아해!
+D03831	COMBDATA/TLK_BOY.EVE	EVE	6350	30		おじさんは　どうぶつ　すき？	아저씨는 동물 좋아해?
+D03832	COMBDATA/TLK_BOY.EVE	EVE	636E	38		よかったあ{8001}ぼくも　だいすき　なんだ	다행이다{8001}나도 엄청 좋아해
+D03833	COMBDATA/TLK_BOY.EVE	EVE	6394	76		おじさん　いいひと　なんだ{8003}{8001}どうぶつずきに　わるいひとは{8001}いないもんね！	아저씨 좋은 사람이구나{8003}{8001}동물 좋아하는 사람 중에 나쁜 사람은{8001}없으니까!
+D03834	COMBDATA/TLK_BOY.EVE	EVE	63E0	82		そう　きらいなんだ…{8004}{8001}かわいいのとか　かっこいいのとか{8001}いろいろ　いるのにぃ…	그래 싫어하는구나…{8004}{8001}귀여운 애도 멋진 애도{8001}여러 가지 있는데…
+D03835	COMBDATA/TLK_BOY.EVE	EVE	6432	56		きらいなの！？{8004}{8001}ボクは　おじさんのこと　きらいだよ！	싫어한다고!?{8004}{8001}난 아저씨가 싫어!
+D03836	COMBDATA/TLK_BOY.EVE	EVE	646A	40		そうかなあ{8001}どんなのでも　かわらないよ	그런가{8001}어떤 것이든 다르지 않아
+D03837	COMBDATA/TLK_BOY.EVE	EVE	6492	52		そうやって{8001}くべつ　するんだ{8001}そんなひと　なんだ…	그렇게{8001}구별하는구나{8001}그런 사람이구나…
+D03838	COMBDATA/TLK_BOY.EVE	EVE	64C6	82		ねえ　おおきい　まちには{8001}でんしゃが　あるんでしょ{8001}ぼく　でんしゃ　すき　なんだ	있잖아 큰 도시에는{8001}전철이 있지?{8001}나 전철 좋아해
+D03839	COMBDATA/TLK_BOY.EVE	EVE	6518	30		おじさんは　でんしゃ　すき？	아저씨는 전철 좋아해?
+D03840	COMBDATA/TLK_BOY.EVE	EVE	6536	50		やっぱり！{8001}でんしゃって　はやくって　すごいよね	역시!{8001}전철은 빠르고 대단하지
+D03841	COMBDATA/TLK_BOY.EVE	EVE	6568	60		よかったあ　すきで！{8001}こんど　でんしゃ　みに　つれてってよ	좋아해서 다행이다!{8001}다음에 전철 보러 데려가 줘
+D03842	COMBDATA/TLK_BOY.EVE	EVE	65A4	50		え～　{8004}そうなの～{8004}{8001}なんで～{8004}{8001}わかんないな～	에~ {8004}그래~?{8004}{8001}왜~{8004}{8001}모르겠네~
+D03843	COMBDATA/TLK_BOY.EVE	EVE	65D6	52		え～　{8004}なんでえ～{8004}{8001}あんなに　かっこいいのにぃ～	에~ {8004}왜~{8004}{8001}그렇게 멋진데~
+D03844	COMBDATA/TLK_BOY.EVE	EVE	660A	66		くるまも　かっこいいもんね{8001}そうか　くるまのほうが　すきなのかあ	자동차도 멋지긴 하지{8001}그렇구나 차가 더 좋구나
+D03845	COMBDATA/TLK_BOY.EVE	EVE	664C	72		くるまも　いいけど{8001}やっぱり　でんしゃだよ{8001}でっかいのが　いいんだっ！	자동차도 좋지만{8001}역시 전철이야{8001}커다란 게 좋단 말이야!
+D03846	COMBDATA/TLK_BOY.EVE	EVE	6694	50		あれえ{8004}{8001}ここって　かんたんに　これないんじゃ…	어라~{8004}{8001}여긴 쉽게 올 수 없는 곳 아닌가…
+D03847	COMBDATA/TLK_BOY.EVE	EVE	66C6	32		おじさん　どうやって　きたの？	아저씨 어떻게 왔어?
+D03848	COMBDATA/TLK_BOY.EVE	EVE	66E6	32		へえ～{8004}{8001}あるいて　これるんだ	헤에~{8004}{8001}걸어서 올 수 있구나
+D03849	COMBDATA/TLK_BOY.EVE	EVE	6706	62		へえ～{8004}{8001}あるいて　きたんだあ{8001}おじさん　おかね　ないんだね	헤에~{8004}{8001}걸어서 왔구나{8001}아저씨 돈 없구나
+D03850	COMBDATA/TLK_BOY.EVE	EVE	6744	58		わかんないの～{8004}{8001}おじさん　わかんないこと　おおいの～？	몰라~?{8004}{8001}아저씨 모르는 게 많아~?
+D03851	COMBDATA/TLK_BOY.EVE	EVE	677E	72		わかんないのお～{8004}{8001}わかんないで　すんだら{8001}ケーサツ　いらないんだよ！	모르는 거야~?{8004}{8001}몰라도 된다면{8001}경찰은 필요 없다고!
+D03852	COMBDATA/TLK_BOY.EVE	EVE	67C6	62		おじさんを　とばすなんて{8001}でっかい　せんぷうきが　あるんだね	아저씨를 날려 버리다니{8001}커다란 선풍기가 있나 보네
+D03853	COMBDATA/TLK_BOY.EVE	EVE	6804	72		おじさん　とべるんだあ{8001}すっげー　かっこいいなあ～{8001}ひーろー　みたい！	아저씨 날 수 있구나{8001}엄청 멋지다~{8001}히어로 같아!
+D03854	COMBDATA/TLK_BOY.EVE	EVE	684C	70		なんのこと？{8004}{8001}かべが　バラバラ…{8004}って　どういうこと？{8001}へんなの～	무슨 소리야?{8004}{8001}벽이 산산조각…{8004}이라니 무슨 뜻이야?{8001}이상해~
+D03855	COMBDATA/TLK_BOY.EVE	EVE	6892	36		あれっ！{8001}よく　ここまで　これたね	어라!{8001}여기까지 잘 왔네

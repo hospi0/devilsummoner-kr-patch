@@ -1,0 +1,274 @@
+id	파일	종류	위치	바이트	최대	원문	번역
+D11754	MAGNAME.DAT	REC1	5344	8	8	にげる	도망
+D11755	MAGNAME.DAT	REC2	534C	8		敵のみ	적만
+D11756	MAGNAME.DAT	REC1	53A4	8	8	ぜつめつはけん	절멸파검
+D11757	MAGNAME.DAT	REC2	53AC	10		ボスのみ	보스만
+D11758	MAGNAME.DAT	REC1	5404	8	8	リザーブ	예비
+D11759	MAGNAME.DAT	REC2	540C	8		ミテイ	미정
+D11760	MAGNAME.DAT	REC1	5464	8	8	むじょうのまい	무상춤
+D11761	MAGNAME.DAT	REC2	546C	10		ボスのみ	보스만
+D11762	MAGNAME.DAT	REC1	54C4	8	8	やすむ	휴식
+D11763	MAGNAME.DAT	REC2	54CC	42		特殊物理行動　術者{8001}使用HPの3倍を回復	특수물리행동　술자{8001}사용HP 3배 회복
+D11764	MAGNAME.DAT	REC1	5524	8	8	リザーブ	예비
+D11765	MAGNAME.DAT	REC2	552C	8		ミテイ	미정
+D11766	MAGNAME.DAT	REC1	5584	8	8	リザーブ	예비
+D11767	MAGNAME.DAT	REC2	558C	8		ミテイ	미정
+D11768	MAGNAME.DAT	REC1	55E4	8	8	リザーブ	예비
+D11769	MAGNAME.DAT	REC2	55EC	8		ミテイ	미정
+D11770	MAGNAME.DAT	REC1	5644	8	8	リザーブ	예비
+D11771	MAGNAME.DAT	REC2	564C	8		ミテイ	미정
+D11772	MAGNAME.DAT	REC1	56A4	8	8	リザーブ	예비
+D11773	MAGNAME.DAT	REC2	56AC	8		ミテイ	미정
+D11774	MAGNAME.DAT	REC1	5704	8	8	リザーブ	예비
+D11775	MAGNAME.DAT	REC2	570C	8		ミテイ	미정
+D11776	MAGNAME.DAT	REC1	5764	8	8	リザーブ	예비
+D11777	MAGNAME.DAT	REC2	576C	8		ミテイ	미정
+D11778	MAGNAME.DAT	REC1	57C4	8	8	リザーブ	예비
+D11779	MAGNAME.DAT	REC2	57CC	8		ミテイ	미정
+D11780	MAGNAME.DAT	REC1	5824	8	8	リザーブ	예비
+D11781	MAGNAME.DAT	REC2	582C	8		ミテイ	미정
+D11782	MAGNAME.DAT	REC1	5884	8	8	リザーブ	예비
+D11783	MAGNAME.DAT	REC2	588C	8		ミテイ	미정
+D11784	MAGNAME.DAT	REC1	58E4	8	8	リザーブ	예비
+D11785	MAGNAME.DAT	REC2	58EC	8		ミテイ	미정
+D11786	MAGNAME.DAT	REC1	5944	8	8	リザーブ	예비
+D11787	MAGNAME.DAT	REC2	594C	8		ミテイ	미정
+D11788	MAGNAME.DAT	REC1	59A4	8	8	リザーブ	예비
+D11789	MAGNAME.DAT	REC2	59AC	8		ミテイ	미정
+D11790	MAGNAME.DAT	REC1	5A04	8	8	リザーブ	예비
+D11791	MAGNAME.DAT	REC2	5A0C	8		ミテイ	미정
+D11792	MAGNAME.DAT	REC1	5A64	8	8	リザーブ	예비
+D11793	MAGNAME.DAT	REC2	5A6C	8		ミテイ	미정
+D11794	MAGNAME.DAT	REC1	5AC4	8	8	リザーブ	예비
+D11795	MAGNAME.DAT	REC2	5ACC	8		ミテイ	미정
+D11796	MAGNAME.DAT	REC1	5B24	8	8	リザーブ	예비
+D11797	MAGNAME.DAT	REC2	5B2C	8		ミテイ	미정
+D11798	MAGNAME.DAT	REC1	5B84	8	8	リザーブ	예비
+D11799	MAGNAME.DAT	REC2	5B8C	8		ミテイ	미정
+D11800	MAGNAME.DAT	REC1	5BE4	8	8	リザーブ	예비
+D11801	MAGNAME.DAT	REC2	5BEC	8		ミテイ	미정
+D11802	MAGNAME.DAT	REC1	5C44	8	8	リザーブ	예비
+D11803	MAGNAME.DAT	REC2	5C4C	8		ミテイ	미정
+D11804	MAGNAME.DAT	REC1	5CA4	8	8	リザーブ	예비
+D11805	MAGNAME.DAT	REC2	5CAC	8		ミテイ	미정
+D11806	MAGNAME.DAT	REC1	5D04	8	8	リザーブ	예비
+D11807	MAGNAME.DAT	REC2	5D0C	8		ミテイ	미정
+D11808	MAGNAME.DAT	REC1	5D64	8	8	リザーブ	예비
+D11809	MAGNAME.DAT	REC2	5D6C	8		ミテイ	미정
+D11810	MAGNAME.DAT	REC1	5DC4	8	8	リザーブ	예비
+D11811	MAGNAME.DAT	REC2	5DCC	8		ミテイ	미정
+D11812	MAGNAME.DAT	REC1	5E24	8	8	リザーブ	예비
+D11813	MAGNAME.DAT	REC2	5E2C	8		ミテイ	미정
+D11814	MAGNAME.DAT	REC1	5E84	8	8	リザーブ	예비
+D11815	MAGNAME.DAT	REC2	5E8C	8		ミテイ	미정
+D11816	MAGNAME.DAT	REC1	5EE4	8	8	リザーブ	예비
+D11817	MAGNAME.DAT	REC2	5EEC	8		ミテイ	미정
+D11818	MAGNAME.DAT	REC1	5F44	8	8	リザーブ	예비
+D11819	MAGNAME.DAT	REC2	5F4C	8		ミテイ	미정
+D11820	BTL_HELP.DAT	FIX	0	14		悪魔との戦闘	악마와　전투
+D11821	BTL_HELP.DAT	FIX	2C	14		悪魔との会話	악마와　대화
+D11822	BTL_HELP.DAT	FIX	58	22		戦闘からの離脱を試行	전투　이탈　시도
+D11823	BTL_HELP.DAT	FIX	B0	20		武器による直接攻撃	무기로　직접공격
+D11824	BTL_HELP.DAT	FIX	DC	18		銃による直接攻撃	총으로　직접공격
+D11825	BTL_HELP.DAT	FIX	108	16		仲魔の呼び出し	동료　소환
+D11826	BTL_HELP.DAT	FIX	134	12		魔法を使用	마법　사용
+D11827	BTL_HELP.DAT	FIX	160	16		アイテムを使用	아이템　사용
+D11828	BTL_HELP.DAT	FIX	18E	26		接するキャラと位置を変更	인접　캐릭과　위치　교대
+D11829	BTL_HELP.DAT	FIX	1B8	12		攻撃を防御	공격　방어
+D11830	BTL_HELP.DAT	FIX	1E4	26		行動を「VICE」で選択	행동을 VICE로 선택
+D11831	BTL_HELP.DAT	FIX	210	34		攻撃系の行動を「VICE」で選択	공격 행동을「VICE」로 선택
+D11832	BTL_HELP.DAT	FIX	294	16		通常の直接攻撃	통상　직접공격
+D11833	BTL_HELP.DAT	FIX	2C0	20		特殊物理/魔法行動	특수물리/마법행동
+D11834	BTL_HELP.DAT	FIX	2EC	24		設定どおりにオート戦闘	설정대로　오토　전투
+D11835	BTL_HELP.DAT	FIX	318	38		前回ターンでの入力どおりにオート戦闘	지난　턴　입력대로　오토　전투
+D11836	CFG_SET.BIN	FIX	A408	6		好前	이름
+D11837	COMBAT.BIN	FIX	13520	8		ダゾヂ	ダゾヂ
+D11838	COMBAT.BIN	FIX	345E0	110		0飛び先　1話態度　2♪悪NO♡友好度　{8001}3♪十-♡友好増減　8初　N♪♪♪♡♡♡{8001}4♪悪NO♡服従度　9終	0飛び先　1話態度　2♪悪NO♡友好度　{8001}3♪十-♡友好増減　8初　N♪♪♪♡♡♡{8001}4♪悪NO♡服従度　9終
+D11839	COMBAT.BIN	FIX	528F4	6		現金	현금
+D11840	COMBAT.BIN	FIX	5291C	14		マグネタイト	마그네타이트
+D11841	COMBAT.BIN	FIX	52944	10		アイテム	아이템
+D11842	COMBAT.BIN	FIX	529E4	14		（さまな名）	（이름들）
+D11843	COMBAT.BIN	FIX	52A0C	14		（れいれい）	（れいれい）
+D11844	COMBAT.BIN	FIX	52A34	14		（ひぃろぉ）	（ひぃろぉ）
+D11845	COMBAT.BIN	FIX	52A5C	18		（会話中悪魔名）	（대화중악마명）
+D11846	COMBAT.BIN	FIX	52A84	8		（族）	（족）
+D11847	COMBAT.BIN	FIX	543C0	6		魔神	마신
+D11848	COMBAT.BIN	FIX	543C8	6		女神	여신
+D11849	COMBAT.BIN	FIX	543D0	8		大天使	대천사
+D11850	COMBAT.BIN	FIX	54420	8		破壊神	파괴신
+D11851	COMBAT.BIN	FIX	54428	8		地母神	지모신
+D11852	COMBAT.BIN	FIX	54440	6		天使	천사
+D11853	COMBAT.BIN	FIX	54450	6		妖魔	요마
+D11854	COMBAT.BIN	FIX	54478	6		地霊	지령
+D11855	COMBAT.BIN	FIX	54480	6		夜魔	야마
+D11856	COMBAT.BIN	FIX	54488	8		堕天使	타천사
+D11857	COMBAT.BIN	FIX	544A0	6		邪神	사신
+D11858	COMBAT.BIN	FIX	544B8	6		死神	사자
+D11859	COMBAT.BIN	FIX	544F8	6		悪霊	악령
+D11860	COMBAT.BIN	FIX	54500	6		外道	외도
+D11861	COMBAT.BIN	FIX	54508	6		造魔	조마
+D11862	COMBAT.BIN	FIX	5451C	14		葛葉キョウジ	쿠즈노하쿄지
+D11863	COMBAT.BIN	FIX	5452C	6		レイ	레이
+D11864	COMBAT.BIN	FIX	5454E	14		何も渡さない	주지　않는다
+D11865	COMBAT.BIN	FIX	5455C	32		オオ…　オヌシハ　素晴ラシイ…	오오…　네놈은　훌륭하구나…
+D11866	COMBAT.BIN	FIX	54588	18		クーン　クーン♪	끼잉　끼잉♪
+D11867	COMBAT.BIN	FIX	545B4	40		そなた…　まさに　日本-の　漢よのう…	그대…　참으로　일본의　사나이로고…
+D11868	COMBAT.BIN	FIX	545E0	36		あぁ　この胸の高なりはいったい……	아아　이　두근거림은　대체……
+D11869	COMBAT.BIN	FIX	5460C	36		ああ　貴方って　なんてステキなの…	아아　당신은　정말　멋져요…
+D11870	COMBAT.BIN	FIX	54638	40		おまえって　ほんと最高　いい奴だよな-	너　진짜　최고야　좋은　녀석이네
+D11871	COMBAT.BIN	FIX	54664	26		アタシだけを　見つめて♡	나만　바라봐줘♡
+D11872	COMBAT.BIN	FIX	54690	38		おじさんのいうこと　なんでもきくよ！	아저씨　말이라면　뭐든　들을게！
+D11873	COMBAT.BIN	FIX	546BC	26		おじちゃん　捨てないで～	아저씨　버리지　마～
+D11874	COMBAT.BIN	FIX	546E8	38		アタシは　あなたのもの…好きにして♡	나는　당신　거야…마음대로　해줘♡
+D11875	COMBAT.BIN	FIX	54714	42		ヒィイイイイイ　ヒィッ　ヒィッ　ヒヒ！！	히이이이이이　힛　힛　히히！！
+D11876	COMBAT.BIN	FIX	54740	40		もう　おまえさんしか見えないんじゃァ♡	이제　자네밖엔　안　보이는구먼♡
+D11877	COMBAT.BIN	FIX	5476C	38		きみのひとみの中に俺が見える　まじで	네　눈동자에　내가　보여　진짜로
+D11878	COMBAT.BIN	FIX	54798	42		いや　あんた　もう最高やな　よっ　大将！	아이고　당신　최고네　어이　대장！
+D11879	COMBAT.BIN	FIX	547C4	34		好ギガァ！　大大大大好ギガァ！！	조아아！　대대대대조아아！！
+D11880	COMBAT.BIN	FIX	5481C	40		コウシテ　イルノモ　ナカナカ　ヨイナ…	이렇게　있는　것도　꽤　좋구나…
+D11881	COMBAT.BIN	FIX	54848	32		ヌウ・・・オレサマ　ウキウキ♪	으음…　나님　들썩들썩♪
+D11882	COMBAT.BIN	FIX	54874	40		いやはや　我は　満足じゃ　はっはっはっ	이거참　나는　만족이로다　하하하
+D11883	COMBAT.BIN	FIX	548A0	30		美しい　ここは夢の様に美しい	아름다워　꿈처럼　아름다워
+D11884	COMBAT.BIN	FIX	548CC	36		わたくし　幸せよ　もう最高ですわ！	저는　행복해요　정말　최고예요！
+D11885	COMBAT.BIN	FIX	548F8	40		いや-　マジ気分最高だな-　へっへ-！	이야　진짜　기분　최고네　헤헤！
+D11886	COMBAT.BIN	FIX	54924	40		キャハハハ……なんかー　まわってるしー	꺄하하하……　뭔가　핑핑　돌아～
+D11887	COMBAT.BIN	FIX	54950	38		なあんか　いいきもち　なんでかなあ？	왠지　기분　좋아　어째서일까？
+D11888	COMBAT.BIN	FIX	5497C	42		あははは　なんかぁ　笑いがとまらなぁい♪	아하하하　왠지　웃음이　안　멈춰♪
+D11889	COMBAT.BIN	FIX	549A8	36		アタシ幸せよ　もう　どうでもいい…	나　행복해　이제　아무래도　좋아…
+D11890	COMBAT.BIN	FIX	549D4	36		ハハハハハ　ヒヒヒヒヒ　ホホホッホ	하하하하하　히히히히히　호호홋호
+D11891	COMBAT.BIN	FIX	54A00	40		ヒャッヒャ～！　ウヒャヒャッヒャ～！！	햐핫햐～！　우햐햐핫햐～！！
+D11892	COMBAT.BIN	FIX	54A2C	40		ぼかぁ～きみといる時が　-番幸せなんだ	나는～　너와　있을　때가　제일　행복해
+D11893	COMBAT.BIN	FIX	54A58	38		いやあ　もうかって　ウハウハやな～！	아따　돈　벌어서　싱글벙글이네～！
+D11894	COMBAT.BIN	FIX	54A84	38		おでバァ　宇宙イヂィ　美美美美ジイィ	나는　우주　최고　아아아아름다워
+D11895	COMBAT.BIN	FIX	54ADC	42		クッ　アヤシゲナ　術ニオチタカ…　不覚…	큭　수상한　술수에　걸렸나…　불찰…
+D11896	COMBAT.BIN	FIX	54B08	40		ヌウ・・・喰イモノ　ニオイ・・・ドコダ	으음…　먹을　것　냄새…　어디냐
+D11897	COMBAT.BIN	FIX	54B34	38		くっ　幻なの…か　ぬおう…　うりゃっ	큭　환상인…가　으윽…　으랴앗
+D11898	COMBAT.BIN	FIX	54B60	34		おのれ　まやかしとはひきょうな！	이놈　속임수라니　비겁하다！
+D11899	COMBAT.BIN	FIX	54B8C	42		フフッ　ああ貴方がたくさんいるわ…　フフ	후훗　아아　당신이　잔뜩　있네…　후후
+D11900	COMBAT.BIN	FIX	54BB8	40		あん？　ここどこだ-？　何だ　おまえ？	엉？　여기　어디야？　뭐야　너？
+D11901	COMBAT.BIN	FIX	54BF0	20		んとこの子供ダレ？	이　아이　누구？
+D11902	COMBAT.BIN	FIX	54C10	38		おじさん　ここどこ　あれ？　あれれ？	아저씨　여기　어디　어라？　어라라？
+D11903	COMBAT.BIN	FIX	54C3C	38		あははは　おじちゃん　へんなかお～♪	아하하하　아저씨　이상한　얼굴～♪
+D11904	COMBAT.BIN	FIX	54C68	42		あなただれなの？　あれ？　アタシはだれ？	당신　누구야？　어라？　나는　누구？
+D11905	COMBAT.BIN	FIX	54C94	38		私　変ですよ　普通に話してますよね？	저　이상한가요　평소처럼　말하죠？
+D11906	COMBAT.BIN	FIX	54CC0	32		わしのメガネ　どこやったァ！？	내　안경　어디　뒀어！？
+D11907	COMBAT.BIN	FIX	54CEC	40		はははは　皆　死んでしまえばいいんだ！	하하하하　다들　죽어버리면　돼！
+D11908	COMBAT.BIN	FIX	54D18	42		はよ　金出さんかい！！　まだか　ボケが～	빨리　돈　내놔！！　아직이냐　멍청아～
+D11909	COMBAT.BIN	FIX	54D44	38		ゴンゲ♪レゲレレレヂベ♂ンバェェ！！	곤게♪레게레레레지베♂음바에에！！
+D11910	COMBAT.BIN	FIX	54D9C	42		コレ以上ノ　対話ハ　無駄ダ…　モウヨセ…	이　이상　대화는　무의미…　그만둬…
+D11911	COMBAT.BIN	FIX	54DC8	18		グオォォォォ！！	구오오오오！！
+D11912	COMBAT.BIN	FIX	54DF4	36		語りおうても　時間だけを失うのみ…	이야기해도　시간만　잃을　뿐…
+D11913	COMBAT.BIN	FIX	54E20	32		そろそろ終わりに致しましょうか	슬슬　끝내도록　할까요
+D11914	COMBAT.BIN	FIX	54E4C	42		あら　貴方　誰だったかしら？　ホホホホホ	어머　당신　누구였죠？　호호호호호
+D11915	COMBAT.BIN	FIX	54E78	42		もう　おまえと話すことなんか　ね-よ！！	이젠　너랑　할　말　따윈　없어！！
+D11916	COMBAT.BIN	FIX	54EBC	16		いてやるから！	해줄　테니！
+D11917	COMBAT.BIN	FIX	54ED0	38		ボク　おじさんのこと　キライだっ！！	나　아저씨가　싫어！！
+D11918	COMBAT.BIN	FIX	54EFC	24		おじちゃん　死刑ぇ～♪	아저씨　사형～♪
+D11919	COMBAT.BIN	FIX	54F28	40		あなたって　ヒドイ人…　ほんと最低ね…	당신　정말　못된　사람…　최악이야…
+D11920	COMBAT.BIN	FIX	54F54	38		ああん？　なんだ？　ん？　あ？　え？	엉？　뭐야？　응？　어？　에？
+D11921	COMBAT.BIN	FIX	54F80	38		カンニンブクロのオッポが切れたぞォ！	참을성이　한계다！
+D11922	COMBAT.BIN	FIX	54FAC	18		きみ　まじで殺す	너　진짜　죽인다
+D11923	COMBAT.BIN	FIX	54FD8	38		まだ　用あんのか？　あかん　あかん！	아직　볼일　있냐？　안돼　안돼！
+D11924	COMBAT.BIN	FIX	55004	38		おばえぇぇぇぇ　許許許許ザネエェ！！	너어어어어　용용용용서　못해애！！
+D11925	COMBAT.BIN	FIX	55030	34		敵怒中仮MES会話種族F会話不能	敵怒中仮MES会話種族F会話不能
+D11926	COMBAT.BIN	FIX	5505C	36		フッ…　ナンダト　イウノダ　フッ…	훗…　뭐라고　하는　거냐　훗…
+D11927	COMBAT.BIN	FIX	55088	34		オレサマ　オマエ　マルカジリ！！	나님　너　아작　낸다！！
+D11928	COMBAT.BIN	FIX	550B4	40		やめよ　我が怒り　すぐには　おさまらぬ	그만해라　내　분노는　쉬이　안　가신다
+D11929	COMBAT.BIN	FIX	550E0	24		さあ　剣をお取りなさい	자　검을　드세요
+D11930	COMBAT.BIN	FIX	5510C	32		すこし　考えさせて　いただくわ	조금　생각해　볼게요
+D11931	COMBAT.BIN	FIX	55138	42		待てよ！　ちょっとは　ほっといてくれよ！	기다려！　좀　내버려　둬！
+D11932	COMBAT.BIN	FIX	55164	22		刺してやる　ホンキよ	찌를　거야　진심이야
+D11933	COMBAT.BIN	FIX	55190	42		おじさん！　ボク　おこってるんだからね！	아저씨！　나　화났단　말야！
+D11934	COMBAT.BIN	FIX	551BC	28		おじちゃんの　ばかぁ～！！	아저씨　바보오～！！
+D11935	COMBAT.BIN	FIX	551E8	38		待って　今は　あなたと話したくない…	잠깐　지금은　대화하기　싫어…
+D11936	COMBAT.BIN	FIX	55214	42		なんだあ？？　なんだ？？　なんだよう！！	뭐야아？？　뭐야？？　뭐냐고！！
+D11937	COMBAT.BIN	FIX	55240	36		ちと　おきゅうをすえてやろうかのゥ	좀　따끔하게　혼내줄까나
+D11938	COMBAT.BIN	FIX	5526C	24		ばかとは　話したくない	바보랑은　말하기　싫어
+D11939	COMBAT.BIN	FIX	55298	40		なんや　考え　改めるまで　話さへんで～	야　생각　고칠　때까지　말　안　해～
+D11940	COMBAT.BIN	FIX	552C4	40		おでヲォ　バガバガバガバガニズルナァ！	나를오　바보바보바보바보　취급마아！
+D11941	COMBAT.BIN	FIX	552F0	36		敵禁止中仮MES会話種族F会話不能	적금지중가MES대화종족F대화불능
+D11942	COMBAT.BIN	FIX	5531C	42		オイ　ヤメテオケ　ヤツトノ対話ハ　無駄ダ	어이　관둬　놈과　대화는　무의미다
+D11943	COMBAT.BIN	FIX	55348	30		ヌウ・・・オレサマ　ハラペコ	으음…　나님　배고파
+D11944	COMBAT.BIN	FIX	55374	40		やめておくがよい　意味を持たぬことはな	그만두는　게　좋다　의미　없는　짓이다
+D11945	COMBAT.BIN	FIX	553A0	42		この様な外道を　のさばらせてはおけません	이런　외도를　날뛰게　둘　수　없어요
+D11946	COMBAT.BIN	FIX	553CC	36		こんな方と　お話し　しても　無駄よ	이런　분과　얘기해도　소용없어
+D11947	COMBAT.BIN	FIX	553F8	42		つまんね-ヤツだから　構うことね-よ！！	시시한　녀석이니　상대할　거　없어！！
+D11948	COMBAT.BIN	FIX	55424	26		刺してやろうよ　こんなの	찔러버리자　이딴　거
+D11949	COMBAT.BIN	FIX	55450	42		このおじさん　あいてにしちゃ　ダメだよ！	이　아저씨　상대하면　안　돼！
+D11950	COMBAT.BIN	FIX	5547C	30		早く　血ぃ出そぉ　出そぉ～♪	빨리　피　내자　내자～♪
+D11951	COMBAT.BIN	FIX	554A8	42		だめよ！！　あんなヒドイ人　相手にしちゃ	안　돼！！　저런　못된　사람　상대하면
+D11952	COMBAT.BIN	FIX	554D4	42		やめろおおおお　やめろ　やめろ　やめろお	그만둬어어어　그만둬　그만둬　그만둬어
+D11953	COMBAT.BIN	FIX	55500	40		これも定めじゃけェ　カンニンしてくれェ	이것도　운명이니께　용서해주게
+D11954	COMBAT.BIN	FIX	5552C	24		あんな奴　死んでいいよ	저런　놈　죽어도　돼
+D11955	COMBAT.BIN	FIX	55558	42		あいつ　あかん！　ほっとけ！　ほっとけ！	저　녀석　안　돼！　놔둬！　놔둬！
+D11956	COMBAT.BIN	FIX	55584	30		おばえモォ　手手手手手伝エェ	너어도　도도도도와라
+D11957	COMBAT.BIN	FIX	555B0	38		敵他禁止中仮MES会話種族F会話不能	적타금지중가MES대화종족F대화불능
+D11958	COMBAT.BIN	FIX	555DC	38		イイ　月夜ダ…　ウオオオオオ…！！！	좋은　달밤이다…　우오오오오…！！！
+D11959	COMBAT.BIN	FIX	55608	36		アオォォォ！　アオアオォォォォ！！	아오오오오！　아오아오오오오！！
+D11960	COMBAT.BIN	FIX	55638	20		の　月は　美しい…	의　달은　예쁘다…
+D11961	COMBAT.BIN	FIX	55660	30		何かが起こりそうな　夜ですね	뭔가　일어날　듯한　밤이네요
+D11962	COMBAT.BIN	FIX	5568C	42		ああ　美しい月…　わたくしドキドキするわ	아아　아름다운　달…　두근두근해요
+D11963	COMBAT.BIN	FIX	556B8	42		こんな明るい夜は　どっか遊び　行きて-な	이렇게　밝은　밤엔　놀러　가고　싶네
+D11964	COMBAT.BIN	FIX	556E4	32		月に1度は　ゴキゲンナナメよ！	달에　한　번은　기분　별로야！
+D11965	COMBAT.BIN	FIX	55710	40		よふかしだ　よふかしだ　ワーイ　ワーイ	밤샘이다　밤샘이다　와아　와아
+D11966	COMBAT.BIN	FIX	5573C	34		おいしそぉ～な月だねぇ　うふふふ	맛있어　보이는　달이네　우후후후
+D11967	COMBAT.BIN	FIX	55768	42		ねえ…　アタシ　いつもよりキレイでしょ…	있잖아…　나　평소보다　예쁘지…
+D11968	COMBAT.BIN	FIX	557C0	34		オォオォ　満月かい　風流じゃのゥ	오오　보름달이로군　풍류로세
+D11969	COMBAT.BIN	FIX	557EC	32		月にかわって……なんでもねぇよ	달을　대신해……아무것도　아냐
+D11970	COMBAT.BIN	FIX	55818	42		ええ　月夜や！！　-杯やりたいなあ～！！	좋다　달밤이다！！　한잔하고　싶네～！
+D11971	COMBAT.BIN	FIX	55844	36		グゲェ　丸イ月月月　美美美美ジイィ	으게에　둥근　달달달　아아아름다
+D11972	COMBAT.BIN	FIX	55870	34		満月中仮MES会話種族F会話不能	満月中仮MES会話種族F会話不能
+D11973	COMBAT.BIN	FIX	5589C	42		COMP　SIGNAL-＞「HAPPY」	COMP　SIGNAL-＞「HAPPY」
+D11974	COMBAT.BIN	FIX	55AB0	40		バグ（これとは話せないはず）WK　NO	버그（이것과　대화　불가）WK　NO
+D11975	COMBAT.BIN	FIX	55ADA	40		バグ（これとは話せないはず）BAD　S	버그（이것과　대화　불가）BAD　S
+D11976	COMBAT.BIN	FIX	55B04	40		バグ（これとは話せないはず）DCODE	버그（이것과　대화　불가）DCODE
+D11977	COMBAT.BIN	FIX	55B2E	40		バグ（これとは話せないはず）EXIST	버그（이것과　대화　불가）EXIST
+D11978	DA_3D.BIN	FIX	44368	36		働仕仕深血仕他血働他深仕他深肉魔神	働仕仕深血仕他血働他深仕他深肉魔神
+D11979	DA_3D.BIN	FIX	4438C	6		女神	여신
+D11980	DA_3D.BIN	FIX	44392	12		大天使霊鳥	대천사영조
+D11981	DA_3D.BIN	FIX	443CE	18		破壊神地母神鬼神	파괴신지모신귀신
+D11982	DA_3D.BIN	FIX	443E6	6		天使	천사
+D11983	DA_3D.BIN	FIX	443F2	6		妖魔	요마
+D11984	DA_3D.BIN	FIX	44410	6		地霊	지령
+D11985	DA_3D.BIN	FIX	44416	6		夜魔	야마
+D11986	DA_3D.BIN	FIX	4441C	12		堕天使妖鬼	타천사요귀
+D11987	DA_3D.BIN	FIX	4442E	6		邪神	사신
+D11988	DA_3D.BIN	FIX	44440	6		死神	사자
+D11989	DA_3D.BIN	FIX	44470	6		悪霊	악령
+D11990	DA_3D.BIN	FIX	44476	6		外道	외도
+D11991	DA_3D.BIN	FIX	4447C	6		造魔	조마
+D11992	DA_3D.BIN	FIX	44488	34		物理攻撃に弱　　魔法を反射　　　	물리공격에 약　마법을 반사
+D11993	DA_3D.BIN	FIX	444CC	34		物理に強　　　　破魔無効　　　　	물리에 강　　　파마무효
+D11994	DA_3D.BIN	FIX	444EE	34		魔法に強　　　　破魔無効　　　　	마법에 강　　　파마무효
+D11995	DA_3D.BIN	FIX	44510	34		全攻撃に強　　　破魔無効　　　　	모든공격에 강　파마무효
+D11996	DA_3D.BIN	FIX	44554	34		火炎無効　氷結に弱　破魔無効　　	화염무효 빙결약파마무효
+D11997	DA_3D.BIN	FIX	44598	34		衝・念に強　火炎に弱　破魔無効　	충・염에 강　　화염약 파마무효
+D11998	DA_3D.BIN	FIX	445BA	34		氷結無効　　　　破魔無効　　　　	빙결무효　　　　파마무효
+D11999	DA_3D.BIN	FIX	445DC	34		電撃反射　剣技に強　破魔無効　　	전격반사 검기강파마무효
+D12000	DA_3D.BIN	FIX	445FE	34		電撃無効　　　　破魔無効　　　　	전격무효　　　　파마무효
+D12001	DA_3D.BIN	FIX	44642	34		呪殺反射　　　　破魔無効　　　　	주살반사　　　　파마무효
+D12002	DA_3D.BIN	FIX	44664	34		念動吸収　　　　破魔・呪殺無効　	염동흡수　　　　파마・주살무효
+D12003	DA_3D.BIN	FIX	446A8	34		呪殺に強　　　　破魔無効　　　　	주살에 강　　　파마무효
+D12004	DA_3D.BIN	FIX	446CA	34		破魔反射　　　　物理に強　　　　	파마반사　　　　물리에 강
+D12005	DA_3D.BIN	FIX	446EC	34		突撃に弱　精神・魔力・破魔無効　	돌격에 약　　　정・마・파무효
+D12006	DA_3D.BIN	FIX	4470E	34		衝撃に強　特技に強　破魔無効　　	충격・특기에 강파마무효
+D12007	DA_3D.BIN	FIX	44730	34		電撃に強　　　　破魔無効　　　　	전격에 강　　　파마무효
+D12008	DA_3D.BIN	FIX	44752	34		念動・精神・魔力反射　破魔無効　	염동・정신・마력반사 파마무효
+D12009	DA_3D.BIN	FIX	44796	34		魔法に強　悪魔の攻撃・突撃に弱　	마법에 강　　　악마공격・돌격약
+D12010	DA_3D.BIN	FIX	447B8	34		火炎吸収　　　　氷結・ガンに弱　	화염흡수　　　　빙결・총에 약
+D12011	DA_3D.BIN	FIX	447DA	34		電撃吸収　　　　呪殺・ガンに弱　	전격흡수　　　　주살・총에 약
+D12012	DA_3D.BIN	FIX	447FC	34		衝撃に強　　　　ガンに弱　　　　	충격에 강　　　총에 약
+D12013	DA_3D.BIN	FIX	4481E	34		破魔・呪殺反射　火炎に弱　　　　	파마・주살반사　화염에 약
+D12014	DA_3D.BIN	FIX	44840	34		火炎に弱　　　　呪殺無効　　　　	화염에 약　　　주살무효
+D12015	DA_3D.BIN	FIX	44884	34		火炎・氷結に強　破魔無効　　　　	화염・빙결에 강파마무효
+D12016	DA_3D.BIN	FIX	448A6	34		衝撃に強　呪殺に弱　破魔無効　　	충격에 강　　　주살약 파마무효
+D12017	DA_3D.BIN	FIX	448C8	34		火炎・氷結に弱　破魔・呪殺無効　	화염・빙결에 약파마・주살무효
+D12018	DA_3D.BIN	FIX	448EA	34		魔法は吸収か無効物理に弱　　　　	마법 흡수・무효　물리에 약
+D12019	DA_3D.BIN	FIX	4490C	34		電撃・衝撃・念動に強　　　　　　	전격・충격・염동모두 강
+D12020	DA_3D.BIN	FIX	4492E	34		呪殺に弱　　　　他の魔法には強　	주살에 약　　　다른 마법엔 강
+D12021	DA_3D.BIN	FIX	44950	34		火炎・氷結に強　電撃に弱　　　　	화염・빙결에 강전격에 약
+D12022	DA_3D.BIN	FIX	44972	34		火炎吸収　　　　氷結に弱　　　　	화염흡수　　　　빙결에 약
+D12023	DA_3D.BIN	FIX	44994	34		氷結反射　　　　火炎・突撃に弱　	빙결반사　　　　화염・돌격에 약
+D12024	DA_3D.BIN	FIX	449B6	34		衝撃反射　　　　呪殺に弱　　　　	충격반사　　　　주살에 약
+D12025	DA_3D.BIN	FIX	449D8	34		電撃吸収　念動に弱　破魔無効　　	전격흡수 염동약파마무효
+D12026	DA_3D.BIN	FIX	449FA	34		破魔・呪殺反射　物理に弱　　　　	파마・주살반사　물리에 약
